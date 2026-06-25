@@ -71,3 +71,11 @@ Website-Traffic-Analysis/
 ├── analysis.py
 └── README.md
 ```
+
+---
+
+## 🚀 How to Use
+
+1. Open `analysis.py` to view the data cleaning and exploratory analysis process.
+2. Open `dashboard/Amazon webservice traffic model.pbix` in Power BI Desktop to explore the interactive dashboard.
+3. Run `generate_data.py` to regenerate the synthetic dataset.
