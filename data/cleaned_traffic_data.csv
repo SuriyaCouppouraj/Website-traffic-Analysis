@@ -1,0 +1,2001 @@
+date,page,traffic_source,device,country,sessions,page_views,bounce_rate,avg_session_duration,new_users,conversions,unique_page_views
+2022-05-24,/contact,Social Media,Mobile,Germany,960,2985,65.59,7.99,1946,107,2313
+2020-04-08,/contact,Organic Search,Mobile,UK,3872,3925,37.83,0.73,1559,164,3494
+2019-01-22,/about,Referral,Desktop,USA,3192,4776,55.02,5.57,166,460,4042
+2019-12-13,/login,Organic Search,Mobile,USA,566,5982,20.76,7.04,1628,90,4904
+2021-03-16,/contact,Social Media,Mobile,Australia,4526,6457,55.98,7.61,929,191,4721
+2020-06-06,/signup,Organic Search,Desktop,Germany,3544,9993,78.23,2.52,2212,334,7307
+2019-07-21,/about,Organic Search,Mobile,Australia,3271,2608,78.83,8.74,1868,85,1856
+2022-12-31,/contact,Social Media,Mobile,Germany,3019,540,66.57,9.58,1622,221,472
+2021-11-27,/home,Organic Search,Mobile,Canada,230,3017,68.39,2.75,2911,362,2475
+2020-03-16,/products,Organic Search,Desktop,Australia,1785,2696,52.42,8.88,1698,423,2269
+2022-02-19,/login,Email,Mobile,India,869,6162,54.7,1.42,693,100,4339
+2022-01-16,/home,Direct,Mobile,India,2491,5499,16.36,1.03,1409,225,4916
+2022-08-20,/contact,Social Media,Desktop,India,2533,7774,42.73,1.73,385,363,6736
+2022-12-02,/home,Organic Search,Mobile,USA,1284,1889,43.32,1.05,196,59,1403
+2022-03-12,/products,Organic Search,Desktop,Germany,4655,3467,86.47,8.53,171,481,2553
+2019-02-13,/about,Organic Search,Mobile,UK,3485,4606,41.64,1.06,130,249,3393
+2019-08-31,/home,Social Media,Mobile,UK,4217,8653,51.69,3.08,2782,47,6584
+2022-02-18,/products,Direct,Mobile,Australia,4943,1642,50.33,1.49,2759,116,1322
+2022-12-19,/home,Social Media,Mobile,India,3004,8797,59.12,3.31,2472,226,6918
+2019-05-09,/products,Organic Search,Mobile,India,574,4637,68.6,1.36,2160,361,3516
+2021-04-15,/home,Direct,Mobile,USA,1182,5635,24.13,6.85,553,402,4634
+2019-11-24,/contact,Social Media,Mobile,UK,2658,8635,49.94,1.77,717,455,6285
+2022-11-15,/contact,Social Media,Mobile,India,2147,4307,75.2,8.59,2546,486,3267
+2021-02-13,/contact,Referral,Mobile,Canada,2847,760,44.36,8.26,2965,32,588
+2019-05-10,/home,Direct,Mobile,USA,1075,8985,28.67,0.63,1494,43,7109
+2020-08-18,/blog,Organic Search,Desktop,India,1906,5748,60.65,9.01,1395,475,4926
+2021-02-04,/about,Organic Search,Desktop,UK,289,2026,75.02,0.77,2777,164,1499
+2021-01-10,/signup,Social Media,Tablet,USA,2834,7829,10.37,2.78,1239,367,6285
+2022-12-27,/blog,Organic Search,Tablet,USA,3105,8525,71.03,0.81,1670,344,6978
+2022-06-09,/login,Referral,Desktop,UK,4758,3338,74.84,3.69,2030,291,2368
+2021-08-24,/about,Paid Search,Mobile,USA,1999,7893,44.23,5.38,1722,336,6484
+2022-02-20,/home,Organic Search,Mobile,UK,1367,8464,88.58,8.07,2558,343,6213
+2019-12-31,/products,Direct,Desktop,USA,1628,8042,71.87,3.71,508,404,5734
+2020-05-05,/contact,Paid Search,Mobile,Germany,3302,6921,70.76,7.2,1262,385,6158
+2020-10-03,/home,Social Media,Desktop,India,3656,7202,68.57,2.28,513,286,6432
+2021-05-04,/contact,Organic Search,Mobile,Australia,3990,4425,17.8,7.63,961,363,3813
+2022-02-22,/home,Organic Search,Mobile,Canada,746,3178,23.46,2.74,2476,224,2418
+2019-12-26,/contact,Organic Search,Mobile,USA,2988,7573,44.44,1.86,1075,285,5449
+2019-04-21,/contact,Email,Desktop,USA,2535,6107,27.44,2.26,2461,203,5111
+2022-01-28,/contact,Direct,Mobile,USA,700,6297,40.3,2.23,121,171,4962
+2019-01-06,/products,Social Media,Mobile,Australia,2463,5856,80.52,5.37,1500,11,4242
+2021-10-05,/contact,Direct,Mobile,India,2161,9184,75.07,8.53,2735,306,7338
+2019-04-04,/home,Referral,Mobile,UK,341,4459,58.55,1.26,1243,120,3152
+2022-07-06,/home,Organic Search,Tablet,USA,2141,8486,77.94,7.22,1898,432,7483
+2022-04-10,/products,Referral,Mobile,Canada,2924,6101,71.62,6.72,2434,243,4586
+2020-06-21,/contact,Paid Search,Mobile,Australia,2712,9525,41.46,8.79,2072,151,7930
+2021-07-26,/contact,Social Media,Mobile,India,1463,5117,22.09,2.82,2292,151,3901
+2022-05-15,/login,Referral,Mobile,Germany,1578,8629,48.71,4.78,1061,187,6938
+2020-07-11,/about,Direct,Desktop,India,2656,2730,67.58,9.3,702,394,2210
+2021-03-08,/home,Social Media,Mobile,India,875,2160,42.1,6.77,1348,12,1592
+2022-01-18,/home,Email,Tablet,Germany,4114,7245,61.68,4.19,56,90,6476
+2021-03-25,/contact,Social Media,Mobile,Canada,134,1248,13.02,1.75,954,199,1067
+2020-11-15,/about,Paid Search,Mobile,USA,3252,5972,68.58,2.99,2078,73,5303
+2020-11-17,/home,Referral,Mobile,USA,2055,2729,74.08,6.02,2663,255,2399
+2022-12-17,/products,Organic Search,Mobile,India,1685,3164,65.08,7.32,665,455,2593
+2021-07-29,/products,Organic Search,Mobile,Australia,4043,7337,87.22,1.68,1923,447,6489
+2020-11-21,/products,Organic Search,Mobile,USA,3173,1163,75.27,6.2,2670,275,835
+2019-03-30,/signup,Email,Desktop,Canada,1121,736,81.76,5.73,2696,327,544
+2019-12-09,/products,Social Media,Desktop,Canada,3561,7540,84.35,5.38,819,328,5346
+2022-12-09,/contact,Organic Search,Mobile,USA,2713,7379,73.11,7.06,2339,70,5645
+2019-11-27,/home,Social Media,Mobile,UK,3943,8167,62.31,8.46,1616,77,6352
+2022-09-01,/home,Social Media,Mobile,India,1600,8934,5.49,3.57,1535,283,6739
+2019-03-21,/contact,Email,Desktop,USA,4898,1045,44.6,8.95,1490,129,905
+2020-01-07,/blog,Referral,Tablet,France,261,5977,53.55,2.03,815,376,4610
+2020-05-07,/pricing,Referral,Mobile,Australia,4397,3236,30.84,2.14,433,42,2447
+2022-12-15,/home,Direct,Tablet,UK,2081,6147,32.04,3.03,2488,7,4970
+2021-10-04,/home,Organic Search,Mobile,Germany,1095,2694,86.7,1.64,2993,12,1962
+2019-09-17,/contact,Social Media,Mobile,Canada,3442,2919,80.8,2.69,737,212,2512
+2020-08-01,/about,Organic Search,Mobile,USA,4651,2084,77.18,1.51,1199,110,1490
+2021-04-11,/products,Paid Search,Tablet,India,3898,4549,39.51,8.31,96,475,4082
+2021-11-21,/home,Organic Search,Mobile,USA,1375,5379,6.16,1.82,2022,290,4596
+2021-11-21,/home,Direct,Mobile,India,1116,6810,11.82,7.6,2716,22,5038
+2019-03-06,/home,Social Media,Mobile,India,437,6630,31.54,0.96,513,301,4648
+2019-03-18,/about,Email,Mobile,India,978,7354,6.34,9.51,1922,253,6347
+2021-12-26,/home,Social Media,Mobile,Germany,1176,6688,6.46,7.26,172,14,5627
+2019-05-07,/contact,Organic Search,Desktop,India,4987,4937,82.91,0.56,2231,129,4176
+2022-03-09,/home,Social Media,Mobile,France,4093,6725,65.02,7.76,1692,60,5745
+2020-01-16,/products,Social Media,Desktop,USA,4959,4050,31.26,5.38,890,114,2895
+2020-04-15,/contact,Referral,Tablet,Germany,479,889,16.27,7.9,1635,459,686
+2021-10-25,/home,Organic Search,Mobile,India,592,5375,48.49,5.46,2946,319,3887
+2021-11-09,/products,Organic Search,Desktop,France,2162,8848,5.45,6.59,2704,307,7721
+2019-08-08,/blog,Organic Search,Mobile,Germany,3984,5278,84.77,7.97,1853,419,4353
+2021-10-04,/about,Referral,Mobile,India,164,5648,40.26,4.35,72,450,4327
+2020-12-19,/products,Paid Search,Desktop,UK,2668,1379,39.2,0.53,615,324,983
+2021-07-12,/products,Organic Search,Mobile,India,2127,9274,38.2,8.57,1959,66,7069
+2022-12-04,/signup,Organic Search,Mobile,India,2795,6606,10.89,4.12,2863,248,5054
+2022-05-07,/home,Direct,Desktop,India,1595,8791,59.26,5.21,1014,174,7436
+2022-04-26,/login,Direct,Mobile,India,491,7107,67.31,0.57,2332,338,5881
+2022-06-26,/home,Organic Search,Mobile,USA,4614,9000,62.47,5.17,1045,1,7897
+2020-10-16,/contact,Organic Search,Desktop,India,4574,1838,16.77,9.87,1237,171,1460
+2020-02-13,/contact,Social Media,Mobile,UK,3661,5871,54.2,3.14,1844,484,4250
+2020-09-21,/home,Social Media,Mobile,USA,2378,7128,53.41,4.26,875,447,6006
+2020-05-13,/login,Direct,Desktop,USA,3199,1582,78.81,7.03,265,464,1348
+2022-03-15,/contact,Organic Search,Desktop,USA,300,1603,37.23,8.24,706,333,1302
+2021-07-19,/about,Organic Search,Desktop,USA,4975,9211,36.58,4.47,1163,283,7868
+2021-02-01,/home,Social Media,Tablet,India,3204,3492,57.57,3.44,2037,474,2789
+2020-02-13,/blog,Referral,Desktop,India,4698,9211,58.81,9.41,360,53,7411
+2021-08-15,/home,Referral,Desktop,USA,2554,619,44.89,6.93,606,457,486
+2019-04-18,/pricing,Social Media,Mobile,USA,3745,4717,42.66,1.63,2354,66,3326
+2019-04-08,/about,Organic Search,Desktop,USA,904,3502,47.0,1.15,2630,419,2527
+2019-05-09,/home,Organic Search,Mobile,Canada,2831,8057,78.19,5.09,1606,101,5691
+2021-12-14,/contact,Organic Search,Tablet,Germany,2873,9900,44.2,2.59,101,119,8190
+2022-10-06,/contact,Organic Search,Desktop,USA,1670,8070,84.89,2.91,1411,190,6156
+2022-10-27,/home,Direct,Mobile,Germany,2790,5893,47.84,8.84,1244,408,4725
+2019-12-09,/home,Organic Search,Desktop,India,3940,967,85.68,1.35,1698,469,852
+2019-04-11,/about,Direct,Desktop,Australia,1128,2244,75.79,7.3,2397,303,1683
+2022-01-05,/home,Organic Search,Desktop,France,602,1749,35.81,3.08,721,422,1368
+2019-08-20,/pricing,Organic Search,Mobile,USA,4593,6340,78.41,7.72,827,46,5396
+2022-03-25,/home,Organic Search,Mobile,USA,970,3916,14.36,7.36,881,221,2920
+2020-04-30,/pricing,Organic Search,Mobile,India,4588,4681,83.63,0.57,2329,20,3349
+2019-03-08,/signup,Referral,Mobile,USA,306,8098,58.69,5.34,1910,157,6138
+2020-12-29,/home,Social Media,Desktop,India,1584,6748,9.62,1.82,1579,347,4941
+2022-09-13,/home,Organic Search,Mobile,France,963,2493,59.76,8.73,2125,158,2209
+2022-04-27,/products,Social Media,Desktop,India,2890,5037,87.81,8.78,2022,376,4340
+2022-07-03,/home,Paid Search,Mobile,India,663,7958,10.93,4.47,1124,371,6579
+2021-10-04,/blog,Organic Search,Mobile,Germany,4291,6993,52.15,4.72,1766,409,6114
+2020-07-03,/home,Social Media,Tablet,UK,1857,7838,68.56,3.38,1333,234,6746
+2022-12-24,/blog,Organic Search,Mobile,UK,1778,8193,73.87,7.31,640,149,6041
+2020-05-12,/blog,Referral,Desktop,Australia,3342,6207,40.18,3.91,2882,404,5453
+2020-01-01,/pricing,Referral,Desktop,UK,4736,5742,22.35,3.04,2717,256,4639
+2019-04-05,/products,Social Media,Mobile,India,1159,9292,8.6,4.61,2036,164,8005
+2020-02-22,/contact,Paid Search,Mobile,USA,1822,6556,54.28,1.37,2683,76,5764
+2022-02-05,/about,Direct,Mobile,India,3414,8633,43.5,7.59,1051,84,6592
+2019-11-16,/login,Organic Search,Tablet,Germany,3257,7580,85.64,0.62,2281,45,5473
+2020-03-16,/login,Referral,Desktop,India,2725,2585,10.15,6.62,1096,392,1927
+2020-12-13,/home,Direct,Mobile,USA,2829,4468,63.26,2.24,2226,400,3509
+2020-10-01,/about,Organic Search,Mobile,UK,1697,871,7.12,2.71,2388,46,752
+2022-06-16,/contact,Email,Mobile,USA,3160,363,19.57,6.54,1905,212,317
+2021-01-12,/home,Social Media,Desktop,UK,2793,8856,43.55,9.93,550,478,6212
+2022-11-18,/about,Organic Search,Desktop,India,4991,4792,43.66,7.89,2283,486,3844
+2021-06-28,/signup,Organic Search,Mobile,UK,3727,4995,63.28,2.65,528,58,3913
+2019-03-09,/products,Organic Search,Mobile,India,1463,4998,82.37,2.17,1644,53,3721
+2021-09-25,/about,Email,Desktop,UK,2081,6236,59.32,8.73,2589,341,4515
+2020-03-21,/contact,Organic Search,Mobile,India,1763,2555,86.05,4.72,562,11,1961
+2019-04-15,/about,Organic Search,Mobile,UK,1629,6087,79.94,1.8,2564,191,5409
+2021-04-19,/home,Direct,Mobile,India,2138,8161,54.68,8.69,2382,5,6240
+2019-08-12,/contact,Social Media,Mobile,USA,3402,6027,75.87,8.25,650,308,4844
+2019-08-02,/products,Referral,Desktop,India,2337,8937,59.62,9.85,1490,143,7512
+2019-12-09,/blog,Direct,Desktop,Germany,1406,4919,11.68,9.14,1173,345,3801
+2021-10-09,/products,Referral,Mobile,India,4129,793,67.95,8.59,238,260,709
+2020-07-05,/products,Email,Mobile,Australia,2775,5039,13.07,1.0,1038,72,4497
+2022-11-17,/contact,Organic Search,Desktop,Australia,1382,7594,55.5,1.49,2987,173,5698
+2022-11-06,/contact,Direct,Mobile,India,809,9851,64.72,5.91,1931,231,7875
+2021-05-10,/home,Direct,Mobile,India,4844,3693,10.65,5.55,437,269,2807
+2021-12-12,/contact,Social Media,Mobile,India,4513,6364,24.62,4.85,2338,427,4817
+2020-01-02,/about,Social Media,Tablet,UK,3848,2872,82.83,4.27,1855,446,2032
+2019-04-19,/about,Social Media,Mobile,USA,4879,4400,57.39,4.6,2083,361,3616
+2019-07-04,/home,Organic Search,Desktop,Canada,763,216,25.93,5.91,1804,221,173
+2022-03-26,/about,Direct,Tablet,USA,2098,3391,63.71,0.52,2514,51,2409
+2019-09-21,/about,Organic Search,Mobile,Australia,3545,592,55.73,2.98,2273,115,447
+2020-05-05,/home,Organic Search,Desktop,India,3843,8816,47.63,5.42,436,25,7773
+2019-10-12,/about,Organic Search,Desktop,USA,1595,6472,87.98,7.36,1544,52,4840
+2020-10-15,/blog,Email,Mobile,India,3404,771,63.09,2.15,902,364,562
+2020-04-02,/home,Organic Search,Desktop,Australia,3863,3831,36.91,5.7,2760,28,3057
+2019-12-07,/products,Organic Search,Mobile,USA,1953,6372,73.01,7.29,501,18,5717
+2021-01-22,/products,Organic Search,Mobile,USA,4759,9512,80.19,4.72,2374,302,7119
+2022-11-02,/home,Referral,Mobile,USA,1391,7377,15.64,0.76,1808,391,6156
+2021-06-13,/about,Paid Search,Mobile,Germany,3681,8633,22.05,4.77,262,278,7358
+2022-05-26,/home,Social Media,Desktop,Germany,3557,4097,23.38,3.32,90,116,3063
+2020-05-15,/login,Referral,Mobile,Canada,1736,8323,63.75,9.33,1195,105,7038
+2019-02-10,/home,Social Media,Mobile,Germany,3796,2479,56.26,1.68,2391,418,1918
+2019-06-28,/home,Direct,Desktop,India,3099,9180,57.61,6.7,649,478,7587
+2019-08-02,/about,Direct,Tablet,USA,3252,7651,84.97,1.0,2074,308,6325
+2021-07-15,/about,Social Media,Desktop,USA,798,9106,70.95,4.74,2638,226,7350
+2019-01-17,/home,Organic Search,Mobile,Australia,2260,975,15.87,5.76,2080,351,700
+2020-10-27,/pricing,Direct,Mobile,India,4197,7069,34.54,3.33,1832,185,6129
+2021-09-23,/home,Social Media,Mobile,UK,4837,2447,42.01,4.82,1901,260,1870
+2021-03-01,/contact,Referral,Desktop,India,954,7288,38.66,2.05,2548,15,5373
+2020-09-27,/pricing,Organic Search,Mobile,India,3574,278,61.89,3.39,1829,272,197
+2019-04-12,/contact,Direct,Mobile,India,1807,8280,80.81,6.4,2887,159,6775
+2022-08-16,/contact,Organic Search,Mobile,Australia,2877,7299,31.01,3.37,2431,357,6098
+2019-07-13,/products,Email,Mobile,UK,1833,4126,51.91,9.05,1954,249,2902
+2020-12-08,/home,Organic Search,Mobile,USA,3610,9247,72.1,6.47,2988,223,7420
+2019-09-07,/blog,Referral,Mobile,USA,302,7540,40.38,4.67,2141,255,5620
+2020-01-10,/home,Direct,Desktop,Canada,3355,7283,19.29,0.87,193,179,6038
+2019-01-05,/contact,Organic Search,Mobile,USA,4318,6430,45.37,5.25,382,19,4725
+2020-03-24,/home,Organic Search,Mobile,India,4596,9423,9.69,7.77,1047,111,7898
+2022-11-29,/products,Direct,Desktop,USA,866,5140,85.1,3.02,1469,119,3996
+2021-08-30,/blog,Email,Mobile,UK,4489,3471,11.36,8.16,104,193,3080
+2022-02-09,/about,Social Media,Desktop,UK,2427,3656,42.27,2.89,1380,467,2660
+2022-07-13,/about,Paid Search,Mobile,India,3031,7988,50.04,8.33,2967,110,6136
+2022-12-30,/login,Paid Search,Desktop,India,297,8799,88.75,1.31,1496,209,6359
+2019-04-16,/blog,Referral,Mobile,Canada,2030,7850,19.11,8.73,1490,0,6947
+2019-06-26,/contact,Direct,Mobile,USA,3682,2911,14.73,5.24,2894,57,2548
+2020-05-21,/contact,Organic Search,Mobile,India,708,1868,5.74,3.32,2422,92,1404
+2021-02-14,/about,Referral,Mobile,Germany,3372,347,18.22,3.02,1783,220,289
+2021-07-11,/blog,Social Media,Mobile,UK,1247,6620,22.62,4.6,1744,210,5716
+2020-11-20,/products,Direct,Mobile,UK,4382,565,58.6,9.99,129,427,458
+2020-07-21,/products,Organic Search,Mobile,USA,3497,4731,23.68,2.59,1034,231,3813
+2019-04-30,/contact,Direct,Mobile,USA,2611,5530,6.74,1.48,2655,261,4138
+2020-11-20,/blog,Social Media,Desktop,France,1894,5710,75.26,6.06,914,363,4103
+2021-09-24,/home,Social Media,Mobile,UK,759,8954,36.08,5.14,2814,102,7875
+2019-08-24,/contact,Referral,Desktop,USA,2911,9164,35.06,5.48,1637,49,8065
+2021-05-08,/contact,Paid Search,Mobile,Canada,1469,6693,30.71,6.84,521,373,5533
+2022-08-07,/contact,Organic Search,Desktop,UK,2086,5639,87.91,3.04,2171,109,4330
+2020-06-02,/home,Social Media,Mobile,USA,246,9965,19.46,9.15,1626,455,7671
+2020-02-23,/blog,Direct,Mobile,Canada,3319,6711,81.35,4.64,1552,87,5672
+2022-08-31,/signup,Direct,Mobile,USA,3011,7704,71.03,1.73,638,19,6775
+2022-10-12,/home,Direct,Mobile,UK,1834,1446,11.5,7.55,1460,13,1269
+2022-05-31,/login,Referral,Mobile,Canada,1943,4039,88.87,6.61,1955,132,3457
+2019-04-20,/products,Paid Search,Mobile,Australia,588,8751,28.07,3.5,613,424,7249
+2021-04-07,/home,Organic Search,Desktop,India,3076,2576,13.38,6.4,516,295,1847
+2019-06-10,/about,Organic Search,Mobile,India,2059,3209,75.49,2.59,648,33,2350
+2022-12-27,/home,Organic Search,Desktop,UK,2485,9354,65.07,4.73,1694,379,8229
+2021-06-26,/contact,Social Media,Mobile,UK,3019,2027,57.46,9.04,1041,207,1665
+2021-02-13,/pricing,Paid Search,Desktop,UK,4836,7179,18.26,1.77,1982,300,5039
+2022-10-07,/login,Referral,Mobile,Germany,1902,8769,45.67,4.17,2834,198,6316
+2021-02-14,/about,Social Media,Desktop,USA,4161,4485,71.35,8.3,2345,79,3735
+2020-07-19,/about,Organic Search,Desktop,UK,3469,7110,30.81,9.71,1654,70,4984
+2021-12-11,/contact,Direct,Mobile,India,362,8761,31.49,4.81,116,154,6414
+2019-11-11,/products,Social Media,Mobile,UK,723,2396,5.27,5.32,2670,77,1940
+2022-02-22,/about,Organic Search,Desktop,India,1116,3947,19.81,5.94,2800,77,3309
+2022-09-18,/blog,Organic Search,Desktop,France,3743,9043,79.41,9.36,519,171,7509
+2020-02-04,/signup,Organic Search,Mobile,Canada,2149,6178,42.55,8.65,2590,288,4602
+2020-10-22,/about,Paid Search,Mobile,USA,3823,5807,88.66,2.12,1774,32,4892
+2020-03-19,/products,Social Media,Mobile,UK,4648,969,38.64,4.65,2760,299,724
+2022-04-24,/home,Organic Search,Mobile,USA,3208,980,65.79,4.91,2383,275,750
+2021-12-16,/home,Referral,Mobile,USA,4190,6503,28.96,8.0,1681,366,5523
+2019-05-19,/home,Organic Search,Mobile,USA,2156,4183,35.92,6.23,2409,419,3472
+2019-11-07,/login,Organic Search,Tablet,USA,3270,9703,21.21,6.72,2406,6,8440
+2019-07-31,/home,Referral,Tablet,Australia,1782,8914,34.5,9.98,824,159,7412
+2021-01-26,/contact,Direct,Mobile,India,2355,721,51.52,1.21,1186,239,587
+2021-03-12,/products,Direct,Mobile,UK,1254,9327,89.3,2.62,2061,450,6704
+2021-02-15,/home,Paid Search,Mobile,India,4599,7769,61.46,4.38,2553,422,6010
+2020-11-13,/login,Social Media,Desktop,France,3291,5984,21.94,3.8,1536,476,4506
+2019-03-07,/signup,Social Media,Mobile,USA,1796,4783,8.82,0.71,181,23,3582
+2021-09-16,/products,Social Media,Desktop,France,4091,6146,15.74,1.37,979,213,5498
+2019-10-26,/signup,Referral,Desktop,India,4823,5141,52.82,6.97,978,69,4003
+2020-03-10,/products,Social Media,Mobile,Canada,4782,6467,70.04,8.85,2218,367,5681
+2020-06-28,/signup,Social Media,Mobile,Canada,1748,7328,84.94,5.39,1270,215,6055
+2019-10-02,/products,Organic Search,Desktop,USA,1545,2661,6.34,5.62,1555,103,2286
+2020-04-10,/home,Referral,Mobile,UK,4299,885,49.43,2.92,683,214,708
+2021-04-16,/products,Social Media,Mobile,India,4023,2360,45.02,7.79,2994,53,1924
+2021-06-29,/blog,Direct,Tablet,UK,353,7231,60.76,7.64,2869,293,5774
+2022-12-27,/signup,Organic Search,Tablet,Germany,3283,9959,52.56,6.09,1112,329,7360
+2020-12-05,/products,Direct,Mobile,India,2657,5541,63.4,2.52,2663,335,4679
+2022-01-24,/login,Direct,Desktop,Australia,198,238,60.94,1.42,2609,202,180
+2020-11-28,/contact,Social Media,Desktop,USA,2300,5075,14.95,1.11,1234,287,3577
+2019-07-22,/home,Social Media,Mobile,USA,3061,1456,72.98,6.13,338,44,1207
+2020-09-03,/products,Organic Search,Mobile,France,4533,7897,15.47,8.34,2297,316,5808
+2022-09-13,/home,Direct,Mobile,Canada,3877,2396,64.38,8.65,1861,197,2128
+2021-12-04,/products,Social Media,Desktop,USA,2969,7365,40.37,4.9,577,215,6561
+2022-05-01,/signup,Paid Search,Mobile,USA,3334,501,48.68,7.95,966,480,442
+2022-06-14,/signup,Social Media,Mobile,Germany,3891,7727,81.78,9.5,1758,308,5981
+2021-01-08,/blog,Referral,Mobile,USA,1056,6581,80.64,3.11,1456,383,4627
+2022-06-03,/about,Email,Mobile,UK,4167,846,74.52,4.28,1291,434,749
+2021-04-08,/about,Direct,Tablet,India,260,8989,48.36,9.35,1160,331,7062
+2022-02-01,/home,Organic Search,Desktop,India,4593,9053,67.58,3.71,848,183,8087
+2020-10-25,/contact,Referral,Desktop,India,1400,4530,48.6,9.18,1573,26,4044
+2019-10-15,/contact,Paid Search,Desktop,Canada,4087,9760,78.92,9.82,61,165,8497
+2022-01-14,/home,Referral,Mobile,Australia,1627,7203,39.24,6.79,882,317,5466
+2019-12-25,/login,Organic Search,Mobile,India,1318,3737,87.47,8.26,2938,273,2904
+2019-02-14,/contact,Organic Search,Mobile,India,4596,4758,84.25,7.62,2740,382,4141
+2019-03-01,/about,Organic Search,Mobile,USA,4835,6779,68.04,7.15,1291,364,5175
+2019-03-11,/products,Organic Search,Mobile,USA,3204,8674,28.75,3.42,1722,102,6366
+2019-03-15,/home,Organic Search,Desktop,UK,2835,9878,16.19,1.04,2203,447,8015
+2020-12-12,/products,Social Media,Mobile,India,4655,4282,77.65,3.76,740,332,3799
+2020-09-23,/pricing,Social Media,Mobile,Germany,1054,4383,19.05,6.84,577,372,3678
+2022-08-16,/products,Referral,Desktop,Germany,4665,8852,77.61,1.47,1545,103,7206
+2021-04-29,/home,Organic Search,Desktop,France,3546,3954,46.72,0.61,2943,413,2845
+2019-06-18,/signup,Email,Tablet,Canada,1145,1924,39.56,1.83,942,244,1583
+2022-07-24,/home,Organic Search,Mobile,France,1793,1576,81.77,7.3,436,304,1415
+2020-12-22,/contact,Social Media,Mobile,UK,3536,8906,56.33,9.74,1299,168,6484
+2022-07-18,/signup,Paid Search,Desktop,India,662,9094,54.01,9.84,2578,115,7309
+2019-06-07,/home,Social Media,Mobile,UK,2585,1853,52.5,5.19,1827,140,1622
+2019-05-08,/contact,Organic Search,Mobile,USA,3454,2266,36.55,8.76,457,417,1922
+2020-01-16,/about,Direct,Mobile,India,325,222,71.78,7.5,1726,355,186
+2019-01-08,/home,Organic Search,Mobile,Germany,4993,2660,26.49,5.26,947,477,2236
+2022-08-06,/pricing,Organic Search,Mobile,Canada,1059,6126,84.81,5.94,760,124,4729
+2019-09-25,/products,Referral,Mobile,Australia,4648,6451,80.99,1.8,2736,24,4894
+2019-10-18,/products,Paid Search,Desktop,India,3167,9696,33.69,9.41,1732,193,8357
+2020-11-18,/home,Organic Search,Tablet,India,915,7495,67.0,3.84,2912,383,6461
+2022-01-18,/login,Social Media,Desktop,Australia,4854,3500,53.72,4.74,967,99,3057
+2021-11-18,/contact,Paid Search,Mobile,India,4742,6479,33.7,6.88,2300,401,5719
+2022-03-29,/home,Social Media,Mobile,Canada,3220,8753,89.02,3.67,466,4,7022
+2021-02-15,/signup,Social Media,Desktop,Australia,116,7553,7.15,2.92,465,18,6045
+2021-12-31,/home,Social Media,Desktop,India,1343,3927,26.47,6.49,1521,169,3376
+2022-02-06,/home,Referral,Desktop,India,2305,6472,49.21,0.74,1585,273,5372
+2020-06-05,/signup,Paid Search,Mobile,USA,2624,6195,49.37,7.35,134,253,5206
+2019-01-25,/home,Social Media,Mobile,Australia,1169,9676,55.06,5.38,216,120,8313
+2019-03-21,/contact,Organic Search,Mobile,Australia,3544,714,68.89,6.25,2481,31,627
+2020-08-05,/products,Social Media,Desktop,UK,2665,648,58.0,6.5,2565,148,497
+2019-06-11,/signup,Social Media,Mobile,Germany,1160,6219,56.02,5.51,1145,265,4820
+2022-01-13,/home,Organic Search,Mobile,Canada,2427,5543,9.55,6.03,859,36,3984
+2021-08-30,/products,Social Media,Mobile,USA,3520,8233,37.01,7.0,1594,176,6715
+2020-08-29,/home,Social Media,Mobile,UK,401,2720,24.72,7.65,1866,341,1924
+2020-08-05,/about,Social Media,Mobile,India,4376,3281,27.56,7.41,2570,12,2602
+2019-08-05,/products,Organic Search,Desktop,Canada,706,1628,52.12,8.76,1042,182,1316
+2021-05-11,/signup,Paid Search,Tablet,India,3270,4167,21.96,2.3,1331,144,3156
+2020-11-05,/home,Direct,Desktop,UK,799,6645,29.99,4.31,324,264,5437
+2021-06-20,/products,Organic Search,Mobile,India,1239,9314,25.15,9.5,1823,87,6577
+2021-04-03,/home,Organic Search,Desktop,USA,290,2359,85.62,4.27,2587,427,1669
+2022-04-13,/contact,Paid Search,Desktop,USA,2400,5332,85.3,1.69,1806,461,4610
+2022-10-03,/home,Organic Search,Tablet,India,1080,2747,56.85,5.49,2423,45,2121
+2020-10-25,/home,Social Media,Desktop,UK,3075,3179,83.58,1.54,2626,391,2306
+2019-04-06,/pricing,Social Media,Mobile,Canada,1284,2849,71.79,2.43,941,118,2292
+2020-04-14,/pricing,Organic Search,Mobile,USA,3427,8705,55.15,9.98,138,420,7434
+2022-07-30,/signup,Referral,Mobile,India,3494,3283,5.55,5.64,2583,18,2440
+2021-08-11,/products,Organic Search,Mobile,India,227,1237,70.66,3.2,757,446,1020
+2019-05-19,/signup,Organic Search,Mobile,Canada,2165,3689,64.71,9.95,2447,219,2645
+2022-02-17,/blog,Social Media,Mobile,India,1916,7804,57.3,9.68,436,429,5543
+2021-10-03,/home,Paid Search,Mobile,UK,669,7744,69.64,4.69,2184,232,6244
+2022-05-06,/home,Organic Search,Mobile,India,1995,2834,48.6,2.97,2404,93,2290
+2021-01-08,/home,Social Media,Mobile,UK,2833,4183,64.85,8.46,1923,454,3461
+2021-05-31,/signup,Organic Search,Mobile,Australia,3963,1978,84.49,7.3,1227,250,1672
+2019-06-04,/blog,Referral,Mobile,India,4821,8102,36.94,7.03,489,249,7253
+2020-07-12,/home,Organic Search,Desktop,France,4114,5310,65.19,8.98,2837,281,4265
+2019-04-15,/contact,Organic Search,Mobile,India,3001,5389,45.43,7.05,2361,231,4120
+2019-05-05,/products,Organic Search,Mobile,India,1786,7578,62.32,3.2,1026,45,6510
+2019-10-08,/about,Social Media,Mobile,Australia,3109,1324,69.85,7.09,784,373,999
+2022-01-20,/contact,Organic Search,Mobile,India,254,897,8.86,3.41,2518,45,707
+2021-07-04,/products,Organic Search,Mobile,Germany,2637,2379,59.96,7.71,2590,458,1703
+2020-12-27,/home,Organic Search,Tablet,Canada,1509,9796,24.27,6.39,682,13,6907
+2019-01-12,/contact,Organic Search,Desktop,Australia,4157,5451,61.95,1.24,1042,84,4865
+2021-08-19,/contact,Social Media,Desktop,USA,884,9435,44.81,5.37,2508,318,8182
+2020-08-04,/home,Referral,Tablet,USA,3275,2129,70.75,3.76,222,327,1787
+2022-11-16,/products,Social Media,Mobile,India,4441,1213,15.49,3.62,53,2,948
+2021-04-18,/about,Organic Search,Desktop,USA,2906,426,58.24,6.22,2951,27,313
+2020-01-12,/home,Social Media,Mobile,USA,637,7521,28.67,3.56,1713,380,5500
+2019-09-04,/home,Organic Search,Mobile,India,1941,2028,77.5,7.88,2065,156,1521
+2022-04-22,/login,Referral,Mobile,UK,2555,8109,83.91,1.17,1545,342,6567
+2021-03-11,/blog,Social Media,Mobile,India,624,5788,89.69,6.77,1110,401,4879
+2021-02-12,/home,Referral,Desktop,USA,3050,2223,72.66,8.19,2680,418,1850
+2020-10-04,/contact,Social Media,Desktop,UK,4231,5166,69.07,6.89,1104,332,3905
+2022-02-05,/home,Direct,Mobile,Canada,4880,6091,23.32,5.22,430,331,5427
+2019-05-12,/blog,Organic Search,Mobile,Canada,4215,1280,33.56,9.53,1341,174,1085
+2021-12-19,/signup,Paid Search,Mobile,USA,2468,5236,44.58,3.35,2441,113,4246
+2020-12-07,/products,Organic Search,Mobile,India,3947,2763,70.74,0.68,1642,388,2272
+2019-02-27,/home,Referral,Desktop,USA,4595,3492,82.77,4.6,215,486,2737
+2022-03-08,/about,Paid Search,Tablet,Germany,2801,3786,21.08,0.81,2797,330,2838
+2021-07-01,/home,Referral,Mobile,UK,1071,4631,83.4,9.56,2439,249,3571
+2019-09-01,/contact,Email,Mobile,UK,1266,7041,64.13,2.49,1092,58,5996
+2019-02-21,/about,Social Media,Desktop,Germany,2874,6843,56.92,7.99,1701,202,4810
+2021-03-22,/about,Social Media,Mobile,India,2082,4159,21.99,7.86,1257,314,3008
+2021-04-17,/about,Social Media,Mobile,UK,953,361,9.72,2.57,594,238,256
+2019-04-19,/about,Organic Search,Desktop,Australia,4246,793,53.32,6.4,2289,233,562
+2021-01-17,/home,Paid Search,Desktop,Canada,3836,3590,60.38,0.96,2417,302,3127
+2021-11-03,/contact,Paid Search,Desktop,India,3869,6197,22.92,5.09,2677,94,5210
+2020-02-17,/contact,Organic Search,Mobile,India,674,6554,52.3,0.64,2572,478,5209
+2021-01-19,/signup,Organic Search,Desktop,Australia,3361,863,77.8,9.25,2734,140,621
+2019-09-26,/about,Referral,Desktop,Australia,1248,9524,75.98,9.77,2524,333,7603
+2019-07-10,/pricing,Direct,Desktop,Australia,1815,741,83.83,2.61,146,112,589
+2020-12-11,/login,Social Media,Tablet,UK,4877,5633,36.1,2.48,2593,108,4138
+2022-09-09,/login,Organic Search,Mobile,USA,3954,5293,32.03,7.66,2758,361,4164
+2021-08-18,/about,Direct,Mobile,France,2591,1067,68.7,2.91,1351,344,832
+2019-12-01,/home,Email,Mobile,USA,2760,8823,41.64,9.0,2106,288,7263
+2020-03-04,/products,Organic Search,Desktop,Canada,3224,5669,12.44,5.95,506,96,4688
+2021-06-10,/login,Social Media,Desktop,UK,3151,6456,29.04,3.83,1868,445,4578
+2020-12-01,/contact,Social Media,Mobile,France,104,9598,40.58,8.41,322,334,7438
+2022-08-04,/pricing,Organic Search,Desktop,USA,4969,1369,29.86,5.19,1081,15,1130
+2021-02-25,/about,Social Media,Desktop,USA,976,1030,33.24,9.16,257,43,825
+2021-06-28,/home,Social Media,Mobile,India,1091,1851,29.97,9.32,1987,441,1613
+2021-06-14,/products,Paid Search,Mobile,India,4242,1336,8.53,2.07,1710,375,1111
+2021-09-25,/products,Social Media,Desktop,India,4464,3010,59.15,0.52,1196,229,2205
+2019-05-15,/about,Organic Search,Mobile,India,4565,8867,55.77,9.85,1106,389,6332
+2022-05-30,/home,Organic Search,Mobile,Germany,735,9718,60.54,9.11,1586,107,8051
+2019-01-28,/about,Organic Search,Mobile,India,1793,1219,21.35,1.03,253,216,860
+2019-10-08,/signup,Organic Search,Mobile,India,1782,5437,30.13,8.41,2615,398,4443
+2021-02-07,/about,Social Media,Mobile,Canada,4852,1483,57.67,4.85,1882,259,1317
+2020-01-20,/home,Social Media,Mobile,USA,219,859,55.97,2.96,2614,311,700
+2022-08-14,/products,Referral,Mobile,Germany,930,2210,48.04,8.85,492,319,1719
+2019-10-16,/about,Social Media,Desktop,India,3775,8790,34.79,2.37,738,195,7284
+2022-06-27,/home,Referral,Desktop,UK,1469,1933,82.6,9.5,2947,477,1530
+2021-08-27,/products,Paid Search,Mobile,India,840,2325,33.88,2.45,882,417,1881
+2022-07-05,/home,Direct,Mobile,USA,216,2371,43.73,6.33,2436,474,2106
+2019-12-11,/signup,Email,Desktop,UK,2938,8466,62.64,2.62,1511,94,6580
+2021-11-14,/products,Referral,Desktop,Canada,1250,3671,51.16,5.68,1209,55,3275
+2020-09-30,/home,Organic Search,Mobile,USA,2031,9228,34.49,7.0,436,31,8131
+2019-09-18,/about,Email,Desktop,India,1112,5824,42.03,2.31,2091,491,4305
+2020-04-04,/home,Organic Search,Mobile,UK,1764,8891,72.53,5.45,2603,230,6347
+2019-03-12,/products,Organic Search,Mobile,India,1181,8529,28.64,4.96,1398,371,6142
+2020-07-30,/contact,Social Media,Tablet,USA,4829,2297,17.09,1.17,1768,8,1616
+2019-01-01,/login,Social Media,Mobile,India,612,5268,31.62,8.27,729,190,3787
+2020-07-17,/about,Organic Search,Desktop,India,2949,6597,77.21,3.69,739,360,5519
+2020-07-23,/contact,Organic Search,Mobile,USA,659,2957,12.56,5.96,2982,199,2112
+2021-09-04,/home,Social Media,Mobile,Australia,3772,4120,89.29,5.39,1618,333,3147
+2022-10-20,/blog,Social Media,Mobile,UK,4683,8386,50.99,5.38,2720,160,7287
+2020-09-27,/contact,Social Media,Desktop,France,3443,2100,88.71,1.52,1219,86,1480
+2021-08-26,/products,Direct,Desktop,USA,4170,2810,84.81,4.52,942,20,2425
+2020-09-09,/blog,Paid Search,Mobile,Germany,4899,7100,43.49,4.8,1002,310,5370
+2020-07-22,/pricing,Direct,Mobile,UK,1570,1649,21.87,7.47,1304,75,1193
+2020-12-19,/home,Direct,Desktop,India,680,8938,19.02,8.48,833,440,7502
+2020-04-24,/home,Social Media,Desktop,India,2394,5217,25.4,5.68,2096,385,4308
+2022-08-09,/contact,Social Media,Mobile,Canada,3247,8199,65.36,1.32,1921,140,7178
+2021-08-22,/home,Organic Search,Mobile,Germany,4349,6252,28.2,2.75,544,125,5296
+2022-09-10,/home,Email,Desktop,India,1779,2296,34.02,2.07,796,250,1976
+2019-10-08,/products,Social Media,Mobile,Germany,3606,9095,43.15,1.68,2534,387,6880
+2021-01-03,/home,Paid Search,Mobile,India,2844,6604,82.62,3.98,1904,83,4857
+2021-02-06,/blog,Organic Search,Mobile,India,3456,3531,21.1,2.68,2442,433,3002
+2021-04-18,/home,Referral,Mobile,India,4145,7662,5.43,2.57,2647,370,6600
+2020-01-04,/products,Organic Search,Mobile,USA,1343,5305,10.11,1.02,2917,47,4764
+2020-08-27,/signup,Social Media,Mobile,Canada,3218,3178,81.91,0.67,2638,378,2487
+2020-12-21,/contact,Organic Search,Tablet,Canada,2241,3039,60.04,1.48,2241,77,2353
+2020-10-08,/login,Referral,Desktop,Canada,3159,3584,28.21,2.14,2685,29,3065
+2020-06-19,/contact,Organic Search,Mobile,India,4648,885,20.06,4.59,706,284,680
+2020-05-03,/contact,Organic Search,Tablet,India,3059,7731,30.01,5.35,1932,135,6851
+2022-12-02,/home,Organic Search,Mobile,USA,2365,4483,14.76,1.84,2442,139,3908
+2019-11-13,/blog,Social Media,Mobile,India,2579,7936,85.03,4.54,2793,40,6236
+2022-12-05,/login,Direct,Mobile,USA,4746,7910,71.66,3.75,1846,485,6725
+2021-03-21,/pricing,Organic Search,Desktop,France,1735,1819,44.3,2.24,317,281,1548
+2021-08-12,/signup,Social Media,Mobile,India,1857,7068,78.52,0.56,2266,49,5093
+2021-03-06,/pricing,Organic Search,Mobile,Australia,4552,1631,26.2,4.94,1812,257,1436
+2019-02-03,/home,Paid Search,Mobile,India,2170,9267,65.96,7.01,2130,310,7423
+2021-09-03,/products,Organic Search,Desktop,Canada,2949,4913,77.77,2.65,426,359,4251
+2022-01-25,/home,Organic Search,Mobile,USA,3351,9757,35.33,1.75,1635,439,7454
+2021-01-01,/home,Social Media,Mobile,UK,3830,9635,69.38,8.93,1513,269,8470
+2020-09-13,/home,Organic Search,Mobile,France,2589,5198,30.08,3.11,2490,133,4043
+2022-01-26,/home,Direct,Mobile,India,1731,362,30.4,2.62,538,233,254
+2020-10-13,/products,Social Media,Desktop,Germany,2916,2174,14.1,8.64,771,127,1915
+2019-11-12,/home,Organic Search,Desktop,France,1115,3491,42.4,8.26,995,103,2507
+2019-08-07,/blog,Referral,Mobile,USA,1448,8661,67.03,4.76,2136,253,6616
+2022-05-21,/about,Social Media,Mobile,Germany,4711,831,84.92,5.15,1685,94,740
+2021-05-01,/blog,Organic Search,Desktop,USA,3187,1105,56.32,2.57,1090,336,984
+2022-05-21,/products,Organic Search,Desktop,USA,2939,2214,78.37,1.24,2323,216,1804
+2020-02-24,/products,Email,Desktop,Australia,435,8096,74.91,5.95,2164,60,6690
+2021-09-25,/login,Email,Mobile,UK,4692,404,19.73,1.43,1727,479,319
+2019-04-12,/contact,Referral,Mobile,UK,995,781,46.29,4.77,2932,267,592
+2020-03-04,/home,Organic Search,Tablet,UK,3646,5875,14.94,9.43,1048,240,4499
+2022-11-11,/about,Direct,Mobile,India,951,9232,62.98,9.55,1827,12,7704
+2020-02-28,/signup,Social Media,Mobile,India,1787,5547,85.74,2.77,2334,146,4718
+2021-10-23,/about,Direct,Mobile,USA,2031,2843,16.65,6.43,1006,427,2440
+2019-04-22,/home,Organic Search,Desktop,USA,3846,8217,67.38,5.0,1639,239,7050
+2022-12-12,/home,Organic Search,Mobile,India,2527,2497,58.74,8.82,1211,88,1793
+2022-12-21,/home,Paid Search,Tablet,Australia,1668,1074,54.61,3.08,2570,94,858
+2022-10-06,/about,Organic Search,Desktop,USA,4100,5760,38.16,0.54,1918,314,4098
+2019-06-19,/home,Direct,Mobile,France,2838,889,35.19,2.04,602,292,720
+2020-06-22,/about,Organic Search,Mobile,India,3598,4200,8.85,3.82,1683,24,3311
+2022-10-19,/products,Organic Search,Mobile,India,4013,9814,23.52,3.5,744,271,8612
+2020-09-06,/contact,Direct,Tablet,USA,1166,871,6.29,8.02,366,165,671
+2019-05-03,/about,Direct,Mobile,Australia,4480,8127,54.42,6.97,2695,426,5879
+2022-11-05,/contact,Social Media,Desktop,USA,2544,1371,14.0,3.35,817,496,999
+2022-10-29,/home,Social Media,Desktop,Australia,4207,5791,79.21,4.85,2983,249,4936
+2020-01-12,/blog,Organic Search,Mobile,Canada,3473,9335,49.47,1.41,2658,86,7689
+2022-10-04,/home,Organic Search,Mobile,Australia,4069,6542,64.47,9.03,2021,141,4712
+2021-03-15,/signup,Social Media,Mobile,France,2646,1649,39.92,9.39,2355,133,1182
+2019-06-09,/products,Direct,Mobile,India,853,2739,52.65,9.81,1553,472,2301
+2021-02-01,/contact,Referral,Mobile,UK,2182,4159,85.13,8.75,2854,278,2972
+2021-10-10,/contact,Social Media,Mobile,Canada,2874,6485,12.03,2.15,172,125,5605
+2020-04-21,/contact,Social Media,Desktop,UK,2996,5632,26.58,0.94,2439,315,4738
+2019-04-27,/products,Direct,Mobile,UK,4285,4460,71.3,6.01,1918,490,3195
+2021-03-24,/contact,Social Media,Desktop,Canada,875,2561,13.39,9.17,1721,395,1836
+2019-11-17,/home,Organic Search,Desktop,Australia,1725,6364,11.43,2.18,1132,140,5711
+2021-11-07,/products,Referral,Desktop,USA,3169,3870,35.73,0.57,1778,355,2999
+2020-04-14,/signup,Social Media,Mobile,USA,517,1953,12.83,8.15,2357,102,1512
+2021-12-06,/home,Social Media,Mobile,Germany,214,8300,54.73,1.23,2046,225,7159
+2019-11-06,/blog,Organic Search,Mobile,Germany,716,2138,24.23,4.43,2192,389,1902
+2022-11-02,/products,Referral,Desktop,USA,4074,8762,81.13,6.95,1198,62,7861
+2022-05-30,/products,Organic Search,Mobile,USA,3367,6176,71.6,2.75,2138,293,5254
+2019-12-22,/home,Social Media,Desktop,India,925,6788,64.47,1.3,1964,383,5262
+2022-03-24,/home,Organic Search,Mobile,Germany,1616,8816,57.44,7.82,303,305,6318
+2021-07-18,/products,Organic Search,Tablet,India,3246,6504,78.39,6.49,56,253,5564
+2021-06-09,/products,Email,Desktop,USA,512,7545,23.96,9.89,2825,179,6124
+2020-10-16,/contact,Referral,Desktop,UK,828,8075,79.21,3.77,2166,39,6338
+2020-01-30,/about,Email,Mobile,India,3448,9286,72.11,1.09,591,263,8183
+2022-09-23,/about,Referral,Desktop,India,2908,6833,68.59,7.48,138,188,4935
+2021-02-08,/login,Organic Search,Mobile,Germany,775,797,52.71,5.46,1988,7,636
+2021-11-18,/contact,Social Media,Mobile,India,3565,3262,25.93,2.53,262,103,2291
+2020-01-30,/pricing,Organic Search,Mobile,USA,2604,2536,41.0,7.93,2931,224,2013
+2019-12-25,/home,Organic Search,Mobile,Germany,3067,772,72.45,2.44,315,33,549
+2022-09-01,/home,Paid Search,Mobile,Germany,2886,7721,7.7,2.98,2390,235,5588
+2022-04-13,/home,Organic Search,Mobile,USA,1222,6371,71.47,1.38,1280,462,4609
+2019-03-09,/contact,Paid Search,Mobile,India,4179,7297,25.41,4.29,2430,227,6055
+2019-12-06,/contact,Social Media,Mobile,India,1671,2290,17.27,4.48,1054,187,1945
+2020-07-07,/blog,Organic Search,Mobile,India,2243,6766,14.83,5.39,2144,312,5526
+2021-10-10,/home,Social Media,Desktop,India,1787,4824,7.32,7.24,671,482,4305
+2020-11-12,/contact,Organic Search,Mobile,France,4232,1833,49.5,9.11,476,429,1421
+2021-06-11,/contact,Organic Search,Mobile,UK,3951,1717,23.55,1.81,259,21,1300
+2019-03-18,/signup,Referral,Mobile,UK,3540,3848,89.1,1.02,937,342,3362
+2019-03-13,/blog,Organic Search,Mobile,India,3866,1737,53.83,0.68,1493,39,1294
+2022-08-08,/products,Direct,Desktop,India,2426,3337,16.72,1.86,203,172,2979
+2019-06-25,/contact,Social Media,Mobile,India,3014,7185,63.54,6.75,464,438,5047
+2019-07-26,/login,Social Media,Mobile,Germany,4052,297,81.31,7.41,1230,178,266
+2021-03-06,/pricing,Paid Search,Mobile,USA,695,3950,68.34,7.97,1334,85,2799
+2019-06-08,/home,Direct,Desktop,Canada,828,8735,11.5,2.82,818,132,7671
+2019-09-21,/products,Social Media,Mobile,USA,1465,8374,81.15,3.41,1032,350,6746
+2021-01-17,/contact,Email,Desktop,Germany,4592,8303,72.48,5.09,1561,12,7461
+2019-05-14,/products,Direct,Desktop,India,798,5613,18.46,1.1,628,27,4012
+2022-09-21,/home,Referral,Mobile,USA,495,4866,9.4,6.31,2837,83,3945
+2020-10-07,/home,Email,Desktop,USA,4271,810,52.37,9.85,2260,480,724
+2021-12-26,/home,Organic Search,Desktop,India,4460,1927,18.26,3.93,1088,463,1551
+2021-09-15,/products,Social Media,Desktop,Canada,2602,2054,75.94,7.65,2292,317,1696
+2019-10-26,/products,Social Media,Mobile,USA,1919,5255,35.46,5.25,591,348,4410
+2020-03-01,/home,Referral,Mobile,Germany,817,2524,82.6,1.71,408,342,1996
+2021-10-30,/blog,Social Media,Mobile,Canada,2882,9569,53.08,6.03,899,279,7899
+2020-06-24,/signup,Organic Search,Desktop,India,3677,9483,20.53,3.35,476,353,7746
+2022-10-24,/contact,Social Media,Mobile,USA,243,5974,16.87,0.83,2594,262,5259
+2020-11-04,/login,Organic Search,Mobile,Germany,3240,6719,54.0,6.53,2925,165,4764
+2019-09-10,/home,Social Media,Desktop,India,4591,1949,69.76,8.66,535,292,1474
+2021-12-11,/home,Social Media,Mobile,France,3038,981,71.43,3.78,1881,67,873
+2022-01-30,/products,Organic Search,Mobile,Germany,3736,7748,28.44,4.21,1522,225,6803
+2022-07-01,/contact,Organic Search,Mobile,India,3322,7023,22.36,8.96,1486,169,5556
+2020-02-17,/contact,Organic Search,Mobile,USA,1267,2305,6.42,8.23,379,85,1899
+2020-01-24,/contact,Email,Mobile,UK,2716,4067,62.73,7.29,1805,132,3073
+2020-07-08,/home,Direct,Desktop,USA,1162,7393,11.51,2.86,2986,447,5453
+2019-12-22,/blog,Email,Mobile,USA,2256,5176,40.76,9.15,1220,177,4103
+2021-08-11,/home,Referral,Mobile,India,3082,2313,56.14,1.97,308,489,1783
+2019-03-06,/home,Organic Search,Mobile,UK,3394,6079,84.65,6.45,2389,342,4965
+2020-06-25,/home,Organic Search,Tablet,France,4829,4170,31.5,0.77,192,251,2984
+2019-07-31,/blog,Referral,Desktop,India,1256,9459,26.23,6.62,2066,14,8465
+2020-01-30,/home,Direct,Desktop,USA,832,7464,60.6,3.13,2844,222,6697
+2021-09-13,/login,Referral,Mobile,UK,4430,1777,57.64,4.77,676,378,1492
+2020-03-29,/login,Direct,Mobile,UK,4946,9403,33.23,3.78,1438,200,7590
+2021-07-15,/home,Referral,Mobile,India,1053,2474,83.89,2.14,139,106,1885
+2019-02-06,/pricing,Social Media,Desktop,India,2639,5069,76.81,6.41,769,249,4373
+2019-08-06,/products,Referral,Desktop,India,3424,6944,24.04,8.88,530,436,5812
+2019-04-25,/contact,Social Media,Mobile,India,3401,2626,25.33,9.61,2181,408,1924
+2020-12-04,/signup,Email,Desktop,USA,1642,5746,48.55,2.33,1150,88,5069
+2022-08-18,/home,Email,Desktop,India,1291,7052,70.75,7.32,722,124,6097
+2020-10-15,/pricing,Organic Search,Desktop,Australia,3093,2751,8.74,6.81,566,112,2448
+2022-10-12,/products,Social Media,Mobile,India,2781,6611,63.93,3.76,2582,468,5587
+2020-08-24,/contact,Organic Search,Mobile,Germany,1317,207,60.1,0.68,1663,136,170
+2022-11-14,/home,Social Media,Mobile,USA,1640,8287,24.68,7.05,831,246,6494
+2022-10-04,/contact,Social Media,Mobile,UK,3336,2755,62.92,9.48,2201,495,2442
+2019-04-25,/products,Social Media,Desktop,USA,2486,675,84.92,6.51,2085,165,589
+2021-02-28,/contact,Direct,Mobile,France,3819,5616,8.98,4.64,2436,149,3982
+2022-11-19,/home,Referral,Mobile,India,1488,8876,32.17,5.49,736,362,6260
+2021-03-18,/home,Email,Mobile,UK,1956,7439,42.25,2.4,1639,342,5767
+2020-03-30,/products,Organic Search,Desktop,India,1465,6910,81.44,7.63,949,432,5957
+2021-01-30,/home,Email,Mobile,France,599,5200,86.79,7.59,1551,67,4667
+2019-03-29,/products,Social Media,Mobile,USA,1780,4854,42.75,1.88,2704,220,3544
+2019-03-18,/products,Organic Search,Mobile,Germany,610,8278,68.75,8.84,272,270,6778
+2021-10-12,/home,Social Media,Mobile,India,4412,6263,50.19,3.06,1126,320,4861
+2019-12-05,/home,Social Media,Mobile,France,1424,2485,50.71,9.83,1150,309,2222
+2021-11-06,/home,Organic Search,Mobile,Australia,1255,5423,28.64,4.14,1791,413,4709
+2019-05-02,/contact,Organic Search,Tablet,India,1927,7171,23.44,2.19,552,348,6222
+2021-02-11,/home,Direct,Mobile,India,3241,3725,29.48,3.84,1389,19,2957
+2021-08-11,/pricing,Direct,Desktop,UK,3586,3022,52.29,4.68,2919,288,2366
+2020-03-12,/contact,Organic Search,Desktop,USA,1910,5143,7.48,1.16,673,488,3881
+2021-12-21,/login,Organic Search,Mobile,India,3023,6730,82.12,5.99,1936,491,4787
+2021-10-18,/products,Email,Desktop,Germany,2314,458,18.28,6.18,2262,99,400
+2021-12-08,/about,Email,Mobile,India,4286,482,23.71,7.52,1100,251,416
+2020-07-18,/home,Direct,Mobile,India,813,2098,49.05,0.78,1143,469,1888
+2020-01-07,/contact,Organic Search,Desktop,India,3702,4335,65.36,5.64,2035,76,3899
+2022-12-10,/login,Social Media,Mobile,France,4234,6829,13.14,1.0,1438,134,5539
+2020-12-17,/contact,Social Media,Mobile,Germany,3622,3400,32.0,7.16,1379,391,2903
+2022-09-10,/home,Social Media,Desktop,USA,4368,5310,87.34,1.03,1197,411,4720
+2019-10-26,/home,Direct,Mobile,India,4848,7367,27.3,9.16,68,172,6409
+2021-11-01,/contact,Social Media,Mobile,Canada,4949,812,31.61,7.17,1330,362,609
+2019-02-17,/contact,Organic Search,Mobile,Canada,1343,887,76.1,5.32,1095,200,701
+2022-08-02,/contact,Organic Search,Mobile,USA,3809,3890,9.27,4.69,1038,216,2823
+2020-09-17,/pricing,Social Media,Mobile,USA,1181,9004,44.49,1.74,2547,375,8021
+2021-11-07,/products,Social Media,Tablet,India,555,2507,37.27,3.26,2649,207,2059
+2019-03-18,/signup,Social Media,Mobile,India,994,7333,31.91,8.76,1623,73,5468
+2019-05-17,/contact,Social Media,Desktop,India,1484,6709,29.28,9.09,1121,10,5598
+2019-11-15,/contact,Paid Search,Mobile,India,2058,6106,12.77,0.51,2792,286,5029
+2019-06-13,/blog,Organic Search,Mobile,India,3172,2791,31.76,6.14,2684,255,2154
+2022-02-28,/blog,Organic Search,Mobile,UK,2096,7383,8.66,7.33,2818,11,5336
+2022-08-22,/login,Organic Search,Mobile,India,4385,5448,71.38,6.38,1256,379,4545
+2022-08-24,/login,Referral,Desktop,UK,604,8966,38.85,1.28,1508,478,7209
+2021-02-07,/contact,Social Media,Mobile,France,1314,5308,42.73,2.57,2204,77,4535
+2019-05-18,/blog,Social Media,Mobile,Germany,1631,3804,80.96,2.88,1261,434,3059
+2021-07-27,/blog,Organic Search,Mobile,India,3540,869,60.93,8.4,825,171,756
+2021-04-15,/blog,Organic Search,Desktop,Germany,923,4564,5.69,4.9,1909,95,3699
+2020-03-04,/blog,Direct,Mobile,Australia,1028,7529,85.17,5.12,1916,305,6115
+2019-03-14,/home,Organic Search,Mobile,Germany,233,1483,25.16,9.38,1210,372,1298
+2019-05-01,/home,Paid Search,Desktop,Australia,2205,1123,14.15,6.55,1931,272,877
+2019-03-29,/products,Social Media,Mobile,Australia,3727,1325,70.29,9.04,2995,418,963
+2019-06-29,/about,Direct,Mobile,UK,4880,1729,47.54,4.84,2433,384,1220
+2021-05-13,/home,Organic Search,Mobile,Germany,1952,9986,41.87,1.92,2704,412,8498
+2019-09-04,/about,Organic Search,Desktop,Australia,4275,8638,26.21,9.33,2935,178,7118
+2021-11-07,/about,Organic Search,Mobile,UK,3033,3911,51.54,4.86,1830,63,3288
+2022-11-11,/contact,Organic Search,Mobile,India,3384,8204,28.32,2.23,651,131,6092
+2021-06-27,/products,Social Media,Mobile,Canada,4398,9952,81.63,3.37,1644,342,7238
+2022-08-03,/blog,Organic Search,Mobile,India,2911,6474,23.29,0.98,2500,411,4551
+2021-06-08,/home,Social Media,Tablet,India,1350,4064,80.17,4.95,589,271,3130
+2020-11-23,/about,Social Media,Desktop,USA,3612,8033,52.55,8.6,1145,318,6571
+2022-12-05,/login,Social Media,Mobile,UK,1356,6988,75.42,9.37,1855,331,5440
+2021-08-11,/login,Email,Mobile,Germany,3476,426,65.59,9.36,73,436,335
+2020-07-26,/home,Organic Search,Mobile,Germany,3586,464,64.22,1.69,673,340,409
+2022-11-06,/contact,Organic Search,Mobile,India,3684,9787,32.57,4.13,1885,108,7533
+2021-11-29,/pricing,Organic Search,Mobile,India,1496,845,24.88,0.77,1129,272,678
+2022-11-04,/contact,Organic Search,Tablet,UK,3737,7744,22.93,8.62,1035,167,6635
+2019-09-16,/products,Direct,Mobile,India,3430,5769,77.86,3.91,272,396,4496
+2019-12-01,/about,Organic Search,Mobile,UK,2803,3190,74.74,6.5,228,179,2630
+2021-10-06,/products,Organic Search,Mobile,India,570,2704,42.45,7.29,2897,57,2359
+2022-02-07,/home,Paid Search,Mobile,UK,1453,9546,16.25,4.58,2531,479,8495
+2020-08-17,/products,Organic Search,Mobile,Germany,2883,787,37.49,3.41,2010,420,574
+2022-11-08,/contact,Direct,Mobile,India,2931,9377,57.64,9.64,1523,497,8302
+2021-05-11,/home,Organic Search,Mobile,India,457,4279,43.62,9.66,842,78,3416
+2021-06-14,/pricing,Organic Search,Desktop,Australia,3119,3548,71.32,3.25,933,459,2667
+2019-11-15,/pricing,Email,Mobile,India,767,6499,89.8,5.06,2589,60,5146
+2019-10-02,/home,Social Media,Desktop,India,4568,4031,21.25,9.74,1262,368,3612
+2022-09-07,/signup,Direct,Desktop,France,1245,9633,44.07,0.55,1651,120,7692
+2022-05-07,/home,Organic Search,Desktop,USA,4285,8581,41.63,4.42,859,206,6571
+2022-06-26,/home,Organic Search,Mobile,India,3819,9372,30.88,1.45,1010,33,7748
+2019-03-30,/signup,Direct,Desktop,India,2845,1915,21.84,5.34,469,69,1432
+2021-09-04,/home,Social Media,Mobile,India,639,6650,10.58,0.73,2746,16,4756
+2022-10-15,/home,Social Media,Desktop,UK,2879,5633,80.41,4.37,1237,495,4088
+2020-12-02,/home,Social Media,Desktop,USA,4236,1298,40.69,2.6,1328,496,942
+2021-08-30,/contact,Social Media,Mobile,USA,4935,7296,47.24,5.57,2573,19,5329
+2022-01-09,/contact,Social Media,Mobile,India,3875,2526,82.94,9.96,1490,456,1838
+2020-12-30,/home,Organic Search,Desktop,Germany,2608,9287,70.98,8.11,2267,314,7691
+2020-10-09,/contact,Social Media,Mobile,India,2879,6616,16.09,8.53,1390,68,4872
+2019-04-22,/about,Direct,Mobile,India,1024,7180,53.06,6.54,2271,214,5522
+2020-04-02,/about,Social Media,Mobile,India,3056,6963,42.59,0.89,2567,160,6123
+2022-12-10,/home,Social Media,Desktop,USA,1681,1874,72.76,2.46,2442,101,1489
+2020-11-16,/products,Referral,Mobile,India,3424,8150,66.56,9.29,2542,375,6793
+2020-09-02,/about,Social Media,Desktop,USA,4585,9322,63.68,3.98,1091,205,6847
+2022-08-19,/contact,Social Media,Mobile,UK,355,9115,33.95,1.48,1143,144,6731
+2022-06-14,/contact,Direct,Mobile,India,4904,6249,73.42,7.17,1411,56,4425
+2020-04-21,/products,Social Media,Mobile,USA,1938,1289,9.45,3.34,2725,82,946
+2022-01-22,/home,Direct,Mobile,UK,2044,4778,18.57,3.05,641,480,3611
+2020-09-25,/contact,Social Media,Desktop,Canada,109,9327,33.53,9.98,576,384,6859
+2020-11-09,/home,Social Media,Tablet,India,2971,355,11.53,8.65,2553,268,255
+2020-05-09,/products,Referral,Mobile,Canada,897,9462,24.97,4.38,1342,493,6852
+2022-09-19,/products,Social Media,Mobile,USA,1115,2158,75.56,9.81,1704,410,1709
+2020-10-03,/about,Direct,Tablet,UK,1924,6544,85.6,6.68,860,453,4851
+2020-06-06,/products,Social Media,Mobile,USA,4569,5979,30.89,7.55,237,186,4621
+2022-02-09,/blog,Direct,Mobile,Australia,3236,6344,27.48,0.8,1642,5,5080
+2020-12-18,/home,Referral,Mobile,Germany,2293,5263,28.79,1.66,2808,352,4411
+2022-03-17,/contact,Direct,Mobile,Australia,323,4030,28.61,6.51,578,349,2853
+2019-04-29,/products,Social Media,Mobile,Australia,4258,9246,8.05,9.04,483,109,7950
+2021-12-03,/products,Social Media,Mobile,India,4025,9031,83.79,6.43,2385,482,7456
+2019-09-28,/blog,Social Media,Mobile,USA,4884,9994,23.16,1.77,1991,406,7159
+2019-01-06,/signup,Referral,Desktop,France,4100,6859,40.7,1.6,2596,137,6000
+2021-03-30,/login,Social Media,Mobile,India,1733,641,5.82,8.52,1854,50,567
+2020-10-02,/contact,Social Media,Desktop,Australia,2252,6240,77.93,1.82,352,402,4444
+2021-01-04,/contact,Organic Search,Mobile,UK,610,6125,67.15,5.44,136,50,4627
+2021-09-09,/signup,Social Media,Tablet,India,484,7558,85.47,0.85,2927,475,6509
+2020-10-16,/products,Direct,Mobile,India,504,4828,71.44,1.27,487,86,4102
+2020-03-04,/products,Social Media,Desktop,Australia,4713,6570,31.67,6.89,2638,67,4841
+2020-10-03,/contact,Paid Search,Mobile,UK,4671,9728,26.07,7.05,1095,83,7217
+2022-11-03,/about,Organic Search,Desktop,USA,2100,1148,64.31,3.74,882,466,889
+2022-09-16,/contact,Social Media,Desktop,USA,2856,8379,35.95,2.55,846,41,6677
+2022-03-17,/home,Referral,Mobile,India,1768,6315,53.13,8.23,609,218,5201
+2019-09-24,/home,Social Media,Mobile,Germany,1560,659,5.53,2.56,811,56,510
+2019-04-15,/blog,Social Media,Mobile,France,3736,7768,10.26,5.65,1748,225,6156
+2019-05-07,/contact,Email,Mobile,UK,2824,4846,50.51,9.7,2564,195,4117
+2021-09-28,/contact,Social Media,Tablet,India,4909,592,53.12,1.9,1174,247,419
+2020-02-22,/signup,Social Media,Mobile,India,4278,1987,68.87,9.44,2772,165,1491
+2019-10-23,/home,Referral,Mobile,UK,2148,7574,16.22,2.24,734,61,6382
+2020-06-09,/pricing,Social Media,Desktop,France,4246,1338,48.62,5.89,1214,262,1176
+2019-11-24,/about,Direct,Mobile,USA,4880,4941,21.53,4.08,187,111,3964
+2022-08-18,/blog,Referral,Mobile,Germany,816,7618,12.92,9.67,627,252,6143
+2020-04-02,/about,Organic Search,Tablet,Germany,4644,6562,39.89,3.1,759,198,4734
+2019-08-10,/contact,Referral,Mobile,USA,4683,2654,18.88,4.3,277,177,2095
+2021-02-19,/home,Organic Search,Desktop,India,1923,9858,23.85,9.84,2378,435,7951
+2022-01-22,/about,Email,Mobile,India,2181,3874,31.99,5.6,2781,25,2900
+2021-06-02,/signup,Paid Search,Mobile,India,3519,1577,27.05,5.27,877,409,1189
+2019-08-11,/signup,Organic Search,Mobile,USA,1674,6901,12.45,2.95,480,245,5351
+2022-04-10,/blog,Social Media,Mobile,India,349,2797,12.64,7.16,1113,18,1969
+2020-12-26,/products,Organic Search,Mobile,India,773,341,21.43,0.64,1759,264,261
+2022-01-14,/pricing,Direct,Tablet,India,4633,2859,9.3,0.97,1736,316,2122
+2020-10-16,/home,Organic Search,Desktop,UK,2265,4796,58.25,6.19,1284,19,3671
+2019-03-15,/contact,Paid Search,Tablet,India,870,9231,29.42,3.75,351,105,6683
+2021-10-22,/home,Referral,Mobile,India,4062,5861,28.78,9.56,1159,236,5147
+2020-10-11,/contact,Organic Search,Mobile,UK,4463,6342,33.22,9.08,1470,305,5192
+2021-10-21,/products,Social Media,Mobile,India,2084,5826,61.34,7.28,582,463,4869
+2019-09-03,/home,Social Media,Mobile,India,1177,8987,79.0,8.27,818,245,7709
+2019-12-05,/pricing,Social Media,Desktop,India,335,8672,69.52,6.84,1988,80,6935
+2021-05-10,/contact,Referral,Desktop,USA,488,623,66.84,1.69,1454,149,447
+2019-05-21,/home,Email,Mobile,Australia,3137,7199,46.17,7.77,493,396,5813
+2020-05-17,/pricing,Social Media,Desktop,USA,4958,4449,63.97,2.5,309,395,3636
+2022-06-23,/products,Direct,Tablet,India,1948,1950,51.98,3.57,1588,9,1656
+2019-01-07,/home,Organic Search,Mobile,USA,4819,4957,23.38,8.28,1381,320,3898
+2022-10-12,/blog,Social Media,Mobile,UK,2914,2167,22.73,5.6,2836,223,1572
+2021-08-07,/contact,Direct,Mobile,UK,3474,4288,30.19,8.67,2893,413,3245
+2022-01-09,/home,Organic Search,Mobile,India,3378,4378,82.42,2.52,119,263,3383
+2022-02-23,/about,Organic Search,Desktop,USA,1352,7989,51.53,6.27,1527,148,6624
+2019-02-01,/contact,Referral,Tablet,USA,4081,3146,67.38,1.3,1512,277,2561
+2020-05-09,/signup,Organic Search,Mobile,Germany,4773,9841,34.46,6.61,1898,273,7590
+2021-06-09,/home,Direct,Desktop,USA,2222,5594,39.66,7.74,530,193,5020
+2022-11-05,/contact,Social Media,Mobile,USA,4630,8080,15.67,6.06,1217,431,6635
+2019-09-02,/signup,Referral,Mobile,Germany,2250,5275,19.56,3.03,2121,171,3943
+2021-12-01,/home,Direct,Desktop,USA,4959,7430,75.33,0.8,2843,264,5352
+2019-09-17,/home,Email,Desktop,India,1429,1731,54.71,1.63,2942,450,1265
+2022-04-04,/about,Social Media,Mobile,India,1458,3190,33.69,6.41,1248,309,2390
+2021-01-22,/blog,Social Media,Tablet,USA,2582,7355,73.24,9.38,2422,25,5385
+2022-01-10,/blog,Organic Search,Mobile,Canada,4642,4693,25.95,2.46,1942,468,3460
+2019-01-26,/home,Organic Search,Mobile,Germany,2117,9535,87.96,7.48,1744,349,7218
+2021-09-28,/blog,Email,Mobile,Australia,1431,1133,34.31,8.73,1933,475,832
+2020-03-04,/about,Social Media,Desktop,India,4444,1660,33.67,5.45,1421,355,1460
+2022-10-19,/products,Social Media,Desktop,Germany,4361,2923,31.51,6.86,847,25,2093
+2019-08-10,/contact,Email,Mobile,UK,1458,485,15.38,8.24,67,33,390
+2020-07-22,/about,Direct,Mobile,USA,4737,464,14.45,2.98,93,263,363
+2022-12-01,/products,Referral,Mobile,USA,4954,7016,60.09,3.32,204,137,6290
+2019-01-21,/blog,Direct,Mobile,UK,3277,1962,79.39,0.51,916,303,1417
+2020-09-29,/home,Direct,Desktop,India,2228,240,72.19,9.65,792,182,187
+2021-03-28,/home,Social Media,Mobile,UK,2280,6027,16.99,9.22,1901,362,5387
+2021-06-04,/pricing,Referral,Mobile,Germany,4992,8459,51.37,7.76,1475,241,7386
+2020-11-12,/products,Organic Search,Desktop,India,237,1187,13.98,1.25,274,53,1025
+2020-06-18,/products,Email,Desktop,India,3572,8004,8.85,4.75,266,461,6016
+2021-05-01,/blog,Direct,Mobile,USA,2932,7989,60.79,1.47,80,167,5865
+2020-03-18,/home,Referral,Desktop,India,3679,5917,50.49,0.65,1942,118,4933
+2020-02-17,/home,Social Media,Mobile,Canada,3131,3398,11.97,6.35,1132,142,3010
+2019-04-16,/blog,Email,Desktop,UK,4264,5574,7.97,9.63,1965,80,4522
+2020-06-14,/about,Organic Search,Desktop,Germany,2693,4990,89.13,9.08,947,244,4063
+2020-05-09,/about,Organic Search,Desktop,USA,4400,7383,7.55,7.12,494,401,5582
+2019-04-30,/home,Organic Search,Mobile,India,3918,2724,42.78,1.42,1308,351,2326
+2021-03-29,/products,Organic Search,Desktop,India,4238,9477,47.89,3.1,1180,357,6988
+2020-11-30,/products,Organic Search,Mobile,India,3923,2679,14.97,3.54,1264,406,2049
+2021-03-29,/signup,Organic Search,Mobile,Germany,4142,5354,19.37,7.75,2065,61,4203
+2022-10-24,/pricing,Organic Search,Mobile,India,2006,978,34.9,8.12,2627,45,784
+2021-11-15,/home,Organic Search,Tablet,France,860,9977,69.74,4.16,1986,86,7468
+2019-07-18,/home,Referral,Desktop,USA,3545,1692,48.1,4.47,787,98,1223
+2022-05-31,/products,Social Media,Mobile,France,999,860,59.22,0.92,1752,294,707
+2022-04-09,/about,Paid Search,Tablet,Canada,4555,1548,88.74,3.25,923,398,1173
+2022-10-04,/about,Email,Mobile,UK,3047,9691,70.28,4.79,615,52,7910
+2022-02-09,/home,Organic Search,Mobile,Australia,1819,8051,41.92,1.61,2068,471,5884
+2021-09-09,/about,Organic Search,Mobile,Germany,380,7356,42.95,4.81,1935,191,5857
+2020-03-26,/contact,Direct,Mobile,Canada,3366,2244,57.6,8.61,2173,446,1810
+2021-10-18,/contact,Social Media,Desktop,Germany,1987,7568,61.56,6.02,596,475,5376
+2022-03-15,/blog,Organic Search,Mobile,Australia,3366,3716,47.56,1.25,2364,79,2851
+2022-10-14,/about,Organic Search,Mobile,Australia,766,9450,59.81,2.32,366,15,6869
+2022-09-18,/contact,Social Media,Mobile,Germany,4288,9368,7.0,5.01,1909,359,6676
+2022-06-17,/blog,Organic Search,Desktop,India,771,4777,41.52,3.93,74,486,4290
+2019-04-21,/products,Organic Search,Mobile,France,2069,927,28.71,3.91,209,325,709
+2021-09-18,/blog,Social Media,Mobile,USA,4256,7668,15.98,5.53,2693,193,6610
+2019-07-10,/about,Direct,Mobile,Australia,3222,542,13.46,6.05,1187,140,407
+2022-07-09,/products,Social Media,Tablet,USA,4799,1647,56.27,8.07,949,107,1377
+2021-05-15,/blog,Email,Mobile,India,4877,6781,49.51,3.74,2599,302,5778
+2022-11-24,/login,Direct,Desktop,UK,4000,6517,26.55,8.15,1239,264,5338
+2022-12-04,/home,Social Media,Desktop,USA,623,726,45.03,3.72,752,446,577
+2020-01-08,/home,Organic Search,Desktop,India,2493,6948,46.84,1.03,50,289,5436
+2021-03-07,/home,Social Media,Desktop,Australia,3217,605,21.58,5.76,1972,208,466
+2022-10-09,/blog,Organic Search,Desktop,Australia,2693,8186,60.43,6.09,2838,474,7252
+2019-07-07,/login,Organic Search,Desktop,UK,2068,9965,71.38,9.38,2417,412,8631
+2020-11-06,/blog,Organic Search,Desktop,Germany,1853,3940,72.27,7.4,1474,164,3518
+2021-07-16,/signup,Referral,Mobile,USA,2396,2046,56.21,9.22,431,426,1483
+2020-01-21,/contact,Organic Search,Mobile,Germany,2361,1678,48.49,9.13,1791,341,1420
+2020-08-12,/about,Organic Search,Mobile,India,2386,971,10.19,6.24,1876,370,862
+2020-03-22,/blog,Organic Search,Desktop,UK,4302,5725,29.47,5.51,1323,319,4215
+2019-11-28,/home,Email,Mobile,USA,2978,8970,12.93,5.8,1598,151,6398
+2019-07-04,/blog,Organic Search,Mobile,USA,4243,393,86.92,9.79,1628,454,333
+2022-09-02,/products,Organic Search,Desktop,India,3744,2207,16.48,7.85,947,289,1798
+2020-03-03,/signup,Organic Search,Desktop,USA,4532,1385,17.9,1.51,766,431,1203
+2020-10-28,/blog,Social Media,Desktop,India,2155,2594,80.61,7.9,2404,267,1888
+2019-08-31,/about,Social Media,Desktop,India,4820,9502,85.23,2.12,440,150,8163
+2021-03-18,/login,Organic Search,Mobile,UK,1376,4205,70.1,4.75,1749,206,3113
+2021-02-07,/login,Social Media,Mobile,UK,2866,7629,5.46,2.5,2395,254,5590
+2020-08-23,/home,Social Media,Desktop,Germany,402,2461,5.11,7.05,282,352,1804
+2021-04-30,/home,Social Media,Desktop,UK,738,3936,37.14,8.83,1976,376,3396
+2021-03-08,/home,Paid Search,Mobile,USA,155,6916,17.19,3.26,2368,140,5761
+2021-11-20,/about,Direct,Mobile,Australia,4921,5075,6.56,1.28,1369,342,4083
+2022-11-30,/home,Organic Search,Mobile,India,625,9121,44.45,3.34,2774,357,7039
+2019-10-25,/products,Social Media,Mobile,USA,4669,4578,85.16,6.89,755,95,4008
+2020-12-28,/blog,Social Media,Mobile,India,4223,8015,32.52,3.62,283,428,6240
+2019-11-11,/about,Organic Search,Desktop,India,2225,3651,61.2,3.14,1441,369,3152
+2020-02-28,/products,Referral,Mobile,USA,3387,7816,60.44,2.25,2942,226,6158
+2020-06-08,/blog,Direct,Mobile,India,464,3000,26.34,5.23,1305,192,2326
+2021-01-30,/home,Referral,Mobile,UK,4721,8533,60.29,3.12,1946,302,6763
+2021-08-19,/home,Social Media,Mobile,India,1746,5610,23.05,7.44,2588,313,4265
+2020-11-03,/pricing,Social Media,Mobile,Canada,1018,1655,15.37,1.23,2600,492,1406
+2021-06-12,/products,Referral,Desktop,India,2897,7092,64.62,6.81,939,388,5677
+2020-08-29,/products,Organic Search,Desktop,UK,1631,6008,14.64,2.76,641,376,4485
+2021-05-31,/blog,Email,Mobile,India,3445,6996,89.74,5.15,795,460,6156
+2022-05-29,/home,Referral,Tablet,India,2006,4996,20.59,3.22,1769,117,3881
+2022-10-27,/home,Organic Search,Desktop,USA,3186,5293,55.5,7.37,477,4,4281
+2020-08-16,/home,Social Media,Mobile,India,4680,1525,39.97,9.48,2794,443,1344
+2020-11-25,/contact,Direct,Mobile,USA,2175,5176,15.74,9.21,2743,351,4269
+2020-01-22,/products,Social Media,Mobile,Canada,813,9605,7.37,6.04,781,242,6948
+2020-05-14,/signup,Email,Desktop,USA,1162,1359,57.93,4.89,849,20,1207
+2021-08-29,/contact,Organic Search,Mobile,USA,2076,4850,73.57,8.27,2461,151,4004
+2021-04-29,/contact,Social Media,Desktop,Canada,1396,5187,76.57,6.99,251,127,3978
+2020-08-22,/products,Organic Search,Mobile,Germany,225,4897,46.03,2.24,2979,123,3564
+2022-11-12,/products,Paid Search,Desktop,Germany,4732,540,71.08,8.3,2243,145,464
+2021-05-22,/signup,Social Media,Mobile,USA,3696,4028,62.19,4.57,885,276,3319
+2022-09-08,/contact,Referral,Mobile,Australia,3383,2168,66.56,2.3,2736,309,1749
+2019-07-18,/home,Direct,Desktop,India,1703,903,46.87,3.18,184,393,794
+2020-06-01,/contact,Direct,Mobile,USA,166,5682,58.84,3.04,2723,151,4874
+2021-11-30,/products,Direct,Mobile,France,332,6576,73.47,5.43,1337,359,4803
+2019-08-16,/contact,Paid Search,Tablet,UK,2256,2000,38.82,2.73,2161,110,1525
+2022-01-04,/home,Organic Search,Desktop,India,1269,5663,73.51,1.67,2588,468,4246
+2021-03-06,/contact,Direct,Desktop,USA,2258,5112,55.32,1.68,90,472,4339
+2019-05-31,/contact,Social Media,Mobile,France,4306,4848,19.1,6.04,962,115,3426
+2019-11-23,/products,Organic Search,Mobile,USA,1593,1055,7.1,7.48,1779,187,859
+2020-06-23,/contact,Social Media,Mobile,Canada,4818,3066,35.83,3.55,1024,56,2614
+2022-04-26,/home,Organic Search,Mobile,Canada,4107,382,51.47,0.83,1183,250,334
+2022-08-17,/contact,Organic Search,Tablet,India,2572,3312,76.38,1.71,2465,383,2545
+2019-11-11,/signup,Direct,Desktop,USA,2760,5870,15.84,9.19,1509,406,5073
+2019-08-18,/about,Email,Mobile,UK,2839,4692,73.02,5.19,2090,149,3388
+2020-03-27,/contact,Social Media,Mobile,USA,1861,6023,78.36,4.81,293,451,5236
+2019-05-10,/home,Social Media,Mobile,India,3614,1717,17.81,0.86,2999,161,1246
+2021-01-04,/pricing,Email,Mobile,India,2075,5202,77.39,7.42,215,119,4055
+2019-10-29,/about,Direct,Mobile,France,2462,1556,89.27,5.52,1099,69,1337
+2022-06-12,/pricing,Organic Search,Desktop,USA,976,3829,66.78,2.42,1547,411,2795
+2021-07-31,/pricing,Organic Search,Mobile,Germany,3912,3828,71.71,1.55,777,350,2855
+2019-03-30,/products,Organic Search,Mobile,UK,3548,8410,89.53,4.14,1165,98,7102
+2020-11-01,/about,Referral,Mobile,Australia,1412,6332,56.47,8.45,532,166,5344
+2021-05-11,/about,Social Media,Mobile,France,1560,9524,31.17,8.72,2640,297,7888
+2019-12-29,/home,Organic Search,Mobile,India,2809,6788,76.19,6.23,2497,150,5694
+2019-12-13,/blog,Social Media,Mobile,UK,2424,3511,57.23,7.41,1280,325,2839
+2020-06-18,/blog,Social Media,Desktop,UK,1833,6248,54.4,1.59,2716,463,4688
+2019-10-18,/contact,Organic Search,Mobile,India,1705,6446,26.56,6.09,2976,1,4958
+2022-03-20,/pricing,Organic Search,Mobile,India,2663,1187,69.29,6.84,2198,151,874
+2020-07-30,/products,Paid Search,Tablet,Germany,3521,3521,11.94,2.41,929,400,3104
+2022-06-10,/contact,Organic Search,Mobile,Germany,3617,4815,83.56,8.86,879,364,3932
+2020-02-24,/contact,Email,Mobile,India,2497,8565,32.69,2.35,2074,64,6682
+2022-07-25,/home,Social Media,Mobile,Australia,3835,3941,15.86,3.48,808,325,3123
+2022-12-29,/home,Social Media,Mobile,USA,2970,3252,42.6,6.4,212,68,2893
+2022-03-03,/products,Organic Search,Desktop,UK,1260,6774,8.61,6.56,1246,120,4950
+2021-09-07,/contact,Email,Mobile,UK,4954,926,63.19,7.14,2599,108,757
+2021-05-31,/home,Referral,Mobile,USA,342,3960,81.73,1.56,2644,315,3173
+2020-04-30,/signup,Social Media,Mobile,India,2690,6006,76.17,8.57,1357,246,4939
+2022-04-13,/signup,Organic Search,Mobile,India,1163,2075,15.83,5.56,2478,433,1460
+2019-05-28,/about,Social Media,Tablet,Australia,4424,7193,15.73,4.98,2967,92,6290
+2021-07-24,/home,Organic Search,Mobile,India,2695,4233,74.14,9.82,2045,267,3752
+2021-02-07,/login,Email,Mobile,India,1019,5643,83.56,7.53,1984,102,4588
+2019-06-12,/home,Organic Search,Mobile,Australia,105,1189,44.16,1.62,1606,430,998
+2019-09-19,/products,Paid Search,Desktop,Germany,567,3944,47.41,7.69,2706,450,3488
+2019-03-31,/pricing,Direct,Desktop,India,4270,8811,32.05,1.4,356,111,7414
+2021-04-15,/blog,Organic Search,Desktop,India,103,793,81.01,0.76,1412,320,579
+2021-10-17,/contact,Organic Search,Mobile,India,745,1974,59.82,4.33,2152,410,1609
+2019-04-07,/home,Direct,Mobile,Canada,217,1135,29.5,9.94,382,303,932
+2019-04-14,/home,Direct,Mobile,USA,3028,4008,30.4,2.16,2224,343,3146
+2022-02-18,/home,Organic Search,Mobile,UK,2651,531,80.75,6.89,2802,61,450
+2021-04-18,/blog,Social Media,Desktop,UK,4389,8122,6.16,2.15,292,299,7203
+2021-02-04,/contact,Organic Search,Mobile,UK,946,2902,32.43,7.39,1934,402,2569
+2022-07-28,/pricing,Social Media,Mobile,India,2862,6089,52.12,5.3,2697,442,4811
+2022-09-07,/products,Paid Search,Mobile,UK,1241,5254,17.6,6.96,1482,135,3797
+2021-01-13,/home,Direct,Mobile,India,1910,4068,12.83,2.43,2600,54,3649
+2021-11-14,/products,Organic Search,Mobile,USA,823,4400,74.3,7.58,2701,107,3818
+2021-11-19,/home,Organic Search,Mobile,India,324,401,81.02,9.96,352,302,291
+2021-11-17,/products,Direct,Mobile,India,4727,2697,75.01,6.82,284,257,2385
+2019-10-08,/contact,Organic Search,Mobile,UK,4308,2042,81.4,5.19,2236,252,1785
+2022-01-17,/pricing,Social Media,Mobile,France,4754,9301,52.01,9.27,244,221,7476
+2022-01-08,/products,Social Media,Mobile,Canada,2148,4858,74.04,0.65,1600,477,3975
+2022-12-25,/contact,Referral,Mobile,UK,4849,7744,37.64,7.43,1842,368,6039
+2020-12-13,/home,Direct,Mobile,Australia,4515,7918,61.63,8.94,696,166,5629
+2020-01-10,/signup,Email,Mobile,USA,1673,970,89.05,1.09,2098,428,744
+2019-04-16,/pricing,Direct,Mobile,India,1928,3355,24.19,4.78,610,159,2887
+2022-07-06,/contact,Direct,Tablet,Australia,2017,1828,38.14,2.44,1169,448,1281
+2020-11-29,/signup,Organic Search,Mobile,USA,4334,586,45.8,5.88,762,165,449
+2020-01-02,/home,Social Media,Mobile,Australia,2126,6231,16.73,6.67,462,204,4858
+2022-09-06,/about,Direct,Mobile,India,3844,6639,11.89,3.37,587,266,5361
+2021-12-20,/products,Email,Desktop,France,1001,6601,75.53,4.87,1928,137,5835
+2021-06-27,/contact,Direct,Mobile,France,4885,4208,88.03,3.15,2526,367,3237
+2021-10-10,/blog,Organic Search,Mobile,India,2139,2666,39.4,4.01,284,442,2051
+2021-05-14,/contact,Social Media,Desktop,UK,109,2482,12.45,2.02,2446,345,2103
+2022-03-24,/contact,Organic Search,Mobile,Germany,360,2056,10.59,8.91,1829,247,1625
+2022-10-18,/home,Paid Search,Mobile,USA,1773,8180,80.76,0.6,1943,54,6093
+2020-03-12,/home,Organic Search,Mobile,USA,2319,2198,44.42,8.88,1554,403,1737
+2021-02-27,/contact,Organic Search,Mobile,India,2160,5676,32.2,5.93,1912,208,4133
+2020-12-15,/about,Organic Search,Desktop,UK,3813,9628,45.5,3.65,2493,16,7079
+2021-10-06,/signup,Organic Search,Desktop,India,1719,4869,32.06,7.37,1424,67,3894
+2019-07-19,/home,Social Media,Mobile,Germany,420,9542,46.57,5.32,465,132,7479
+2022-08-14,/home,Referral,Mobile,India,1442,4518,78.06,5.24,1959,187,3989
+2021-06-12,/pricing,Organic Search,Mobile,UK,2476,7264,55.35,1.55,965,406,5611
+2019-07-24,/about,Organic Search,Tablet,Australia,2932,7646,64.05,4.2,130,429,6240
+2021-12-09,/home,Organic Search,Tablet,USA,2924,1631,36.0,2.79,2133,307,1348
+2022-06-03,/products,Organic Search,Desktop,UK,2094,5824,67.77,0.65,1140,137,4092
+2020-08-29,/home,Referral,Mobile,India,3058,7661,61.66,3.92,2738,173,6379
+2022-04-09,/signup,Email,Mobile,India,2138,2019,15.16,1.35,2979,411,1485
+2021-05-04,/home,Social Media,Desktop,India,3590,1330,53.67,2.94,1740,96,1187
+2022-08-09,/signup,Organic Search,Mobile,UK,3777,6763,26.82,1.38,806,170,4935
+2020-05-15,/products,Email,Tablet,Germany,1218,2858,73.35,1.46,2720,153,2238
+2022-11-11,/home,Organic Search,Mobile,Australia,1704,3700,41.2,2.39,517,182,2653
+2022-10-31,/signup,Organic Search,Tablet,USA,4127,8766,89.55,10.0,1215,241,7884
+2022-05-08,/blog,Paid Search,Desktop,Germany,335,2320,12.86,0.52,2453,303,1857
+2022-10-28,/contact,Organic Search,Desktop,India,2069,4220,71.33,6.57,2806,284,3457
+2021-11-30,/products,Direct,Mobile,USA,4529,3459,62.26,1.84,1544,26,2468
+2022-09-15,/products,Direct,Mobile,USA,2008,2023,70.24,9.25,1694,401,1720
+2021-06-28,/contact,Direct,Mobile,India,475,1674,31.14,1.39,1069,359,1242
+2019-07-19,/blog,Organic Search,Desktop,USA,3630,2442,46.82,9.57,1664,59,2148
+2020-02-01,/home,Paid Search,Mobile,USA,2735,3443,72.7,6.3,951,201,2551
+2022-08-29,/home,Organic Search,Mobile,UK,1670,7190,24.77,0.51,722,249,5307
+2022-01-02,/contact,Direct,Mobile,India,2660,5360,24.21,8.99,488,361,3791
+2021-06-12,/contact,Social Media,Desktop,UK,3491,3334,51.84,5.46,2628,68,2649
+2021-08-26,/about,Paid Search,Mobile,USA,3065,2270,49.5,3.0,176,457,1845
+2019-11-10,/products,Direct,Mobile,UK,3743,559,28.99,7.79,2302,369,399
+2022-05-23,/contact,Organic Search,Mobile,USA,3950,1341,30.34,9.3,2126,20,1147
+2021-01-20,/products,Social Media,Desktop,India,972,1835,28.62,5.1,494,151,1451
+2022-12-01,/products,Social Media,Mobile,India,1352,4200,70.58,3.5,1015,101,3380
+2019-12-03,/about,Organic Search,Mobile,UK,1414,3561,60.41,7.99,513,386,2807
+2022-01-28,/home,Organic Search,Tablet,Germany,4920,6783,75.76,6.98,2248,487,5292
+2019-01-22,/home,Referral,Mobile,India,2998,8035,87.92,8.94,2337,94,6524
+2021-12-27,/products,Organic Search,Mobile,India,177,206,45.3,7.08,2363,445,151
+2019-09-26,/home,Social Media,Mobile,India,2721,3467,10.67,2.81,962,360,2553
+2019-10-17,/products,Direct,Mobile,India,4327,6764,9.09,9.35,546,228,5901
+2020-08-05,/about,Social Media,Desktop,UK,700,9983,30.13,1.5,1513,124,8877
+2019-02-03,/products,Organic Search,Mobile,USA,1165,5128,84.27,3.05,1821,257,3972
+2022-04-09,/home,Direct,Desktop,UK,2236,2806,49.47,5.44,2782,321,2116
+2020-04-12,/about,Social Media,Desktop,UK,2549,6106,28.1,5.87,207,486,5061
+2020-05-12,/contact,Social Media,Desktop,India,2443,3473,38.93,0.65,221,368,2715
+2020-02-02,/home,Organic Search,Mobile,India,1963,7811,55.88,7.92,543,425,5507
+2021-03-23,/pricing,Email,Mobile,UK,1418,1113,60.5,3.94,1019,235,814
+2019-12-15,/home,Social Media,Mobile,India,4811,2211,18.08,4.36,1384,161,1864
+2020-04-22,/contact,Social Media,Desktop,India,3697,1642,88.05,8.19,1476,41,1366
+2022-07-21,/home,Email,Tablet,Australia,3862,5746,51.31,4.1,1742,275,4053
+2020-02-27,/home,Direct,Mobile,USA,4770,2029,16.53,0.95,1843,352,1510
+2019-04-23,/pricing,Social Media,Mobile,India,2290,8967,80.96,2.18,2773,67,6691
+2019-12-03,/contact,Paid Search,Mobile,India,1092,6668,11.34,9.58,708,172,5564
+2020-06-21,/products,Social Media,Mobile,India,2812,1129,82.16,1.17,715,491,795
+2021-04-19,/home,Paid Search,Desktop,USA,2292,3899,89.71,3.87,416,330,2810
+2021-09-06,/contact,Paid Search,Mobile,India,1348,9855,64.54,5.28,599,124,8475
+2022-11-02,/contact,Organic Search,Mobile,France,3154,1254,70.49,5.19,692,169,923
+2020-11-06,/products,Organic Search,Mobile,USA,4698,5944,33.67,0.54,1943,46,4937
+2019-10-09,/home,Organic Search,Mobile,Germany,4133,2100,85.03,5.26,304,260,1570
+2021-04-10,/signup,Referral,Mobile,Germany,2097,9849,50.03,4.15,257,216,7090
+2019-07-16,/home,Referral,Mobile,India,3787,7180,67.25,9.73,2547,304,5375
+2022-11-07,/about,Social Media,Desktop,India,2251,7269,83.55,2.01,144,123,6138
+2019-08-06,/products,Direct,Desktop,USA,4118,9791,87.89,3.86,1933,292,8529
+2021-02-19,/contact,Organic Search,Mobile,India,3210,3615,75.82,4.49,2936,161,3131
+2020-12-30,/products,Referral,Tablet,USA,2070,642,30.76,4.21,527,200,500
+2020-07-13,/products,Direct,Tablet,USA,297,6418,87.16,6.83,2780,453,5350
+2019-11-08,/home,Social Media,Mobile,USA,2726,4852,58.39,2.55,811,401,3595
+2021-05-11,/signup,Organic Search,Mobile,USA,1302,8139,84.1,2.6,239,461,6174
+2020-09-11,/blog,Social Media,Mobile,UK,2135,8033,62.47,7.43,2808,274,7063
+2021-06-19,/home,Organic Search,Mobile,India,577,9570,31.12,5.25,1557,205,6724
+2022-09-06,/contact,Direct,Tablet,Germany,1354,7797,36.45,4.44,1806,39,5591
+2020-01-12,/home,Social Media,Desktop,USA,1022,4658,51.79,2.11,1609,272,3454
+2020-05-18,/home,Social Media,Desktop,UK,519,6791,72.15,2.28,805,187,4790
+2020-11-26,/about,Organic Search,Mobile,UK,2304,9649,32.03,0.6,1496,354,7104
+2021-07-04,/home,Social Media,Mobile,India,2697,2509,54.28,1.37,885,92,2049
+2019-04-23,/blog,Direct,Mobile,Germany,1220,6468,34.38,5.79,1713,41,5073
+2020-04-19,/blog,Referral,Desktop,Germany,3168,1110,74.34,8.97,1678,464,975
+2021-10-28,/signup,Organic Search,Desktop,UK,1050,4540,44.67,3.23,1885,378,3920
+2022-09-19,/login,Social Media,Desktop,Australia,2436,4209,11.52,3.61,182,106,3234
+2021-11-15,/contact,Organic Search,Desktop,India,2343,6828,19.11,1.6,104,327,5134
+2022-02-04,/blog,Organic Search,Desktop,USA,2745,2369,10.19,4.19,559,64,1838
+2019-05-29,/contact,Paid Search,Tablet,USA,1957,2372,47.44,0.85,719,364,1940
+2021-09-29,/about,Organic Search,Desktop,USA,4712,5868,14.04,9.22,2507,308,4422
+2019-05-05,/pricing,Organic Search,Mobile,India,1965,6513,14.7,6.89,1739,483,5372
+2019-05-28,/products,Referral,Mobile,USA,3012,8515,84.99,9.91,1366,134,6658
+2022-07-13,/login,Referral,Desktop,USA,2953,8236,79.18,8.89,783,493,6675
+2021-02-16,/products,Social Media,Mobile,USA,3328,6989,43.43,4.99,1743,388,5502
+2022-10-24,/about,Email,Mobile,India,3819,985,88.79,5.44,308,23,748
+2021-12-08,/home,Social Media,Mobile,India,3328,6339,5.02,2.31,1195,27,5640
+2020-03-29,/products,Referral,Mobile,Australia,2471,6544,57.19,4.89,348,61,5580
+2022-11-09,/contact,Social Media,Mobile,India,2991,2616,57.4,9.08,610,490,1905
+2020-01-18,/about,Organic Search,Mobile,Canada,3856,9188,43.88,0.98,1962,272,8027
+2020-04-04,/products,Paid Search,Desktop,UK,4325,4354,38.74,8.7,1914,228,3472
+2019-08-10,/contact,Social Media,Mobile,Canada,194,5819,43.71,3.74,346,19,5114
+2020-01-01,/contact,Email,Desktop,Canada,2774,2136,40.27,9.05,2459,2,1837
+2022-04-06,/home,Social Media,Mobile,India,2055,4007,67.09,9.44,2686,420,3146
+2019-10-04,/home,Organic Search,Tablet,UK,893,7351,16.51,6.87,1511,217,5179
+2020-06-26,/home,Email,Tablet,India,1934,9693,21.8,6.81,2224,398,7306
+2021-10-06,/products,Organic Search,Mobile,France,2216,3436,20.34,4.8,246,306,2777
+2020-04-19,/contact,Direct,Desktop,USA,4206,2552,27.31,8.44,2318,431,2110
+2019-12-18,/products,Direct,Mobile,Canada,3425,2132,49.65,9.64,1044,135,1602
+2020-10-05,/home,Organic Search,Desktop,Australia,3019,8756,14.45,7.86,2188,396,6373
+2021-12-29,/products,Organic Search,Mobile,India,2697,5116,78.79,6.41,2508,431,4436
+2022-10-20,/home,Social Media,Mobile,USA,3305,5698,30.28,6.26,57,2,5110
+2021-01-10,/contact,Social Media,Mobile,India,4907,1146,18.82,8.57,2641,192,923
+2020-04-26,/login,Organic Search,Mobile,Canada,914,9769,62.43,5.64,2565,72,7174
+2020-01-22,/products,Organic Search,Desktop,USA,445,1639,8.24,8.14,369,414,1237
+2022-09-25,/home,Social Media,Mobile,Germany,2449,7930,57.7,5.33,1467,360,5580
+2021-07-12,/products,Organic Search,Desktop,USA,462,5057,64.35,1.09,2366,117,4465
+2020-01-08,/products,Referral,Mobile,USA,2543,540,23.27,4.15,1748,153,391
+2020-01-17,/contact,Referral,Desktop,Australia,2365,582,8.57,4.72,2158,208,475
+2019-07-13,/contact,Referral,Mobile,India,2288,9948,35.91,1.85,1511,439,7509
+2020-04-24,/home,Referral,Desktop,Germany,3105,8691,13.38,1.47,1337,33,7047
+2021-06-30,/contact,Referral,Mobile,USA,3381,338,14.9,5.59,2894,136,281
+2022-07-08,/products,Organic Search,Mobile,India,1084,558,26.61,1.31,1168,317,483
+2021-03-31,/signup,Social Media,Desktop,India,1739,5131,30.11,3.38,602,119,3804
+2022-07-11,/contact,Organic Search,Tablet,India,927,9914,50.05,7.57,710,114,6962
+2019-05-01,/products,Referral,Desktop,India,2830,3656,62.66,9.66,765,12,2659
+2020-02-14,/contact,Referral,Mobile,USA,3631,1827,55.39,7.32,2876,68,1608
+2020-09-04,/contact,Referral,Mobile,USA,4551,9695,17.61,9.93,2291,424,8481
+2020-04-15,/contact,Referral,Desktop,Australia,3035,6826,19.63,7.13,2579,332,5594
+2020-01-29,/home,Referral,Mobile,Germany,3976,5204,79.7,3.29,1508,256,4268
+2020-07-30,/products,Organic Search,Mobile,France,226,9526,52.46,6.88,904,88,7935
+2021-04-03,/products,Organic Search,Mobile,UK,3277,6852,78.94,7.17,2595,46,5037
+2022-11-24,/products,Referral,Mobile,India,3156,6616,36.58,4.03,2309,259,5841
+2021-01-04,/home,Organic Search,Mobile,Germany,703,3370,57.22,0.67,714,227,2641
+2020-04-02,/contact,Organic Search,Mobile,India,3549,4035,49.51,7.18,2767,446,3134
+2020-12-03,/home,Referral,Mobile,Australia,4246,8217,32.13,0.71,1947,179,6605
+2020-11-25,/pricing,Email,Desktop,UK,3633,2351,44.94,6.5,1724,9,1668
+2020-08-03,/home,Referral,Mobile,India,3467,9629,47.71,2.05,2318,283,7061
+2022-02-01,/products,Social Media,Desktop,India,3468,7105,22.07,5.87,322,376,6022
+2022-12-26,/login,Email,Mobile,India,3897,3034,31.78,5.29,1227,125,2174
+2020-07-14,/pricing,Organic Search,Mobile,India,1892,9390,72.27,0.63,1322,133,7706
+2019-04-05,/home,Referral,Desktop,UK,2961,2767,82.84,3.95,328,154,2073
+2021-09-15,/login,Direct,Mobile,USA,3576,1507,35.58,6.21,865,247,1172
+2020-12-20,/home,Organic Search,Mobile,India,3517,9048,31.09,8.56,325,139,6856
+2022-11-04,/blog,Direct,Desktop,UK,1745,2860,21.59,8.94,1054,317,2205
+2022-01-28,/products,Direct,Mobile,UK,1305,3930,62.67,5.1,2611,435,3316
+2020-09-25,/home,Organic Search,Desktop,USA,3130,6407,32.46,7.42,972,175,4866
+2022-02-23,/home,Organic Search,Tablet,USA,2972,3362,88.96,3.51,691,322,2734
+2019-04-25,/contact,Email,Mobile,India,3172,1340,32.68,3.75,554,173,1066
+2019-02-09,/signup,Paid Search,Desktop,India,1954,8658,38.5,2.35,2687,480,7210
+2019-12-23,/login,Referral,Mobile,UK,4121,1908,56.28,5.84,821,73,1693
+2022-03-19,/blog,Organic Search,Mobile,USA,4762,3830,73.14,3.49,1314,350,3242
+2020-09-23,/blog,Social Media,Mobile,USA,2808,3411,44.91,1.3,2837,142,2534
+2020-11-08,/login,Social Media,Mobile,India,3602,6738,40.93,7.01,2772,454,4759
+2021-05-07,/home,Organic Search,Mobile,UK,1432,9902,89.63,7.22,1309,291,7451
+2020-05-01,/home,Organic Search,Desktop,USA,301,675,5.89,3.92,1063,397,553
+2021-10-15,/contact,Social Media,Desktop,USA,3607,7884,81.08,1.23,177,111,5600
+2021-10-08,/home,Organic Search,Mobile,India,4312,9368,17.68,4.55,2600,205,7488
+2020-01-13,/contact,Social Media,Mobile,India,674,1407,71.8,4.7,1273,130,1153
+2019-09-05,/home,Social Media,Tablet,India,636,2160,57.52,6.85,2999,368,1656
+2021-02-15,/home,Organic Search,Mobile,USA,1725,757,34.06,3.5,2640,109,647
+2019-03-05,/home,Organic Search,Mobile,Canada,2222,1082,79.28,6.98,1575,369,780
+2019-05-30,/home,Referral,Mobile,USA,485,4961,6.1,8.78,1723,66,3547
+2020-01-01,/products,Direct,Desktop,Australia,3381,6067,24.27,2.76,541,381,5130
+2020-04-29,/home,Direct,Tablet,Australia,574,7163,53.19,9.8,1307,85,5724
+2019-10-26,/products,Paid Search,Desktop,Germany,517,7366,34.88,4.17,2811,274,6170
+2022-10-13,/about,Organic Search,Mobile,India,3700,8129,56.88,3.04,2888,226,6397
+2020-05-22,/home,Social Media,Tablet,USA,1054,5547,7.05,4.5,1716,459,4156
+2020-08-04,/contact,Organic Search,Mobile,UK,4958,7469,14.9,1.4,465,437,6452
+2021-04-10,/home,Referral,Mobile,Canada,1305,8325,15.8,1.69,2245,324,7159
+2020-03-30,/products,Organic Search,Desktop,USA,4859,2654,21.09,4.44,1019,9,2227
+2020-04-30,/products,Organic Search,Desktop,India,4220,4694,44.04,7.74,2126,488,3541
+2019-05-30,/products,Organic Search,Mobile,USA,2090,2146,68.93,9.05,1434,416,1756
+2020-02-23,/home,Email,Mobile,USA,4905,3008,81.97,6.82,357,396,2323
+2019-02-24,/products,Email,Desktop,USA,3672,6842,76.01,1.5,2259,383,4915
+2020-04-19,/home,Direct,Tablet,USA,4480,4025,21.74,6.88,2966,354,3556
+2019-09-11,/contact,Email,Mobile,France,4258,3736,42.5,6.54,2949,434,2717
+2021-06-30,/home,Organic Search,Mobile,USA,4857,6268,21.95,8.15,110,287,5579
+2020-02-22,/signup,Social Media,Desktop,USA,2813,4002,27.48,8.34,2222,458,3158
+2022-05-02,/contact,Organic Search,Mobile,UK,2303,4899,47.8,8.75,1529,111,3611
+2021-12-03,/products,Direct,Tablet,India,3220,2170,10.79,4.43,2935,485,1754
+2019-03-09,/products,Social Media,Mobile,UK,1066,6006,23.54,7.13,1980,23,5253
+2022-04-15,/contact,Referral,Desktop,Germany,3532,6342,84.51,3.05,2563,290,5368
+2020-01-31,/signup,Organic Search,Desktop,Australia,788,3019,44.62,9.99,2340,338,2600
+2021-03-29,/blog,Social Media,Mobile,India,4343,9294,42.86,2.17,1563,325,7730
+2021-01-13,/home,Referral,Desktop,India,3801,564,6.24,0.6,522,167,473
+2019-12-06,/home,Social Media,Mobile,France,441,4458,26.03,1.91,1008,437,3878
+2021-10-05,/contact,Organic Search,Mobile,France,1824,3319,78.63,7.87,582,108,2489
+2021-04-22,/home,Email,Desktop,India,4522,2063,18.99,4.74,543,427,1646
+2020-12-21,/login,Organic Search,Mobile,USA,1892,315,40.29,4.75,2996,189,234
+2021-11-13,/contact,Direct,Mobile,UK,1859,7284,6.22,9.57,131,489,6538
+2022-11-08,/contact,Organic Search,Mobile,India,3312,8216,45.66,9.24,2953,354,7302
+2019-06-27,/products,Organic Search,Mobile,USA,1089,2584,6.79,3.46,928,195,1829
+2022-02-07,/home,Organic Search,Desktop,USA,2362,4135,74.67,2.49,1595,32,3478
+2020-12-18,/blog,Referral,Mobile,Australia,2582,7942,75.11,8.56,61,204,7029
+2020-09-15,/contact,Organic Search,Mobile,UK,1051,5642,71.96,9.11,1336,311,4153
+2019-05-20,/products,Social Media,Mobile,India,822,2690,29.09,5.65,498,419,2189
+2021-02-27,/blog,Organic Search,Mobile,USA,3489,7180,76.17,6.48,811,181,6341
+2021-11-20,/home,Organic Search,Mobile,Germany,2179,9334,51.15,2.94,75,490,6597
+2022-10-12,/about,Social Media,Mobile,France,2817,7861,36.77,8.11,1856,146,6599
+2021-09-07,/about,Paid Search,Desktop,Germany,2432,1924,58.15,6.51,2605,426,1461
+2019-08-19,/home,Social Media,Desktop,India,3476,8382,6.05,5.28,1618,267,7417
+2022-11-25,/home,Social Media,Mobile,Germany,4624,2967,17.15,1.07,111,10,2653
+2021-08-02,/login,Social Media,Mobile,UK,1600,1337,68.09,9.2,278,69,1188
+2019-09-16,/contact,Organic Search,Mobile,India,385,4317,25.75,6.35,1888,255,3431
+2022-02-22,/about,Social Media,Mobile,Australia,3595,3620,55.83,2.33,656,395,3158
+2020-07-30,/products,Referral,Mobile,UK,2165,6045,37.73,6.26,1108,218,5253
+2022-04-25,/home,Direct,Mobile,USA,868,4978,77.66,6.94,1778,296,3802
+2020-12-20,/about,Organic Search,Mobile,France,3157,4106,85.96,5.49,1529,408,3555
+2022-04-09,/home,Social Media,Mobile,France,4389,3837,80.1,7.32,2988,361,2714
+2019-06-25,/contact,Referral,Desktop,UK,2261,3153,28.0,6.02,1575,258,2583
+2022-03-01,/home,Paid Search,Mobile,UK,3393,6129,21.5,9.5,810,2,4572
+2019-06-05,/contact,Referral,Mobile,Germany,1046,476,45.33,1.01,644,83,345
+2020-12-28,/home,Email,Tablet,UK,3435,2199,5.62,1.51,1642,155,1573
+2022-02-20,/home,Paid Search,Mobile,USA,4250,1427,7.19,2.15,1105,150,1198
+2019-01-04,/products,Paid Search,Mobile,Germany,4995,6537,52.03,7.06,1904,175,5020
+2019-04-11,/products,Social Media,Desktop,India,4973,3935,49.24,6.63,2098,194,3325
+2022-08-18,/contact,Email,Mobile,Canada,1581,895,89.54,8.97,1508,425,638
+2022-05-02,/about,Organic Search,Desktop,USA,2001,9701,22.16,7.46,1911,471,7402
+2020-07-31,/home,Social Media,Mobile,Canada,3551,4352,26.94,5.33,1209,106,3516
+2021-09-12,/products,Organic Search,Desktop,India,4164,8101,14.65,9.92,1269,423,6952
+2019-03-19,/about,Organic Search,Desktop,USA,154,7670,82.99,3.03,182,133,5858
+2021-04-17,/home,Email,Mobile,Canada,1923,7737,71.11,8.42,135,275,6384
+2019-07-02,/home,Direct,Tablet,India,3562,3041,74.9,4.55,1549,394,2668
+2019-10-18,/blog,Direct,Mobile,France,3179,4408,81.73,6.66,1880,351,3629
+2021-11-16,/home,Organic Search,Desktop,UK,932,8933,49.62,7.41,1253,379,6669
+2020-12-07,/home,Social Media,Mobile,UK,4508,1288,43.35,6.52,2613,154,908
+2021-10-16,/contact,Organic Search,Mobile,Germany,2906,3563,33.08,1.83,224,276,3114
+2020-10-10,/products,Direct,Mobile,USA,2590,224,55.08,4.71,2860,235,158
+2021-11-25,/home,Organic Search,Mobile,India,427,9964,43.61,5.83,2025,239,8718
+2021-01-18,/contact,Referral,Mobile,Australia,3410,6344,43.38,8.57,627,369,5112
+2019-02-15,/home,Organic Search,Desktop,USA,3400,5868,84.64,4.71,1848,12,5210
+2021-03-11,/home,Organic Search,Desktop,USA,3775,4436,88.64,9.23,2146,341,3814
+2020-09-18,/contact,Organic Search,Desktop,USA,3154,8268,72.7,4.68,2625,34,7438
+2020-10-24,/home,Organic Search,Mobile,India,2243,2435,69.32,5.71,194,46,1875
+2022-07-31,/home,Organic Search,Mobile,UK,1411,7495,62.85,8.06,811,213,6397
+2022-07-30,/login,Social Media,Mobile,USA,3291,8592,19.12,6.04,1427,411,6705
+2019-11-21,/contact,Referral,Mobile,USA,2638,8648,10.02,9.62,1875,404,6884
+2020-07-23,/home,Paid Search,Desktop,India,4083,3947,63.71,6.77,978,493,3258
+2022-07-27,/login,Referral,Mobile,UK,4647,3375,66.95,5.47,843,145,2952
+2020-07-11,/about,Paid Search,Mobile,India,264,5097,8.99,0.72,1651,158,4571
+2022-06-13,/blog,Paid Search,Mobile,India,4377,5237,83.88,4.43,1710,443,4471
+2020-04-11,/home,Referral,Desktop,Germany,922,7627,12.75,3.34,368,124,5976
+2021-09-07,/contact,Social Media,Mobile,Germany,1043,8805,29.3,7.61,1160,109,6906
+2020-06-12,/products,Email,Desktop,USA,4525,2214,62.15,2.48,1626,36,1876
+2022-09-16,/home,Organic Search,Mobile,India,874,1581,19.44,2.45,747,276,1182
+2022-03-02,/contact,Paid Search,Mobile,India,2298,1298,9.71,2.3,896,13,937
+2020-05-06,/blog,Organic Search,Desktop,USA,3256,3626,33.15,1.69,1851,472,2795
+2019-12-05,/blog,Social Media,Desktop,USA,4342,3855,70.11,3.45,832,346,2920
+2021-12-15,/blog,Paid Search,Mobile,UK,3795,8138,40.16,8.92,2139,231,6179
+2022-05-04,/about,Organic Search,Desktop,USA,3552,9301,60.5,7.86,1166,315,6945
+2021-04-13,/home,Organic Search,Desktop,USA,1014,387,54.27,7.48,1800,123,274
+2019-12-19,/about,Social Media,Mobile,USA,1408,5609,6.89,8.07,2626,278,3946
+2022-01-14,/about,Organic Search,Desktop,India,4277,2292,89.03,3.06,1699,478,2057
+2022-05-09,/blog,Direct,Mobile,Canada,613,2330,8.52,8.93,341,110,1830
+2021-02-22,/blog,Paid Search,Tablet,Canada,2020,5442,87.26,1.8,1018,123,4228
+2019-10-03,/products,Social Media,Mobile,India,3694,8749,51.74,3.7,1537,412,7314
+2022-03-17,/home,Organic Search,Mobile,Germany,4941,5847,86.87,6.07,1892,430,4348
+2022-07-10,/about,Organic Search,Mobile,UK,1509,5385,14.75,1.48,146,29,4793
+2022-12-24,/home,Paid Search,Mobile,USA,4902,5976,46.68,7.44,1168,114,5123
+2020-07-29,/about,Organic Search,Desktop,India,4666,8113,19.41,4.18,123,89,5824
+2020-03-28,/products,Referral,Desktop,Australia,3290,7747,9.33,7.95,1409,211,6070
+2020-09-25,/blog,Social Media,Desktop,India,4591,8023,57.49,5.18,1141,37,7027
+2019-09-04,/contact,Paid Search,Desktop,UK,1655,7555,22.66,2.22,807,82,6716
+2021-04-04,/about,Organic Search,Mobile,UK,904,6665,54.95,7.48,1991,26,5289
+2021-10-22,/home,Social Media,Mobile,Australia,1379,1697,14.55,2.9,257,216,1396
+2020-11-22,/home,Social Media,Mobile,USA,3677,2755,33.22,5.16,1294,359,2021
+2019-10-07,/home,Referral,Desktop,India,3001,5609,71.44,1.22,1335,485,5038
+2022-06-18,/home,Referral,Tablet,USA,1487,3151,42.15,6.37,459,371,2352
+2019-10-23,/home,Referral,Mobile,UK,4788,1438,58.36,6.83,2428,214,1278
+2020-09-13,/products,Organic Search,Mobile,India,2861,9365,60.03,4.1,2441,220,7772
+2019-01-08,/contact,Organic Search,Desktop,USA,2779,4927,76.72,9.57,820,14,4048
+2021-02-12,/contact,Social Media,Desktop,Australia,2206,4165,32.62,8.8,1893,442,3343
+2022-04-04,/contact,Social Media,Desktop,USA,4323,5886,63.42,7.23,123,258,4392
+2021-11-23,/contact,Social Media,Mobile,Germany,4931,9442,86.74,7.28,1710,265,6943
+2021-06-04,/pricing,Organic Search,Mobile,Australia,2868,3901,67.07,2.9,303,462,2903
+2019-07-04,/home,Social Media,Desktop,India,4053,2980,46.64,6.74,869,119,2197
+2020-08-15,/products,Social Media,Mobile,UK,3286,7598,58.61,2.38,1035,463,6503
+2021-11-01,/home,Referral,Mobile,India,3380,1788,67.87,1.87,381,400,1377
+2019-05-06,/blog,Social Media,Mobile,USA,2673,2568,57.04,9.99,1471,127,1827
+2022-06-28,/home,Referral,Tablet,USA,4716,5989,6.42,6.41,2844,210,5353
+2022-05-23,/contact,Organic Search,Tablet,India,2699,636,21.56,4.59,885,10,558
+2019-10-09,/products,Organic Search,Mobile,Germany,4133,3028,73.89,3.24,1741,175,2681
+2019-03-29,/contact,Organic Search,Mobile,India,336,1756,28.18,6.24,504,132,1579
+2019-08-24,/blog,Organic Search,Desktop,India,1404,7770,67.18,0.97,1979,324,5709
+2020-02-06,/blog,Paid Search,Desktop,UK,3530,7680,36.63,1.4,1188,319,5985
+2021-08-04,/blog,Email,Mobile,Canada,1401,9696,49.36,0.81,362,13,8258
+2021-02-20,/contact,Referral,Mobile,USA,2641,382,10.78,5.24,1067,49,321
+2019-10-22,/home,Organic Search,Desktop,India,2151,7390,20.4,6.21,277,409,5400
+2020-08-01,/contact,Social Media,Mobile,India,541,6887,86.36,1.09,2931,71,5945
+2019-12-13,/pricing,Social Media,Mobile,UK,2176,5765,80.66,7.35,907,68,4294
+2020-07-14,/blog,Social Media,Mobile,India,3280,7441,60.44,2.69,1318,390,5542
+2022-05-06,/about,Referral,Mobile,USA,2757,7851,44.07,7.01,2915,382,6339
+2021-12-31,/home,Organic Search,Mobile,India,3898,5775,62.44,9.83,1067,15,4727
+2020-10-17,/home,Direct,Tablet,USA,904,1789,57.58,7.07,2625,438,1460
+2020-04-29,/home,Social Media,Desktop,USA,174,9979,53.33,8.89,999,333,7168
+2020-08-11,/home,Referral,Mobile,UK,2275,9051,10.03,9.51,476,356,7924
+2022-09-15,/login,Social Media,Tablet,Germany,4024,359,58.79,5.12,2139,55,270
+2019-05-09,/blog,Social Media,Mobile,India,2189,6755,70.36,7.17,514,104,4903
+2022-07-27,/signup,Social Media,Tablet,USA,140,9403,89.5,8.59,1695,131,8253
+2019-05-20,/home,Social Media,Tablet,UK,2181,8444,5.94,3.89,327,483,7525
+2021-06-02,/home,Social Media,Mobile,India,4783,7046,67.06,2.98,2933,47,6147
+2019-11-12,/products,Social Media,Mobile,India,1722,2507,53.6,9.49,68,247,2161
+2021-12-29,/products,Email,Mobile,USA,441,1428,41.89,7.4,115,272,1187
+2020-07-23,/about,Organic Search,Mobile,Germany,4152,7426,15.84,2.59,216,110,6016
+2022-04-03,/blog,Organic Search,Mobile,UK,2174,5790,39.77,4.77,1658,419,4154
+2022-03-19,/contact,Organic Search,Mobile,India,745,7119,35.12,8.07,452,325,5565
+2020-09-28,/contact,Social Media,Desktop,Germany,4926,5785,30.74,5.7,458,335,4481
+2022-04-04,/home,Referral,Mobile,USA,4363,9427,67.12,6.67,2209,348,7089
+2021-03-28,/pricing,Organic Search,Mobile,Germany,709,6246,64.56,7.66,646,483,5276
+2019-06-01,/products,Organic Search,Mobile,USA,554,5145,55.07,6.41,2748,37,4112
+2019-06-03,/home,Social Media,Desktop,France,3053,8127,84.79,5.63,1112,356,5821
+2021-07-17,/home,Direct,Tablet,France,1808,7216,34.74,7.62,2202,239,5369
+2019-01-28,/pricing,Paid Search,Mobile,India,3572,7958,25.72,7.41,373,317,6658
+2020-08-23,/home,Social Media,Desktop,India,3069,5286,60.75,6.48,2032,120,3781
+2020-09-18,/contact,Referral,Desktop,USA,3128,9656,21.9,3.92,1487,47,8403
+2019-08-29,/home,Referral,Mobile,UK,4897,7361,31.78,4.36,478,9,5882
+2019-03-14,/products,Organic Search,Mobile,India,2781,2084,24.09,9.72,2732,232,1659
+2019-04-03,/products,Email,Mobile,USA,3729,2009,10.88,1.57,2827,35,1644
+2022-04-24,/contact,Email,Mobile,USA,4325,3367,75.34,3.05,2986,412,2912
+2019-03-25,/login,Referral,Mobile,UK,3167,6552,26.64,5.18,1134,461,5042
+2021-12-04,/home,Direct,Mobile,UK,1486,9209,45.21,8.45,1685,3,7695
+2020-02-23,/products,Social Media,Desktop,France,3876,6256,8.68,2.05,1427,43,5087
+2022-03-11,/contact,Referral,Mobile,Australia,2966,2637,64.44,3.13,442,55,1987
+2019-05-21,/home,Organic Search,Mobile,India,4888,6668,33.1,1.13,2301,41,5839
+2020-12-26,/blog,Social Media,Mobile,UK,3463,9280,68.3,7.21,2355,254,7976
+2021-08-15,/products,Referral,Mobile,Australia,4989,6151,40.05,2.76,2583,227,5116
+2019-05-01,/about,Social Media,Mobile,Germany,4224,5476,21.64,4.19,1590,113,4765
+2020-11-22,/home,Social Media,Desktop,USA,248,9059,48.62,4.72,495,236,7913
+2022-10-27,/home,Direct,Desktop,USA,3950,8018,16.09,8.97,1253,396,6749
+2020-11-02,/pricing,Social Media,Mobile,Germany,2158,4928,42.45,4.41,1073,173,4275
+2019-06-22,/products,Paid Search,Desktop,USA,1236,2824,31.97,1.88,391,254,2371
+2022-12-13,/contact,Referral,Mobile,USA,286,5938,82.52,5.48,182,465,4964
+2022-05-24,/blog,Referral,Desktop,Germany,2954,4432,10.18,9.65,2540,416,3651
+2021-04-07,/contact,Paid Search,Mobile,Australia,1350,5993,63.99,6.27,1909,276,5097
+2022-02-16,/products,Organic Search,Mobile,USA,1433,4723,20.53,9.84,2350,463,3456
+2019-07-28,/home,Referral,Desktop,Australia,4293,5771,32.12,8.49,314,334,5056
+2020-07-21,/products,Organic Search,Mobile,UK,4250,9210,40.32,0.84,142,440,8053
+2021-07-16,/signup,Organic Search,Mobile,USA,2811,9498,82.18,6.75,1735,68,6704
+2022-09-23,/about,Organic Search,Mobile,France,4953,2424,25.62,3.22,1484,325,2097
+2020-03-05,/signup,Social Media,Tablet,Germany,4601,8589,12.76,5.82,2235,229,6234
+2022-05-02,/products,Organic Search,Mobile,Germany,1885,6291,32.09,3.15,1281,66,4825
+2019-08-29,/home,Direct,Mobile,UK,850,8862,13.9,3.81,1051,303,7521
+2019-08-10,/signup,Paid Search,Mobile,India,1862,6561,15.93,9.27,1710,459,4804
+2021-03-11,/blog,Organic Search,Mobile,UK,4020,2148,53.78,2.46,1646,483,1855
+2021-08-25,/home,Referral,Mobile,India,4560,7294,10.18,8.8,2404,416,6320
+2021-06-06,/contact,Organic Search,Mobile,UK,581,6518,7.63,0.79,315,35,5224
+2022-04-07,/products,Organic Search,Desktop,India,253,3996,65.73,1.36,695,416,2802
+2021-12-21,/products,Organic Search,Mobile,Australia,1624,434,35.74,8.62,2415,158,329
+2022-11-08,/products,Email,Mobile,Canada,2220,9320,15.66,6.49,1186,148,7674
+2022-10-17,/contact,Social Media,Tablet,India,2443,3807,26.56,7.6,2998,26,3412
+2022-09-19,/products,Paid Search,Mobile,USA,1340,8243,59.58,2.49,1451,474,6812
+2022-04-08,/about,Organic Search,Mobile,India,160,722,28.42,5.6,503,71,543
+2021-08-29,/products,Organic Search,Tablet,UK,1038,6104,47.03,7.5,2288,247,5047
+2019-04-20,/contact,Organic Search,Desktop,India,1739,5088,15.34,6.46,1964,100,4111
+2022-10-05,/products,Referral,Mobile,UK,4220,6032,54.99,4.98,1513,189,5163
+2022-09-17,/home,Social Media,Mobile,France,4326,7322,31.87,9.62,1260,95,5282
+2021-02-27,/pricing,Organic Search,Mobile,USA,3669,6042,58.29,6.92,880,383,5149
+2021-03-25,/products,Organic Search,Desktop,India,1352,1516,73.71,9.12,1440,281,1225
+2021-10-22,/contact,Direct,Desktop,India,4303,1324,56.99,7.43,1162,321,1182
+2020-10-10,/home,Organic Search,Mobile,Canada,271,5821,30.14,7.49,2284,395,4473
+2021-08-23,/home,Direct,Mobile,Australia,1558,5623,26.74,1.26,2916,277,4648
+2020-02-02,/about,Organic Search,Mobile,France,3649,2787,32.83,3.91,2019,16,2470
+2020-09-19,/home,Organic Search,Mobile,UK,4297,9415,18.99,8.65,2229,262,6784
+2022-06-17,/home,Referral,Desktop,USA,2422,5872,20.4,2.71,921,106,5211
+2021-03-10,/about,Direct,Desktop,USA,1736,1578,72.21,1.6,684,67,1322
+2020-04-15,/signup,Organic Search,Mobile,India,3215,3574,37.7,3.6,1449,127,2550
+2022-05-15,/home,Organic Search,Mobile,UK,4190,1719,42.06,2.59,740,292,1307
+2019-04-09,/pricing,Email,Desktop,India,3104,5977,55.49,9.29,2789,293,5030
+2020-04-10,/blog,Social Media,Desktop,USA,429,8135,55.12,8.75,1915,95,5804
+2020-12-09,/blog,Organic Search,Mobile,UK,3740,6293,10.73,5.25,1107,394,5138
+2021-03-23,/products,Organic Search,Desktop,France,3994,8618,75.68,1.08,2005,0,6629
+2022-02-21,/contact,Organic Search,Desktop,USA,4207,5555,20.07,7.29,631,408,4578
+2019-06-02,/home,Paid Search,Desktop,France,1441,5168,66.46,6.42,2268,297,3665
+2019-03-05,/home,Organic Search,Desktop,Germany,3763,9283,70.68,9.72,1439,179,8116
+2021-06-13,/blog,Organic Search,Mobile,India,315,5774,65.77,5.81,833,407,5166
+2019-06-01,/blog,Direct,Mobile,India,438,4272,54.21,3.7,230,180,3818
+2020-03-17,/contact,Direct,Mobile,France,4162,2457,6.24,5.43,68,234,2088
+2019-04-21,/blog,Email,Mobile,India,2808,8788,35.63,9.8,1299,439,6380
+2020-02-01,/products,Social Media,Mobile,India,3252,4624,56.41,7.12,2978,318,3938
+2021-10-02,/contact,Organic Search,Mobile,UK,1850,3437,37.93,6.88,1666,336,2423
+2022-06-03,/blog,Organic Search,Desktop,France,2521,4093,78.4,2.79,2272,7,2883
+2019-05-22,/login,Email,Tablet,USA,809,2205,31.25,7.56,1295,442,1686
+2022-10-14,/home,Email,Desktop,India,3826,2216,29.95,7.63,1688,428,1768
+2019-06-20,/home,Organic Search,Mobile,France,3742,9588,27.61,3.51,103,26,8189
+2020-09-03,/login,Organic Search,Mobile,USA,4093,1972,33.29,5.1,2792,307,1650
+2019-05-14,/products,Organic Search,Mobile,UK,588,8553,52.38,3.3,2960,145,6750
+2020-09-23,/home,Organic Search,Mobile,India,146,4176,65.1,2.96,1476,90,3152
+2020-02-21,/pricing,Social Media,Desktop,Australia,3459,1951,61.32,0.75,2446,341,1755
+2019-11-14,/contact,Paid Search,Desktop,UK,4973,9167,73.66,3.21,492,271,7198
+2019-12-17,/home,Paid Search,Desktop,Canada,4906,7630,80.3,5.76,2930,321,6030
+2021-07-01,/home,Organic Search,Mobile,USA,500,7370,74.37,0.52,629,4,5400
+2019-10-06,/contact,Social Media,Tablet,UK,4090,6669,6.61,3.19,331,81,5728
+2022-03-16,/pricing,Organic Search,Tablet,Australia,3257,9331,67.55,8.87,2457,386,7826
+2022-11-03,/home,Direct,Mobile,India,4445,3420,22.71,6.14,872,218,2545
+2019-11-02,/contact,Organic Search,Mobile,India,490,739,16.3,6.27,2989,117,529
+2021-07-30,/products,Social Media,Desktop,USA,3953,1661,59.27,4.33,1719,80,1389
+2019-07-14,/about,Direct,Mobile,Australia,4530,5384,32.18,6.93,690,463,4474
+2020-11-15,/home,Referral,Desktop,France,728,8747,9.85,2.3,1081,69,6601
+2022-07-15,/signup,Organic Search,Mobile,India,4332,434,16.7,8.28,2066,114,386
+2020-07-22,/signup,Organic Search,Desktop,Germany,3030,1748,5.08,1.61,612,262,1276
+2022-07-18,/blog,Paid Search,Desktop,Australia,1621,7680,81.77,6.73,2588,305,6040
+2021-12-05,/contact,Direct,Mobile,USA,926,4413,7.09,3.74,390,141,3922
+2020-10-11,/home,Organic Search,Mobile,UK,4922,1873,22.8,7.6,521,421,1468
+2019-10-20,/contact,Email,Desktop,USA,1600,6908,40.38,5.72,1760,487,5718
+2021-01-02,/blog,Social Media,Desktop,UK,3394,8182,35.31,4.8,2346,206,6378
+2022-06-19,/products,Organic Search,Mobile,UK,2519,2300,82.5,2.11,284,110,1736
+2022-10-11,/about,Direct,Desktop,India,1034,3948,8.42,6.55,1156,302,3541
+2020-05-03,/home,Social Media,Mobile,Germany,3142,3373,48.54,9.76,1166,111,2637
+2019-07-25,/products,Direct,Mobile,USA,4597,2015,62.84,8.34,1958,416,1771
+2020-11-23,/about,Organic Search,Mobile,Australia,1566,4041,84.19,1.07,1467,42,3015
+2019-10-03,/home,Referral,Mobile,USA,3661,8216,57.73,4.07,873,346,6101
+2020-08-06,/pricing,Social Media,Desktop,USA,714,7211,73.32,9.29,1341,284,5093
+2022-02-25,/signup,Organic Search,Desktop,USA,1282,4693,12.12,5.28,681,127,3897
+2021-04-09,/login,Social Media,Desktop,India,3323,874,37.8,6.79,578,184,676
+2019-01-02,/blog,Organic Search,Desktop,Canada,2767,8288,36.79,9.17,2030,228,7234
+2020-05-30,/products,Paid Search,Mobile,India,230,8778,80.33,8.8,2219,388,6975
+2021-03-20,/blog,Social Media,Mobile,India,3083,2358,17.87,5.27,2989,220,2107
+2022-01-24,/contact,Social Media,Mobile,India,4378,2861,17.91,4.66,2107,351,2109
+2022-10-16,/about,Paid Search,Mobile,Australia,4559,2264,32.93,3.73,1389,443,1978
+2021-02-03,/blog,Social Media,Mobile,India,138,3453,9.63,7.33,2935,116,2953
+2022-10-08,/home,Organic Search,Tablet,Canada,4059,5179,20.51,3.23,1346,69,4424
+2022-11-19,/home,Referral,Mobile,Germany,3687,7903,87.04,2.87,1379,385,6867
+2019-05-19,/about,Social Media,Mobile,India,1020,9131,41.4,3.88,1283,69,7781
+2022-07-03,/contact,Organic Search,Desktop,India,2869,1601,58.72,2.18,2031,109,1321
+2022-01-22,/contact,Social Media,Mobile,UK,4211,3459,66.72,7.1,1803,426,2512
+2019-02-04,/home,Referral,Mobile,UK,592,4123,36.19,6.35,2850,131,2913
+2019-03-22,/home,Referral,Mobile,Germany,1231,4414,17.51,5.09,2983,55,3903
+2022-01-15,/about,Social Media,Desktop,USA,3621,3427,22.56,4.21,2561,476,2822
+2020-09-24,/blog,Organic Search,Desktop,UK,410,2945,31.63,9.14,2809,442,2531
+2020-08-17,/signup,Organic Search,Mobile,USA,838,6291,59.07,0.78,2825,88,5010
+2019-06-15,/products,Email,Mobile,Germany,3341,4066,38.85,7.81,2814,136,2942
+2019-10-05,/login,Direct,Mobile,UK,645,6018,5.58,9.07,1998,130,4363
+2019-07-30,/contact,Organic Search,Desktop,India,2561,2422,49.49,4.74,2177,217,2027
+2020-10-17,/products,Organic Search,Mobile,France,4446,2992,83.33,5.73,2577,175,2352
+2020-10-30,/home,Organic Search,Desktop,Germany,4954,4263,74.03,9.47,951,170,3155
+2021-08-11,/contact,Social Media,Desktop,USA,1904,1724,75.14,2.52,940,474,1376
+2021-06-02,/contact,Direct,Mobile,Germany,3312,8424,72.58,5.44,1620,99,6005
+2022-05-24,/signup,Social Media,Mobile,Canada,3910,6398,32.52,5.01,1874,479,5223
+2021-03-18,/contact,Paid Search,Desktop,India,913,4225,70.04,2.95,2115,128,3185
+2019-06-13,/about,Referral,Mobile,USA,4224,2766,17.17,8.28,1238,56,2377
+2022-09-24,/blog,Paid Search,Desktop,India,2132,3003,60.91,9.05,1598,180,2289
+2021-10-23,/home,Social Media,Desktop,USA,4672,3909,59.53,7.93,251,245,3092
+2020-01-09,/home,Social Media,Mobile,USA,4513,6355,7.17,2.36,790,143,4463
+2020-12-10,/about,Email,Mobile,UK,344,919,71.98,1.32,1419,50,657
+2022-05-19,/products,Organic Search,Mobile,Germany,4943,6716,81.78,6.25,1439,367,5228
+2020-07-15,/about,Email,Desktop,Germany,4892,4779,27.73,1.04,2050,458,3804
+2022-11-14,/pricing,Organic Search,Desktop,India,371,1172,74.05,6.89,1521,217,961
+2022-07-23,/products,Direct,Mobile,Australia,3611,3918,12.0,5.54,1586,103,2971
+2022-01-08,/home,Direct,Desktop,UK,1871,7595,56.0,6.8,368,382,6372
+2019-10-02,/signup,Social Media,Mobile,USA,1362,4602,46.28,6.11,2314,54,4013
+2019-08-11,/signup,Referral,Mobile,USA,2524,4752,51.4,4.52,1107,256,4068
+2022-12-08,/home,Social Media,Mobile,UK,4461,2407,83.73,2.41,1944,345,1704
+2021-08-05,/pricing,Organic Search,Mobile,India,1020,4626,79.06,3.4,2363,155,3683
+2021-04-22,/home,Organic Search,Mobile,India,3530,7119,71.73,5.48,773,52,5133
+2021-02-21,/about,Referral,Mobile,India,4535,9035,28.26,6.69,2872,441,6762
+2022-11-27,/contact,Organic Search,Mobile,Germany,4584,8586,82.5,7.91,1750,328,7704
+2019-09-17,/blog,Organic Search,Desktop,Australia,2724,8880,13.29,7.79,462,443,6469
+2021-05-27,/about,Direct,Mobile,UK,3860,2404,77.53,9.74,1325,186,1923
+2019-10-23,/contact,Social Media,Mobile,USA,2150,5545,32.89,3.22,450,363,4567
+2021-05-19,/contact,Paid Search,Mobile,Canada,3600,3476,9.57,1.18,1889,149,2922
+2021-02-21,/signup,Organic Search,Desktop,India,1265,1302,61.9,3.78,773,263,1057
+2021-08-12,/contact,Organic Search,Mobile,Germany,475,5443,24.66,7.56,2379,249,3821
+2019-11-20,/home,Paid Search,Mobile,USA,2133,6814,25.7,4.66,1185,432,5215
+2019-09-10,/contact,Direct,Tablet,India,245,9633,31.01,8.27,2820,297,7741
+2021-02-27,/products,Direct,Desktop,India,4488,8907,10.41,5.72,800,410,6391
+2021-10-21,/home,Direct,Tablet,India,531,5423,20.06,9.33,317,422,4176
+2019-02-09,/contact,Organic Search,Desktop,Canada,804,8784,5.44,9.5,2395,210,6207
+2019-03-19,/home,Organic Search,Tablet,Canada,2732,830,42.86,1.16,1390,24,594
+2021-03-25,/about,Social Media,Desktop,India,4594,9371,12.16,4.84,619,293,7304
+2021-01-06,/contact,Organic Search,Mobile,France,1063,6883,63.03,6.29,2606,340,5001
+2022-01-23,/products,Direct,Mobile,Australia,2334,477,25.03,2.93,2023,151,388
+2019-09-20,/about,Social Media,Mobile,USA,2141,432,85.2,4.37,595,23,362
+2022-12-20,/contact,Social Media,Desktop,Canada,1928,9944,79.06,6.94,2872,251,8553
+2020-05-10,/contact,Social Media,Mobile,India,2208,5890,29.6,2.65,414,59,4359
+2020-03-12,/contact,Organic Search,Mobile,India,4168,7859,71.57,6.22,596,466,5765
+2020-12-26,/home,Direct,Mobile,UK,1038,225,73.28,7.13,320,433,162
+2019-01-24,/home,Social Media,Tablet,India,4905,7668,88.86,1.36,788,366,6344
+2020-11-12,/home,Organic Search,Mobile,USA,906,6610,55.82,5.23,2634,65,5561
+2021-04-01,/products,Direct,Mobile,India,1563,8852,11.97,3.0,1307,397,6252
+2021-12-28,/home,Referral,Tablet,UK,3515,3964,59.98,7.38,108,52,3517
+2021-03-19,/login,Organic Search,Mobile,USA,110,6799,58.12,2.3,1324,415,4830
+2021-11-27,/home,Paid Search,Mobile,India,1968,5302,59.26,8.98,1920,105,4285
+2021-09-04,/products,Organic Search,Desktop,USA,4967,7206,31.11,4.59,135,95,6066
+2019-08-02,/contact,Social Media,Mobile,India,984,3683,78.07,2.38,812,475,3220
+2019-03-20,/home,Email,Desktop,USA,3664,2194,86.56,4.66,439,175,1849
+2019-05-15,/products,Referral,Mobile,UK,1489,8882,23.51,4.38,1253,38,7642
+2021-04-11,/about,Organic Search,Mobile,USA,3501,1272,12.49,4.57,768,167,977
+2019-06-03,/home,Referral,Desktop,USA,4421,6907,21.54,6.06,2953,41,5960
+2020-01-09,/contact,Organic Search,Mobile,India,924,415,74.75,5.45,198,366,297
+2019-07-26,/products,Paid Search,Tablet,USA,2365,7805,62.51,1.92,632,103,6860
+2022-09-29,/home,Organic Search,Mobile,USA,1036,9984,59.06,1.12,170,332,8082
+2021-12-10,/about,Direct,Tablet,France,2900,2806,39.15,7.43,2862,203,2423
+2020-12-07,/login,Direct,Tablet,USA,2653,8550,54.12,5.82,2702,7,6758
+2019-09-17,/home,Social Media,Mobile,India,3945,4981,31.17,3.91,2353,462,4128
+2019-09-03,/products,Organic Search,Mobile,Canada,1896,3513,45.56,8.18,815,281,2829
+2022-03-17,/contact,Organic Search,Desktop,USA,153,7963,72.41,4.19,2961,395,6739
+2019-07-10,/contact,Organic Search,Desktop,France,826,6139,88.41,8.06,849,42,4398
+2020-05-09,/about,Organic Search,Mobile,UK,2836,2495,84.26,3.4,2156,434,1777
+2020-04-26,/contact,Organic Search,Desktop,Canada,3270,5885,84.38,1.19,1071,109,4410
+2019-09-11,/pricing,Organic Search,Desktop,Germany,2013,1896,39.19,9.36,1519,474,1388
+2021-06-06,/home,Direct,Desktop,USA,1696,2146,44.85,4.25,2485,209,1876
+2020-04-22,/products,Direct,Desktop,USA,2014,2983,64.98,8.03,1159,236,2219
+2021-04-19,/contact,Email,Mobile,USA,2566,3844,83.39,3.15,2883,355,3441
+2021-04-06,/contact,Referral,Tablet,India,2837,5441,17.07,6.64,1300,318,4175
+2021-01-28,/products,Direct,Desktop,Australia,949,6620,30.86,8.8,2690,48,4875
+2019-08-17,/signup,Social Media,Mobile,India,2209,7757,16.84,0.9,1699,114,6655
+2022-02-16,/home,Social Media,Desktop,USA,102,2845,57.02,8.39,1865,154,2366
+2019-11-05,/blog,Social Media,Mobile,Germany,4355,6789,31.04,5.93,1395,136,5429
+2020-11-04,/home,Organic Search,Mobile,France,4169,6553,32.72,6.27,1391,166,5315
+2020-08-06,/blog,Social Media,Mobile,USA,4976,2132,11.03,5.47,2663,320,1799
+2022-04-23,/home,Organic Search,Mobile,India,992,1957,34.73,8.81,2496,198,1459
+2020-04-10,/products,Organic Search,Tablet,USA,2130,5285,78.31,0.91,1782,473,4753
+2019-02-23,/pricing,Organic Search,Desktop,India,3260,5837,24.81,2.98,948,70,5224
+2021-04-22,/contact,Direct,Desktop,India,2476,1316,64.09,8.82,2390,499,1092
+2020-05-16,/contact,Organic Search,Mobile,UK,4775,692,58.52,7.65,534,6,512
+2021-12-04,/blog,Social Media,Mobile,Germany,2033,9011,78.4,0.67,852,199,7534
+2020-09-25,/products,Social Media,Desktop,India,1480,8088,16.24,5.41,1765,335,5778
+2020-01-22,/contact,Referral,Desktop,India,3781,6674,88.1,5.53,1965,66,4713
+2022-12-21,/login,Organic Search,Tablet,UK,1390,9938,54.52,4.31,1807,492,7469
+2021-07-02,/blog,Organic Search,Mobile,Australia,1740,5158,89.62,3.33,1859,137,4088
+2022-10-11,/home,Social Media,Mobile,Germany,2782,9997,82.48,6.98,2987,241,8734
+2020-08-23,/home,Referral,Mobile,Canada,1087,9667,23.83,2.47,2341,454,8173
+2020-06-02,/blog,Organic Search,Mobile,India,1318,2943,9.77,8.09,1493,212,2497
+2021-11-06,/contact,Referral,Mobile,India,1455,8066,26.73,8.13,2002,180,6333
+2020-05-18,/products,Organic Search,Desktop,UK,4365,7360,49.84,4.44,2913,253,5661
+2021-06-18,/home,Social Media,Desktop,USA,4716,5651,19.59,3.19,2370,100,4375
+2020-02-29,/contact,Email,Mobile,India,4235,5458,19.23,3.2,1720,350,4899
+2022-10-28,/login,Referral,Desktop,India,1660,8748,44.32,5.08,1898,86,6194
+2019-10-20,/pricing,Organic Search,Desktop,India,1518,7386,7.83,7.34,569,184,6451
+2022-07-27,/contact,Social Media,Mobile,USA,1054,6302,15.36,3.91,1201,90,5141
+2022-11-27,/blog,Organic Search,Mobile,USA,1083,9261,40.35,6.3,1446,247,7295
+2021-02-17,/contact,Organic Search,Desktop,USA,1074,9277,10.37,4.13,2665,213,7840
+2019-11-11,/products,Organic Search,Mobile,Germany,4233,9675,38.72,3.39,2735,358,7714
+2020-12-18,/pricing,Direct,Mobile,Canada,4072,819,45.29,0.74,2256,248,716
+2021-03-05,/products,Organic Search,Mobile,Australia,1013,1082,43.36,0.54,701,125,952
+2022-06-25,/about,Social Media,Mobile,USA,4649,9188,78.88,2.66,2273,410,7207
+2020-03-31,/home,Direct,Mobile,UK,136,3842,50.06,4.36,2000,437,2902
+2021-09-08,/home,Organic Search,Mobile,India,3487,1496,44.78,8.59,2717,368,1224
+2020-12-18,/home,Social Media,Mobile,Canada,1811,8636,39.91,8.09,260,3,7621
+2020-12-02,/login,Organic Search,Mobile,India,3120,3095,74.5,3.04,2544,87,2297
+2022-06-11,/home,Social Media,Desktop,Australia,895,6793,81.08,2.82,635,150,5601
+2019-09-05,/blog,Social Media,Tablet,UK,4136,1129,77.53,2.66,216,175,933
+2021-05-23,/about,Organic Search,Mobile,USA,4788,5566,62.25,3.72,2557,210,4712
+2019-10-15,/pricing,Referral,Mobile,France,3211,8911,16.68,5.23,1306,425,6472
+2021-10-31,/products,Direct,Mobile,India,1424,3412,28.53,4.67,1255,258,2877
+2020-09-25,/contact,Email,Desktop,France,417,2609,8.92,2.57,1788,90,2301
+2022-01-21,/about,Email,Mobile,Australia,2496,8399,84.12,1.74,1102,258,6181
+2019-10-13,/contact,Organic Search,Mobile,USA,2262,3623,61.17,0.62,763,411,2708
+2022-01-14,/products,Social Media,Mobile,UK,2845,7176,68.44,1.96,2938,190,6417
+2022-10-25,/login,Email,Mobile,USA,1691,7794,31.48,7.2,2965,80,5738
+2021-03-31,/about,Social Media,Desktop,USA,3211,5358,76.88,2.81,737,414,4666
+2019-02-09,/pricing,Referral,Mobile,USA,4030,3867,27.07,4.95,379,137,3088
+2021-08-13,/blog,Email,Mobile,USA,2096,6173,5.14,6.12,1796,432,4626
+2020-03-14,/pricing,Organic Search,Mobile,India,1412,6436,37.0,8.92,1257,469,5626
+2020-08-03,/products,Organic Search,Desktop,UK,1385,8477,53.51,8.94,2192,349,6689
+2022-11-14,/about,Direct,Mobile,Germany,4411,2668,45.69,7.58,834,125,2142
+2022-02-09,/home,Organic Search,Mobile,UK,2483,6417,78.28,0.83,2746,368,4953
+2022-07-23,/home,Paid Search,Mobile,UK,3339,3819,13.96,5.96,2450,404,3126
+2022-10-03,/home,Organic Search,Mobile,India,2239,1836,52.07,7.97,990,355,1345
+2019-05-15,/login,Social Media,Mobile,India,1804,8355,48.6,0.66,1338,308,6502
+2021-05-10,/about,Referral,Desktop,USA,462,3783,28.92,5.72,1729,342,3382
+2022-05-11,/about,Organic Search,Mobile,France,2704,4209,74.89,8.65,2743,229,3164
+2022-11-12,/about,Referral,Mobile,Australia,1816,3526,68.99,5.0,675,459,2931
+2022-03-31,/contact,Social Media,Mobile,USA,4551,8348,67.29,0.54,188,344,6387
+2021-09-20,/contact,Direct,Mobile,Australia,4386,2417,79.48,0.6,2813,309,2066
+2020-06-03,/home,Direct,Mobile,USA,3838,5167,66.44,4.46,811,440,3752
+2021-04-23,/products,Social Media,Desktop,USA,2569,2569,24.71,1.97,1883,19,2297
+2020-08-20,/home,Social Media,Mobile,USA,4895,3838,64.97,6.81,2352,368,3035
+2021-04-04,/contact,Paid Search,Mobile,India,656,9335,31.15,7.23,1605,48,6975
+2021-05-13,/pricing,Organic Search,Desktop,USA,925,5922,25.58,2.19,725,489,4232
+2019-03-19,/blog,Organic Search,Desktop,India,2908,4644,11.21,8.94,141,134,3408
+2019-09-27,/login,Organic Search,Mobile,USA,4621,7818,68.24,4.7,1142,28,6285
+2019-12-26,/pricing,Organic Search,Mobile,UK,2819,4147,65.44,1.86,86,47,3182
+2022-11-16,/signup,Organic Search,Mobile,India,3608,1876,24.93,7.76,1837,476,1624
+2020-03-08,/products,Direct,Tablet,India,3841,1396,68.7,8.0,2237,268,1098
+2020-03-28,/about,Paid Search,Mobile,India,1674,2987,83.02,6.57,2964,2,2239
+2021-11-02,/products,Organic Search,Desktop,UK,4098,7632,14.18,8.61,2777,257,6284
+2019-09-30,/contact,Referral,Desktop,Germany,2229,9853,24.77,7.51,1251,15,8290
+2022-01-07,/products,Organic Search,Desktop,Germany,2503,8127,68.77,8.88,1886,93,5960
+2019-04-19,/signup,Social Media,Mobile,Canada,3429,3518,28.33,4.62,1944,357,2581
+2019-06-16,/blog,Social Media,Desktop,Germany,688,9058,58.1,7.6,186,133,6407
+2020-06-20,/about,Email,Mobile,Australia,2112,6889,11.9,10.0,2287,300,5837
+2019-03-12,/home,Organic Search,Mobile,UK,1647,2376,43.44,7.39,1713,326,1979
+2020-08-23,/products,Social Media,Mobile,France,394,3943,67.82,1.58,2439,132,3134
+2019-08-23,/home,Organic Search,Mobile,India,2085,8992,63.35,5.42,1632,311,7813
+2020-09-16,/contact,Social Media,Desktop,Germany,3217,4622,74.28,6.08,1021,454,3980
+2020-01-19,/about,Direct,Desktop,France,1790,4024,79.58,2.16,711,481,3288
+2022-09-17,/about,Email,Mobile,India,1236,9371,70.72,9.65,2340,382,8187
+2020-04-24,/products,Social Media,Desktop,India,2164,2651,62.08,2.17,1860,31,1965
+2022-08-27,/home,Social Media,Mobile,USA,4555,828,7.7,2.19,464,304,598
+2019-04-17,/products,Paid Search,Mobile,USA,4895,7978,50.47,9.19,2804,268,6015
+2022-04-17,/contact,Social Media,Mobile,UK,4643,3896,8.2,4.92,392,413,2772
+2022-04-16,/home,Social Media,Mobile,USA,4870,3874,73.69,1.1,2779,24,3123
+2021-04-01,/blog,Direct,Mobile,Australia,1107,4129,32.26,6.18,2750,468,3664
+2020-09-19,/blog,Email,Mobile,India,2614,2965,52.81,6.22,195,315,2099
+2020-04-10,/home,Organic Search,Mobile,USA,3626,4569,28.75,1.11,372,58,3310
+2019-11-21,/home,Email,Mobile,India,4781,8507,71.51,9.74,2219,212,6724
+2021-02-25,/about,Organic Search,Mobile,Australia,1347,5156,80.35,5.67,1325,155,4572
+2021-07-08,/home,Social Media,Desktop,Germany,4002,892,38.88,5.82,1928,495,681
+2019-08-13,/about,Social Media,Mobile,USA,1535,3362,78.35,5.44,2408,313,2694
+2020-11-22,/contact,Social Media,Mobile,USA,671,1305,27.7,6.3,650,275,924
+2020-12-10,/home,Referral,Mobile,Canada,2482,3208,50.45,3.01,524,417,2341
+2021-04-14,/home,Social Media,Desktop,India,1345,2361,77.99,3.23,2667,388,2119
+2020-06-29,/signup,Social Media,Desktop,India,2184,8545,32.7,5.36,1565,209,7631
+2022-04-23,/signup,Organic Search,Mobile,Australia,377,3899,86.09,8.16,624,443,2733
+2019-06-19,/products,Social Media,Mobile,UK,1987,3986,15.36,0.97,396,486,3549
+2021-11-01,/blog,Social Media,Desktop,USA,4679,9456,6.55,6.23,2917,426,7828
+2020-08-14,/home,Email,Mobile,Australia,1365,4400,81.85,8.16,1560,56,3844
+2022-08-05,/home,Social Media,Desktop,UK,4926,2113,10.84,1.99,431,184,1671
+2021-08-31,/home,Social Media,Mobile,India,1140,9608,89.31,0.64,1353,458,7716
+2022-01-23,/home,Social Media,Mobile,UK,1017,5720,85.87,3.47,121,53,4563
+2022-06-14,/blog,Organic Search,Mobile,Germany,985,1972,16.65,6.09,2618,208,1643
+2020-07-05,/products,Email,Desktop,Canada,2852,2980,50.69,1.81,1167,367,2169
+2022-11-14,/about,Social Media,Mobile,India,121,7623,20.72,4.55,1446,428,5382
+2022-10-19,/home,Referral,Mobile,Germany,4669,3071,41.39,5.75,2436,341,2339
+2019-12-10,/about,Paid Search,Mobile,USA,3291,860,10.22,6.19,1409,292,723
+2022-09-22,/login,Social Media,Desktop,USA,2453,6442,24.03,3.11,713,339,4769
+2019-02-10,/products,Direct,Desktop,India,4899,1332,35.88,4.3,1565,303,1112
+2022-06-01,/blog,Organic Search,Mobile,USA,786,899,42.29,7.89,1941,251,804
+2021-02-15,/home,Email,Mobile,Germany,384,7670,88.09,9.44,89,373,5513
+2022-12-16,/signup,Organic Search,Desktop,USA,4911,6497,73.67,8.69,1432,437,5422
+2022-01-13,/contact,Direct,Mobile,France,3847,8012,67.68,5.86,2080,303,6319
+2021-10-20,/contact,Organic Search,Mobile,France,862,4757,50.65,4.4,2671,111,4156
+2022-03-24,/home,Social Media,Mobile,India,2528,2379,76.4,3.66,1327,365,1750
+2021-09-30,/blog,Direct,Mobile,Australia,2607,9265,33.84,1.69,1015,5,7769
+2022-05-22,/blog,Direct,Mobile,India,128,8475,65.26,1.51,2678,417,7353
+2019-02-06,/home,Organic Search,Mobile,USA,1006,1622,89.47,7.04,1950,190,1442
+2020-07-03,/blog,Direct,Desktop,France,3204,3380,31.74,2.97,2267,333,2828
+2021-02-19,/home,Social Media,Tablet,USA,4099,4516,62.29,2.92,750,431,3610
+2019-05-19,/contact,Organic Search,Tablet,USA,3094,6896,76.77,9.98,560,278,5679
+2019-04-25,/home,Email,Mobile,Canada,2606,9783,82.84,2.29,1333,381,8548
+2020-04-15,/home,Organic Search,Desktop,UK,4765,814,66.02,1.91,633,339,663
+2022-01-27,/products,Referral,Mobile,Germany,3709,4770,29.11,1.44,1033,12,3368
+2022-06-21,/home,Email,Mobile,India,3653,470,32.73,6.01,508,302,417
+2019-01-24,/about,Organic Search,Desktop,Germany,1553,2668,6.76,6.46,2626,43,2236
+2019-07-11,/contact,Referral,Mobile,USA,4933,9782,69.68,3.97,1955,104,8171
+2022-11-07,/home,Paid Search,Desktop,India,3456,3807,8.63,5.59,2438,159,2829
+2021-01-02,/home,Referral,Desktop,India,615,3275,78.5,7.99,2154,153,2724
+2020-12-06,/home,Organic Search,Desktop,Canada,138,489,15.09,8.27,2315,241,381
+2019-09-25,/home,Direct,Mobile,USA,3442,8320,19.61,9.6,2716,180,6908
+2019-10-30,/blog,Paid Search,Desktop,UK,986,6814,45.5,8.33,865,13,4915
+2021-06-08,/contact,Social Media,Tablet,USA,2944,3452,67.72,5.87,2828,179,2871
+2020-01-04,/about,Organic Search,Mobile,USA,2304,7615,16.82,2.21,2561,376,6853
+2019-09-24,/products,Organic Search,Mobile,USA,1198,6971,42.41,1.45,296,291,4947
+2020-08-13,/blog,Social Media,Desktop,Canada,1923,478,46.04,1.02,779,263,428
+2022-10-07,/products,Organic Search,Desktop,USA,3301,780,23.04,6.83,2470,167,609
+2021-02-12,/products,Organic Search,Desktop,India,3255,5158,14.82,8.17,466,213,4509
+2020-12-15,/blog,Organic Search,Mobile,Germany,3193,8645,76.1,5.33,1104,149,7404
+2021-10-25,/contact,Organic Search,Desktop,USA,3630,4476,47.71,1.02,417,15,3641
+2020-08-23,/contact,Organic Search,Desktop,Germany,3878,8197,6.22,5.59,2656,90,6949
+2019-02-25,/home,Email,Mobile,USA,2996,4976,73.25,9.39,157,119,4357
+2019-07-31,/home,Email,Desktop,Canada,3553,1024,88.37,6.18,2681,443,800
+2019-02-03,/home,Referral,Mobile,Germany,3611,4032,56.5,8.19,888,252,3086
+2022-06-22,/contact,Direct,Mobile,Canada,1088,9091,47.82,8.1,467,59,7578
+2022-11-08,/home,Organic Search,Desktop,UK,4216,5645,79.67,9.36,1693,265,4864
+2022-08-10,/blog,Direct,Tablet,India,4126,1580,85.96,7.82,870,408,1347
+2021-04-16,/contact,Email,Mobile,Australia,4279,6734,69.14,7.6,1471,30,5788
+2022-06-18,/contact,Organic Search,Desktop,Germany,1782,3356,42.86,2.72,732,20,2642
+2022-07-01,/contact,Direct,Mobile,India,4765,4507,55.34,1.07,305,218,3892
+2022-05-29,/blog,Referral,Tablet,USA,4063,5834,64.58,5.42,2877,80,4224
+2019-06-03,/about,Organic Search,Mobile,USA,1033,8775,21.51,1.68,887,288,7098
+2022-06-28,/about,Email,Desktop,USA,3698,6010,43.01,9.64,2332,30,4214
+2019-05-03,/contact,Organic Search,Mobile,UK,3333,8733,75.53,3.25,602,497,6680
+2021-05-10,/products,Email,Mobile,India,2080,6134,60.65,8.6,230,233,4743
+2022-03-13,/signup,Email,Mobile,France,1955,3309,39.95,4.18,206,473,2578
+2020-09-25,/contact,Organic Search,Mobile,India,3156,4282,61.39,3.57,1527,404,3593
+2019-05-31,/pricing,Organic Search,Mobile,India,892,3440,15.05,9.38,620,35,2675
+2020-11-20,/blog,Organic Search,Mobile,India,891,6228,39.13,3.95,906,448,4918
+2021-03-26,/home,Email,Mobile,India,1909,2049,72.42,4.21,1834,131,1532
+2021-07-05,/home,Social Media,Desktop,India,2355,8697,23.74,1.51,1777,323,6737
+2021-05-31,/home,Organic Search,Desktop,India,3710,2949,20.81,6.87,1097,345,2198
+2021-05-28,/signup,Referral,Desktop,UK,1707,6880,85.82,3.24,1546,131,4917
+2021-08-23,/home,Direct,Desktop,UK,1084,9527,22.84,6.06,1473,496,7819
+2021-05-03,/home,Organic Search,Mobile,India,3776,405,27.18,6.12,641,8,338
+2021-04-10,/pricing,Direct,Tablet,USA,3480,7552,87.42,7.33,2231,29,6222
+2021-11-19,/contact,Organic Search,Desktop,UK,619,4791,67.45,7.58,470,114,3798
+2020-08-28,/home,Social Media,Mobile,India,690,3650,64.47,5.39,2310,300,2832
+2020-07-09,/blog,Organic Search,Desktop,UK,1150,7414,77.5,3.64,2997,3,6470
+2020-07-24,/home,Paid Search,Mobile,Germany,3733,4011,14.84,8.46,2579,324,3224
+2021-08-30,/blog,Organic Search,Mobile,Canada,4544,5341,65.01,3.44,397,236,4251
+2021-03-26,/products,Email,Mobile,Australia,1059,8701,47.81,5.32,215,22,6135
+2022-02-07,/home,Organic Search,Mobile,USA,792,2908,75.48,4.31,986,15,2234
+2022-10-03,/home,Direct,Desktop,USA,3999,2191,48.19,8.62,397,21,1700
+2020-04-13,/about,Social Media,Desktop,USA,4573,8663,57.72,4.6,2946,484,6755
+2020-11-09,/home,Email,Mobile,India,3046,3473,45.61,4.17,447,71,2834
+2022-06-06,/about,Social Media,Mobile,UK,626,4738,45.64,7.05,632,303,3822
+2021-05-07,/blog,Organic Search,Desktop,UK,3324,8912,70.28,6.22,2823,445,7322
+2019-03-11,/pricing,Organic Search,Tablet,Australia,2353,9368,58.43,1.52,1650,480,7991
+2019-04-09,/home,Social Media,Desktop,India,3444,3922,58.83,5.33,357,443,3383
+2019-12-31,/home,Organic Search,Mobile,Australia,4065,3751,43.27,7.49,2895,229,3164
+2020-05-22,/home,Organic Search,Desktop,Australia,1975,3032,50.14,9.92,2816,106,2702
+2020-12-25,/home,Organic Search,Desktop,India,1863,5879,68.39,6.48,2563,207,4137
+2019-01-27,/contact,Organic Search,Mobile,UK,620,6779,75.2,4.02,148,388,5011
+2020-01-09,/home,Direct,Mobile,France,1116,352,64.21,2.65,1315,207,247
+2021-09-05,/contact,Referral,Desktop,India,216,5954,83.55,8.79,207,262,4939
+2019-07-26,/home,Social Media,Tablet,India,2533,3000,74.73,8.24,2707,50,2639
+2021-08-16,/home,Direct,Mobile,India,683,5510,52.76,2.72,603,64,4125
+2022-06-05,/products,Social Media,Mobile,India,494,2810,62.07,2.41,700,264,2488
+2020-07-17,/home,Organic Search,Mobile,UK,3888,1304,83.74,7.29,2324,337,929
+2019-11-04,/about,Organic Search,Desktop,USA,2868,7561,57.63,3.49,2520,300,6706
+2020-12-12,/pricing,Paid Search,Mobile,India,4267,4399,75.11,3.41,2340,377,3389
+2019-04-04,/blog,Direct,Mobile,Germany,3960,4054,63.55,1.95,2627,174,2920
+2020-11-29,/contact,Organic Search,Mobile,India,373,7463,51.91,3.01,1118,450,5949
+2022-07-30,/contact,Email,Mobile,India,2113,2114,25.56,4.56,1545,151,1588
+2020-09-18,/contact,Social Media,Mobile,USA,4533,7565,41.21,7.46,2468,475,5727
+2019-06-27,/signup,Organic Search,Mobile,UK,1489,3272,87.26,3.69,1928,265,2491
+2021-12-05,/pricing,Organic Search,Mobile,UK,3666,9398,60.91,3.62,2749,328,8088
+2022-03-10,/home,Organic Search,Desktop,USA,4802,606,52.97,3.21,2786,460,490
+2021-05-13,/about,Social Media,Mobile,India,265,366,84.3,5.04,783,303,279
+2022-10-05,/about,Social Media,Mobile,USA,1667,708,54.85,2.22,2000,162,582
+2020-11-08,/about,Organic Search,Mobile,UK,828,1861,49.72,5.11,141,437,1569
+2020-07-15,/login,Social Media,Mobile,Australia,2143,3864,69.54,7.19,2269,342,2915
+2019-03-19,/home,Social Media,Mobile,Australia,4297,3689,65.58,0.78,1677,366,2887
+2019-10-03,/products,Referral,Desktop,Canada,3596,880,21.42,0.59,1265,464,637
+2022-08-14,/home,Organic Search,Desktop,USA,878,2724,45.06,1.21,1150,237,2005
+2019-02-22,/home,Social Media,Mobile,Germany,313,2320,45.16,5.59,1354,198,1940
+2019-11-28,/products,Organic Search,Mobile,USA,3862,5460,37.15,8.62,1437,499,4020
+2019-07-20,/home,Direct,Desktop,India,1676,4557,48.97,0.55,228,15,3669
+2019-08-07,/contact,Referral,Desktop,Australia,2548,1563,40.11,9.4,2335,308,1316
+2021-10-25,/products,Social Media,Mobile,USA,3036,9723,21.94,1.51,2974,295,7014
+2020-05-11,/home,Paid Search,Mobile,USA,3217,2492,40.05,8.5,2999,355,2027
+2021-05-06,/products,Direct,Mobile,India,691,1738,11.14,5.09,329,275,1306
+2019-05-30,/blog,Organic Search,Mobile,UK,2820,3608,53.94,6.76,1092,471,3220
+2021-10-06,/home,Direct,Mobile,USA,813,7942,77.56,5.35,1668,238,6327
+2021-02-01,/home,Organic Search,Desktop,India,1035,8952,66.65,5.03,2837,68,7709
+2021-11-16,/products,Organic Search,Mobile,Canada,4437,9491,35.63,8.43,420,300,7688
+2020-11-26,/home,Social Media,Desktop,UK,101,2103,12.4,7.68,1850,5,1490
+2022-12-08,/about,Organic Search,Mobile,USA,2948,374,22.18,5.09,2967,219,309
+2022-12-20,/home,Organic Search,Mobile,France,4144,2430,51.37,1.56,1753,253,2163
+2019-08-26,/signup,Organic Search,Desktop,UK,2049,4487,22.6,1.6,2318,452,3681
+2020-10-19,/home,Direct,Desktop,Germany,1017,4360,51.24,8.11,353,432,3766
+2022-12-29,/signup,Social Media,Mobile,USA,3274,7306,24.69,5.53,1398,294,6406
+2022-12-05,/home,Organic Search,Mobile,India,2341,9889,77.16,5.08,1510,357,7373
+2019-08-28,/home,Organic Search,Mobile,Germany,189,3371,38.77,6.97,2535,385,2503
+2021-06-05,/about,Organic Search,Mobile,India,1809,1767,25.87,8.66,1243,106,1453
+2019-07-17,/contact,Organic Search,Mobile,USA,2269,1351,74.05,6.47,2472,294,1057
+2020-03-03,/contact,Organic Search,Tablet,India,4338,7819,34.14,7.75,2478,117,6787
+2019-11-12,/home,Paid Search,Mobile,UK,3141,6233,14.48,7.77,2111,404,5485
+2019-02-03,/home,Organic Search,Mobile,USA,205,8760,53.48,3.88,2840,167,6751
+2019-09-30,/blog,Organic Search,Mobile,USA,986,5146,54.43,3.1,718,484,3846
+2020-05-15,/pricing,Social Media,Tablet,India,527,8434,65.75,8.11,549,250,7220
+2019-03-19,/contact,Referral,Mobile,India,1995,2107,25.42,4.08,1464,81,1591
+2019-08-31,/contact,Paid Search,Mobile,Germany,416,3690,42.72,9.08,1622,53,3190
+2019-07-25,/login,Email,Mobile,India,734,2735,29.0,1.16,2662,239,2146
+2021-05-01,/login,Organic Search,Mobile,UK,2025,4373,11.88,1.05,579,365,3645
+2021-04-02,/login,Organic Search,Mobile,India,2156,1493,79.51,9.31,2056,11,1074
+2022-12-25,/contact,Organic Search,Desktop,UK,3244,4969,66.95,6.66,2589,208,4098
+2019-08-11,/home,Organic Search,Mobile,India,2370,4996,30.62,4.11,1269,164,3949
+2022-05-13,/about,Organic Search,Mobile,Australia,1539,7071,55.95,7.67,804,365,5779
+2021-10-11,/home,Referral,Mobile,USA,652,3172,22.11,6.89,2397,293,2327
+2020-08-17,/home,Social Media,Mobile,Australia,815,4122,80.67,5.55,864,398,3493
+2019-05-09,/home,Paid Search,Desktop,USA,4011,5197,14.77,1.44,2644,6,4535
+2019-11-26,/contact,Organic Search,Mobile,Germany,1813,7232,5.33,8.22,776,77,5376
+2022-09-01,/blog,Direct,Mobile,France,3489,1192,47.67,8.73,780,433,857
+2019-04-14,/home,Organic Search,Mobile,Germany,1207,8312,54.57,2.14,877,64,5858
+2022-04-18,/home,Social Media,Mobile,India,4306,5487,54.21,8.58,2699,101,4545
+2021-06-07,/products,Organic Search,Mobile,India,350,2440,9.63,8.84,1381,450,2004
+2019-09-30,/contact,Referral,Mobile,India,2530,1676,31.69,5.72,2096,356,1356
+2020-07-03,/signup,Direct,Mobile,Germany,2154,6626,47.43,6.73,2865,299,4946
+2020-05-20,/login,Direct,Desktop,India,558,589,23.41,4.13,924,286,458
+2021-12-23,/home,Organic Search,Desktop,Germany,307,1199,79.17,3.18,2228,170,982
+2022-10-01,/about,Organic Search,Desktop,Germany,999,2055,12.4,7.36,2053,76,1643
+2022-05-01,/home,Email,Mobile,India,3561,8325,46.43,8.69,1727,47,7472
+2020-04-03,/login,Referral,Mobile,UK,3485,9050,63.77,6.71,657,254,6582
+2020-09-17,/home,Direct,Mobile,France,121,2963,27.25,5.36,2123,81,2486
+2020-05-10,/signup,Organic Search,Desktop,Canada,509,3863,58.06,2.01,1527,382,3016
+2022-11-24,/products,Direct,Mobile,UK,994,5186,75.5,1.01,684,208,4074
+2020-06-01,/home,Organic Search,Desktop,USA,614,1681,21.18,4.73,1259,208,1418
+2021-02-08,/home,Direct,Mobile,India,4209,7456,82.96,0.97,533,444,6252
+2021-04-04,/about,Social Media,Desktop,India,2234,3931,52.05,5.91,2777,458,3531
+2022-06-24,/contact,Direct,Tablet,USA,3695,7462,30.43,4.14,1124,83,5415
+2021-06-08,/blog,Direct,Mobile,UK,3056,651,41.62,7.69,1964,9,469
+2021-02-14,/about,Email,Desktop,India,1660,9929,31.54,3.4,2102,28,8389
+2020-07-18,/contact,Paid Search,Mobile,Germany,1366,3293,66.63,6.13,638,303,2686
+2019-05-05,/contact,Direct,Mobile,Australia,2269,1082,72.69,5.61,2305,481,817
+2019-05-25,/login,Organic Search,Mobile,UK,3738,4608,75.8,0.54,2354,464,3299
+2020-12-29,/home,Organic Search,Desktop,Australia,849,4268,88.79,1.19,1278,445,3061
+2019-08-25,/about,Direct,Mobile,India,3527,3477,72.26,3.26,2023,115,3056
+2022-10-05,/pricing,Social Media,Mobile,Canada,4880,8766,56.12,8.88,2108,489,6473
+2020-06-04,/about,Organic Search,Mobile,UK,2027,8151,33.83,1.9,998,268,6233
+2021-07-25,/about,Direct,Desktop,USA,3904,4890,51.29,7.25,2105,427,3645
+2022-02-10,/signup,Social Media,Mobile,Germany,3802,4795,8.49,9.75,2129,46,3697
+2022-11-04,/contact,Social Media,Mobile,USA,2456,4759,68.31,8.01,2057,358,3397
+2019-09-30,/blog,Direct,Desktop,France,4890,7491,42.91,2.81,2637,447,6021
+2021-02-17,/home,Organic Search,Tablet,USA,2435,8360,6.7,9.13,1791,90,5965
+2021-03-24,/contact,Organic Search,Mobile,India,406,312,10.31,1.38,436,52,268
+2022-09-02,/home,Organic Search,Desktop,UK,3765,5331,37.93,4.95,1301,217,3981
+2019-02-07,/products,Organic Search,Desktop,India,2089,3397,54.59,8.93,2737,347,2745
+2021-06-27,/contact,Organic Search,Mobile,Canada,761,339,44.46,6.59,1840,76,297
+2020-03-17,/about,Organic Search,Mobile,India,4744,1624,57.63,4.43,1548,203,1348
+2022-03-22,/signup,Organic Search,Desktop,Canada,411,3149,45.83,3.28,256,43,2540
+2019-06-27,/home,Organic Search,Mobile,India,3020,3368,61.24,4.06,1868,155,2576
+2019-04-04,/blog,Direct,Tablet,India,1182,8908,23.63,5.33,1830,1,6829
+2022-09-02,/products,Organic Search,Mobile,UK,3071,6243,14.59,3.53,2654,356,5206
+2021-08-08,/products,Social Media,Mobile,UK,854,7189,55.7,9.71,2445,312,6462
+2022-02-22,/about,Referral,Mobile,India,4230,7436,46.2,9.36,842,56,6189
+2021-04-05,/contact,Social Media,Mobile,USA,4640,6461,7.28,8.77,2331,289,5243
+2019-06-08,/contact,Social Media,Tablet,USA,452,1087,37.34,4.51,1774,470,920
+2021-09-09,/contact,Organic Search,Desktop,UK,1002,3304,14.02,7.07,1055,57,2620
+2021-03-25,/contact,Social Media,Mobile,India,3988,249,50.17,9.08,2834,253,177
+2020-04-02,/home,Organic Search,Desktop,India,258,4151,38.64,8.58,991,179,3373
+2019-10-22,/contact,Organic Search,Mobile,India,2077,3760,57.12,4.44,1215,492,3352
+2021-03-09,/blog,Social Media,Desktop,UK,1056,218,73.48,1.57,2273,156,160
+2021-08-14,/home,Organic Search,Mobile,India,2171,5021,30.47,1.22,1727,34,4208
+2020-06-03,/contact,Paid Search,Desktop,USA,503,6540,86.78,5.98,498,74,4841
+2020-09-30,/contact,Social Media,Desktop,USA,4711,8258,50.53,6.6,641,431,6666
+2022-05-05,/home,Social Media,Mobile,USA,2879,9865,57.55,8.57,131,288,7096
+2022-07-26,/home,Organic Search,Mobile,India,1487,2806,62.86,3.28,2232,370,2217
+2020-06-30,/blog,Social Media,Desktop,Canada,3553,8046,61.67,2.09,2953,74,6849
+2020-04-05,/contact,Organic Search,Tablet,France,1055,8843,48.43,4.1,1456,328,6805
+2020-09-26,/about,Direct,Mobile,UK,1812,6632,41.44,3.86,1530,77,5524
+2022-06-29,/home,Direct,Desktop,India,4803,3965,9.57,1.76,2537,254,3406
+2021-01-02,/contact,Organic Search,Desktop,India,1373,2638,6.88,6.89,1129,264,2336
+2020-12-29,/home,Organic Search,Mobile,UK,3911,9941,35.43,5.33,2794,486,7425
+2021-06-04,/home,Social Media,Desktop,India,2725,6558,33.36,7.35,468,303,5114
+2022-07-07,/home,Email,Mobile,UK,2482,8519,37.95,3.85,137,66,6223
+2022-08-24,/home,Organic Search,Mobile,France,1541,6141,16.76,3.59,2753,220,5518
+2021-01-15,/contact,Organic Search,Desktop,India,3079,7844,67.74,4.99,264,466,6945
+2022-01-06,/home,Organic Search,Mobile,UK,1897,5055,77.84,8.84,1808,163,4084
+2020-12-13,/contact,Paid Search,Desktop,France,4490,6747,84.79,0.88,2649,479,5859
+2021-11-18,/blog,Organic Search,Mobile,Australia,4109,7396,46.85,8.15,1570,454,5948
+2021-01-29,/home,Referral,Mobile,Canada,4950,6111,64.57,4.01,1767,374,5040
+2021-05-07,/home,Social Media,Mobile,India,1494,6681,77.72,8.62,2600,219,4796
+2021-05-05,/home,Organic Search,Mobile,India,4381,2961,40.55,8.12,2796,171,2520
+2021-04-30,/contact,Referral,Mobile,Germany,1369,4656,31.3,3.81,2342,253,3378
+2021-10-08,/blog,Organic Search,Mobile,Australia,4832,9807,84.62,7.09,1551,209,8485
+2022-02-13,/contact,Paid Search,Desktop,UK,3814,6561,48.83,2.02,358,187,5619
+2019-10-23,/pricing,Direct,Mobile,Germany,629,5893,47.27,9.01,280,190,4960
+2021-01-26,/about,Paid Search,Mobile,India,3723,5988,20.17,4.34,204,388,4235
+2019-10-13,/products,Direct,Desktop,India,3058,401,14.19,4.83,1248,214,305
+2020-11-20,/blog,Organic Search,Mobile,India,3014,6360,76.58,7.2,2945,374,4787
+2019-07-13,/home,Paid Search,Desktop,India,4989,717,57.2,8.3,164,85,554
+2022-02-03,/about,Organic Search,Desktop,India,3691,7937,32.7,2.75,1463,473,5695
+2020-03-15,/home,Paid Search,Mobile,Australia,2247,9733,21.3,6.78,360,105,8637
+2019-04-29,/home,Direct,Mobile,France,4673,2188,52.22,4.22,1042,331,1774
+2019-03-04,/contact,Organic Search,Desktop,UK,3469,4002,54.63,4.0,2397,295,3046
+2022-11-07,/blog,Direct,Mobile,Germany,1039,6008,22.59,7.06,1091,18,4683
+2021-10-10,/signup,Social Media,Desktop,India,625,7362,77.37,4.18,2881,46,5812
+2020-08-08,/home,Social Media,Mobile,Germany,101,6441,12.16,3.79,61,64,5282
+2022-07-05,/products,Social Media,Mobile,India,474,8599,35.27,8.44,1477,450,6906
+2020-08-20,/about,Organic Search,Desktop,India,2440,5833,62.83,1.46,2329,474,5156
+2021-01-27,/home,Direct,Desktop,India,4105,5955,28.3,6.92,2063,145,4760
+2021-01-05,/about,Referral,Mobile,India,3152,6509,75.35,2.86,779,433,5848
+2019-10-26,/contact,Social Media,Desktop,UK,4748,4317,67.89,0.65,1351,285,3757
+2021-08-02,/products,Social Media,Mobile,UK,2465,8545,72.07,2.08,1426,381,6338
+2019-07-10,/home,Social Media,Mobile,India,1625,1718,15.12,6.26,2086,65,1522
+2020-04-05,/products,Email,Desktop,Canada,4576,6363,16.95,7.24,2400,4,4602
+2021-03-08,/home,Email,Mobile,India,1746,2800,29.35,0.7,590,92,2418
+2021-11-29,/home,Organic Search,Desktop,UK,113,2395,49.04,0.85,2567,352,1859
+2020-05-18,/home,Social Media,Desktop,Germany,4699,3754,68.58,9.07,2910,425,3287
+2022-04-03,/home,Direct,Mobile,Germany,2378,3049,76.11,1.2,126,467,2664
+2021-01-07,/home,Direct,Mobile,India,3255,1942,64.87,8.99,73,93,1672
+2022-08-11,/pricing,Direct,Mobile,UK,229,1506,83.93,2.67,1088,105,1292
+2019-08-19,/blog,Social Media,Mobile,UK,3914,4049,67.79,7.53,725,132,3081
+2022-04-26,/home,Organic Search,Mobile,India,3316,7719,31.03,3.44,2622,433,5528
+2022-11-04,/home,Paid Search,Tablet,Germany,3038,4395,27.53,8.66,2444,340,3431
+2021-03-21,/pricing,Social Media,Mobile,India,4028,5378,64.18,7.15,221,313,3951
+2021-01-09,/signup,Referral,Mobile,India,2140,2755,21.39,4.32,1942,78,2311
+2022-08-08,/about,Organic Search,Mobile,India,127,2505,12.88,1.22,2809,211,1927
+2021-12-08,/blog,Organic Search,Desktop,India,2213,7819,50.24,7.46,538,7,6999
+2019-10-13,/about,Direct,Mobile,India,1352,9480,74.84,6.36,1535,496,7851
+2020-05-07,/contact,Direct,Mobile,USA,4456,2842,13.62,0.53,2475,158,2457
+2019-04-08,/signup,Direct,Desktop,Australia,2146,9569,72.31,0.59,2469,267,6952
+2019-08-21,/contact,Social Media,Tablet,Australia,4655,6609,73.98,8.18,806,148,5766
+2020-03-06,/contact,Social Media,Mobile,USA,4123,4957,45.99,2.96,2574,349,4385
+2019-08-16,/pricing,Organic Search,Mobile,Canada,4496,3194,9.87,6.54,2479,445,2547
+2019-12-27,/contact,Organic Search,Mobile,India,3474,8951,19.84,4.82,204,90,7351
+2019-06-28,/contact,Referral,Desktop,UK,3566,1471,65.13,8.7,306,235,1255
+2019-12-28,/home,Direct,Desktop,USA,3181,2013,65.5,9.21,1829,473,1479
+2022-02-13,/contact,Direct,Mobile,USA,3878,9001,81.36,9.97,723,288,7205
+2021-01-21,/products,Direct,Desktop,Australia,729,2661,54.53,1.96,2165,409,2075
+2021-07-11,/contact,Referral,Mobile,Canada,369,4320,15.55,8.7,2441,473,3150
+2021-10-12,/home,Organic Search,Desktop,India,2739,6324,15.32,3.03,722,355,4892
+2020-03-23,/signup,Direct,Mobile,USA,2093,8675,66.3,6.11,2488,167,6191
+2020-10-18,/signup,Organic Search,Mobile,India,2991,4596,20.62,5.3,1522,192,3241
+2019-05-05,/home,Organic Search,Tablet,India,3532,9483,32.91,0.67,308,186,6894
+2019-06-02,/signup,Organic Search,Desktop,India,1380,1016,46.41,9.36,356,270,907
+2019-01-09,/home,Direct,Mobile,India,2460,7504,7.11,1.24,1168,113,6078
+2021-09-15,/contact,Organic Search,Tablet,USA,675,7531,26.15,7.04,295,384,6726
+2020-06-17,/signup,Paid Search,Desktop,UK,1407,282,39.67,7.96,2830,10,222
+2019-07-08,/home,Organic Search,Mobile,USA,3292,2120,28.77,8.06,1708,54,1616
+2019-07-10,/home,Paid Search,Mobile,USA,3278,8017,16.59,1.79,236,257,6423
+2022-10-30,/home,Direct,Desktop,India,2834,2293,66.88,4.75,1847,64,1807
+2022-09-17,/products,Social Media,Desktop,France,2312,7271,74.12,8.38,974,478,5243
+2022-11-03,/signup,Social Media,Desktop,Germany,2452,8167,26.89,3.38,834,171,6764
+2021-01-22,/blog,Social Media,Mobile,India,3668,8567,70.83,4.94,1645,271,6367
+2019-02-01,/about,Social Media,Mobile,UK,1755,5485,37.77,3.09,2505,149,4519
+2020-12-01,/contact,Email,Mobile,USA,1679,5137,48.07,4.9,1410,361,4264
+2020-09-12,/home,Organic Search,Mobile,India,2303,569,77.76,8.93,390,145,416
+2022-10-06,/products,Direct,Desktop,India,1490,2018,68.75,4.82,612,430,1437
+2019-10-02,/contact,Organic Search,Desktop,USA,1842,2301,73.43,5.78,700,208,1970
+2022-11-11,/blog,Referral,Mobile,USA,2025,3690,16.63,4.34,1243,285,2922
+2022-11-09,/contact,Organic Search,Mobile,USA,719,1979,10.93,4.87,118,9,1408
+2019-01-29,/login,Social Media,Desktop,India,1374,7874,80.94,0.64,1633,226,7079
+2019-10-05,/home,Direct,Tablet,Australia,1056,1564,37.97,3.2,2478,185,1113
+2021-07-03,/home,Paid Search,Mobile,India,2039,7494,29.47,4.65,2154,61,6288
+2019-09-06,/contact,Social Media,Mobile,India,4053,3876,66.6,6.52,1350,84,3476
+2022-06-14,/products,Organic Search,Mobile,USA,2481,2626,76.1,4.78,2947,463,1964
+2021-09-05,/about,Organic Search,Mobile,UK,1068,8464,78.31,3.71,1172,133,6166
+2020-12-15,/contact,Social Media,Mobile,India,1416,8289,31.86,4.19,965,322,6004
+2021-09-23,/contact,Social Media,Mobile,India,1143,3162,77.44,2.8,2422,296,2405
+2019-01-02,/home,Direct,Desktop,Germany,381,1059,8.48,9.28,510,170,763
+2021-09-30,/blog,Social Media,Mobile,India,2944,4338,9.22,5.46,2276,212,3637
+2019-11-06,/blog,Organic Search,Desktop,India,1158,2624,58.0,0.63,893,460,1869
+2021-03-22,/home,Social Media,Mobile,USA,4393,9456,10.36,0.68,623,17,7583
+2019-05-01,/contact,Organic Search,Mobile,USA,2632,4217,32.59,9.74,168,313,3793
+2022-10-24,/about,Organic Search,Mobile,USA,3928,8760,62.18,2.6,2646,59,7558
+2021-06-29,/about,Organic Search,Desktop,India,1108,8542,33.67,8.15,695,87,7030
+2020-09-01,/login,Social Media,Mobile,USA,1329,1334,20.27,1.05,1528,26,1016
+2020-10-02,/home,Organic Search,Tablet,Australia,1135,5366,28.91,9.25,2123,67,4426
+2022-05-03,/products,Organic Search,Mobile,India,4685,5319,43.89,8.81,1563,277,4284
+2022-01-23,/home,Direct,Mobile,India,375,5894,45.41,5.93,2081,407,4628
+2021-03-11,/contact,Organic Search,Mobile,Germany,2840,6336,71.56,0.59,1081,39,4601
+2022-05-23,/home,Referral,Desktop,Canada,2389,5685,68.76,2.95,1018,108,4988
+2021-08-29,/home,Social Media,Mobile,India,1339,4364,43.83,4.36,2060,73,3447
+2021-04-12,/contact,Direct,Mobile,France,225,2546,76.88,4.87,1589,65,1881
+2019-05-30,/login,Social Media,Desktop,Canada,4165,5239,14.71,3.33,2630,167,4053
+2020-01-05,/about,Direct,Mobile,India,4412,5097,26.71,0.81,2246,261,3990
+2019-06-23,/about,Social Media,Desktop,India,3968,8452,75.38,6.11,1561,367,7315
+2019-10-31,/contact,Organic Search,Mobile,India,1308,5241,37.13,5.48,1098,273,4438
+2022-06-23,/contact,Organic Search,Mobile,India,3349,4101,88.4,3.19,704,336,3502
+2021-06-04,/signup,Organic Search,Desktop,UK,1018,1537,44.63,0.86,2004,357,1079
+2019-04-25,/blog,Email,Mobile,Germany,4023,1384,72.31,9.95,604,236,1084
+2019-12-30,/about,Social Media,Desktop,Germany,4503,4626,39.2,5.08,474,214,3684
+2019-11-01,/blog,Social Media,Desktop,USA,2069,1751,41.12,7.68,342,365,1232
+2020-08-31,/contact,Social Media,Mobile,UK,2893,1829,37.55,4.8,1258,285,1375
+2021-01-19,/contact,Organic Search,Mobile,UK,991,9719,66.12,0.91,2651,377,8281
+2019-04-09,/products,Organic Search,Desktop,Australia,4570,1726,51.54,3.44,480,148,1256
+2022-06-27,/home,Direct,Mobile,USA,2133,1561,85.22,3.54,2701,317,1260
+2020-04-24,/about,Organic Search,Mobile,Canada,1464,9965,26.33,8.46,366,393,7404
+2020-11-02,/home,Social Media,Desktop,USA,228,4570,13.55,6.72,447,375,3210
+2021-10-28,/signup,Organic Search,Mobile,UK,1114,5483,38.43,3.12,1397,106,4103
+2022-11-22,/contact,Social Media,Mobile,UK,1899,7810,57.42,9.69,1638,140,6991
+2020-08-12,/products,Social Media,Desktop,USA,4712,2193,78.17,3.55,645,75,1887
+2022-11-11,/contact,Paid Search,Mobile,India,1618,1069,34.43,9.98,2643,8,953
+2020-01-04,/products,Referral,Desktop,India,4281,1214,60.57,9.96,2173,195,968
+2020-04-26,/contact,Organic Search,Mobile,Germany,1298,802,34.77,2.32,2962,294,579
+2022-05-13,/blog,Social Media,Mobile,USA,3973,890,57.46,3.47,1993,279,721
+2021-06-04,/about,Direct,Mobile,USA,2574,8885,80.21,5.12,965,380,7027
+2019-07-16,/products,Social Media,Mobile,USA,3585,689,24.67,6.81,2806,117,599
+2020-10-09,/contact,Referral,Desktop,India,4149,7064,39.36,5.52,2583,289,5083
+2021-10-25,/products,Organic Search,Mobile,USA,3819,7440,89.43,9.71,2844,486,5935
+2019-01-29,/products,Email,Mobile,Australia,402,7986,78.83,7.38,1305,60,5830
+2021-01-22,/home,Direct,Desktop,India,4052,8224,52.99,2.51,2647,424,6291
+2021-06-04,/home,Direct,Mobile,Germany,4783,494,48.91,1.5,1025,388,419
+2022-03-01,/blog,Organic Search,Mobile,USA,1086,5688,29.19,7.04,1125,334,4523
+2021-10-14,/contact,Social Media,Mobile,India,1963,4227,48.96,2.01,1294,305,3277
+2022-11-19,/about,Paid Search,Desktop,Canada,4540,3112,77.1,7.98,1501,387,2424
+2020-12-31,/home,Direct,Desktop,UK,3172,4944,63.24,3.45,1216,50,3915
+2022-07-06,/contact,Email,Mobile,India,3224,2073,29.65,3.61,2078,51,1777
+2019-12-04,/contact,Social Media,Mobile,Germany,1427,3458,22.12,0.6,412,121,3038
+2022-02-09,/home,Social Media,Desktop,India,2508,3017,27.54,7.16,2479,166,2688
+2021-06-24,/home,Organic Search,Desktop,France,3773,8836,19.43,1.58,2368,7,7576
+2019-07-10,/products,Paid Search,Mobile,USA,3391,3841,13.13,7.84,2395,368,2931
+2022-12-26,/blog,Email,Mobile,India,4133,4658,40.63,5.17,283,44,3902
+2021-05-21,/products,Organic Search,Desktop,Germany,803,5507,14.63,7.95,2672,343,4337
+2021-07-23,/products,Direct,Desktop,UK,674,9133,19.61,6.05,1781,244,6858
+2022-03-30,/pricing,Organic Search,Mobile,Canada,3332,2241,51.52,1.28,76,283,1946
+2021-11-18,/blog,Organic Search,Desktop,USA,4883,879,18.99,7.77,1544,374,622
+2019-09-05,/home,Email,Mobile,UK,2732,5938,10.43,1.16,142,106,5228
+2021-05-05,/products,Social Media,Mobile,USA,3928,5868,31.98,5.05,2714,26,4649
+2021-02-07,/home,Referral,Mobile,Australia,3330,9750,23.73,2.14,358,192,8068
+2019-09-18,/signup,Social Media,Tablet,France,588,7897,48.8,7.65,101,417,6569
+2022-03-09,/home,Referral,Desktop,Australia,1447,8233,13.7,9.16,368,336,7237
+2019-12-10,/contact,Organic Search,Mobile,UK,3781,262,68.9,5.76,2042,356,217
+2022-02-28,/signup,Paid Search,Mobile,India,3273,8029,82.03,5.51,230,61,6606
+2022-07-19,/home,Organic Search,Desktop,UK,4689,7552,68.19,7.76,1642,61,5387
+2019-10-30,/about,Social Media,Desktop,USA,1767,7115,50.29,0.55,2972,421,5718
+2022-08-31,/products,Referral,Desktop,UK,1737,8526,78.16,9.22,696,281,6224
+2019-08-23,/home,Organic Search,Desktop,India,4214,3844,64.07,2.38,2011,120,3258
+2022-02-07,/home,Direct,Mobile,Germany,3653,5170,5.9,9.85,1333,279,4149
+2021-01-11,/contact,Social Media,Desktop,Germany,1100,8203,38.5,7.49,2294,38,6858
+2022-01-09,/contact,Email,Desktop,USA,950,3478,77.33,7.86,2742,379,2464
+2019-12-23,/products,Social Media,Desktop,India,1488,7496,34.4,6.73,2352,276,5374
+2020-04-11,/contact,Organic Search,Mobile,USA,3812,9214,7.99,4.98,2074,93,7770
+2020-05-09,/signup,Organic Search,Mobile,Australia,1467,3274,68.43,5.93,2829,430,2339
+2022-06-26,/contact,Organic Search,Desktop,USA,921,8512,73.17,0.94,385,114,6080
+2022-09-14,/home,Direct,Desktop,UK,554,7752,18.65,6.43,1626,175,5445
+2019-05-28,/home,Social Media,Mobile,India,1724,1837,50.67,6.45,1575,120,1637
+2022-01-10,/home,Paid Search,Mobile,India,2872,5303,21.32,8.97,1039,12,4494
+2021-07-20,/home,Direct,Mobile,India,3826,9316,66.13,5.3,2997,484,7179
+2020-01-23,/products,Direct,Desktop,USA,3247,844,28.08,1.23,1328,386,641
+2020-11-14,/products,Direct,Mobile,USA,4189,2232,31.88,3.41,563,415,1719
+2021-05-25,/products,Direct,Desktop,USA,4906,2961,76.82,6.73,2079,162,2531
+2020-02-29,/pricing,Social Media,Mobile,India,2290,2268,45.49,2.77,291,274,1888
+2020-05-04,/signup,Email,Mobile,UK,1016,441,61.93,3.17,2246,397,325
+2022-07-06,/contact,Social Media,Mobile,Germany,4086,2868,39.2,8.29,1783,175,2107
+2019-07-05,/home,Paid Search,Mobile,India,2975,1002,30.33,6.05,2854,469,721
+2020-12-12,/about,Referral,Mobile,UK,1540,5259,58.17,5.33,2717,336,4376
+2019-06-11,/products,Direct,Desktop,USA,4500,395,18.16,3.53,2550,378,337
+2020-12-26,/contact,Organic Search,Mobile,USA,835,2387,36.7,7.44,2309,323,1797
+2022-06-24,/products,Organic Search,Desktop,France,3668,2530,22.77,3.23,717,172,1782
+2019-11-26,/products,Paid Search,Mobile,India,3438,5041,64.14,7.5,643,487,3612
+2019-07-05,/products,Social Media,Tablet,France,3115,3806,85.26,1.17,2228,274,3401
+2021-11-03,/home,Email,Mobile,UK,2989,8668,89.62,8.71,2709,63,6580
+2021-04-26,/home,Referral,Desktop,USA,1061,260,43.27,5.25,305,100,222
+2021-03-14,/about,Social Media,Mobile,India,3089,4127,26.47,4.67,1552,321,3404
+2019-02-12,/home,Social Media,Desktop,India,3948,6496,42.64,6.3,610,462,5043
+2020-12-05,/pricing,Organic Search,Mobile,India,1126,2791,77.02,6.43,2160,65,2069
+2019-01-09,/home,Social Media,Desktop,Germany,3965,8958,22.51,1.75,1384,330,6488
+2020-07-03,/home,Referral,Desktop,India,2963,9963,85.93,7.68,456,44,8200
+2019-09-27,/blog,Organic Search,Mobile,UK,2601,6321,34.06,3.12,2899,86,5404
+2020-02-22,/about,Referral,Mobile,USA,2047,1400,88.79,9.1,1910,457,1160
+2022-05-29,/products,Social Media,Mobile,UK,1277,3054,76.28,8.27,2112,66,2462
+2022-10-11,/home,Organic Search,Tablet,India,4860,7224,73.73,3.79,1760,452,5117
+2020-04-27,/home,Referral,Mobile,India,111,9628,32.02,8.17,308,258,8605
+2019-01-30,/pricing,Referral,Desktop,USA,4499,7172,5.75,3.89,772,421,6166
+2019-08-25,/blog,Direct,Tablet,UK,3464,336,37.48,1.46,1332,204,255
+2019-03-19,/home,Organic Search,Mobile,USA,3122,1229,30.65,9.64,663,425,1101
+2021-12-13,/contact,Social Media,Desktop,India,3471,2794,8.18,6.7,1744,466,2292
+2022-03-28,/home,Referral,Mobile,USA,2930,7406,47.96,4.83,2028,423,6047
+2022-02-18,/about,Referral,Mobile,Germany,142,861,39.26,4.28,862,177,732
+2020-10-21,/contact,Organic Search,Desktop,USA,1043,2672,58.94,3.58,1836,418,2304
+2019-04-12,/contact,Organic Search,Mobile,India,2490,286,57.8,9.82,380,279,238
+2019-07-15,/products,Direct,Mobile,UK,2645,6419,15.26,1.78,2262,343,4658
+2022-09-03,/signup,Social Media,Mobile,UK,2511,8343,88.04,3.49,1266,16,6405
+2020-11-27,/home,Organic Search,Mobile,UK,1104,7168,20.89,5.11,1594,295,6348
+2021-08-17,/pricing,Direct,Desktop,Germany,120,2973,42.85,5.04,1447,201,2215
+2020-08-01,/products,Social Media,Desktop,India,506,1900,46.49,4.98,436,449,1471
+2020-07-16,/pricing,Social Media,Mobile,USA,1114,2900,74.11,2.17,1568,171,2281
+2020-02-15,/blog,Direct,Mobile,India,4531,7015,13.43,1.88,1867,406,5527
+2021-12-23,/home,Social Media,Mobile,India,1938,1847,41.43,2.92,1867,261,1519
+2020-08-22,/products,Organic Search,Tablet,UK,3288,6238,58.42,9.19,1864,193,5543
+2021-11-17,/home,Social Media,Mobile,USA,814,5364,23.29,1.57,2425,148,4013
+2019-07-28,/contact,Organic Search,Mobile,India,4246,5720,58.33,7.7,1565,374,4143
+2019-10-08,/home,Organic Search,Mobile,Australia,3954,3887,83.51,7.7,1290,375,2874
+2020-05-26,/products,Organic Search,Mobile,UK,4519,796,89.79,8.19,369,34,698
+2021-08-05,/blog,Social Media,Mobile,France,4984,4745,7.76,8.92,448,368,3934
+2022-07-08,/signup,Organic Search,Mobile,USA,240,8876,25.02,3.0,1964,28,6721
+2022-01-19,/blog,Organic Search,Desktop,Germany,4665,9037,31.38,2.63,154,262,7801
+2021-04-05,/home,Organic Search,Mobile,India,4982,4957,38.93,4.92,745,220,4324
+2020-02-01,/about,Organic Search,Mobile,India,1063,4584,25.59,3.02,379,52,3985
+2019-06-22,/signup,Direct,Desktop,India,472,9112,22.3,7.48,709,420,8053
+2021-07-09,/home,Organic Search,Desktop,India,3735,4933,86.14,6.54,2696,278,3702
+2020-10-21,/signup,Referral,Tablet,USA,2641,7281,83.07,8.81,870,352,6196
+2019-11-25,/home,Social Media,Mobile,USA,3710,8890,8.99,1.29,2022,391,7042
+2019-03-31,/about,Organic Search,Desktop,USA,1792,7317,33.8,9.19,2738,75,6354
+2021-07-06,/blog,Referral,Desktop,USA,205,4929,39.44,3.29,1843,493,4168
+2019-12-26,/home,Social Media,Desktop,India,1781,1873,25.32,5.16,2411,175,1602
+2022-11-06,/signup,Direct,Desktop,USA,4197,8506,58.45,4.67,511,9,7070
+2021-10-13,/contact,Social Media,Mobile,UK,4116,7378,59.43,7.72,1657,462,5426
+2021-11-22,/signup,Social Media,Mobile,USA,2736,2494,77.29,4.49,2583,116,2018
+2020-02-04,/contact,Direct,Mobile,India,2237,3830,67.97,9.46,1725,279,3435
+2022-03-20,/home,Direct,Mobile,Australia,3516,346,51.12,9.07,2507,217,307
+2020-01-06,/contact,Organic Search,Mobile,UK,4545,3653,60.55,8.79,2124,174,2589
+2019-10-30,/contact,Direct,Mobile,India,3630,4707,28.29,1.18,320,233,3450
+2019-09-17,/products,Social Media,Desktop,UK,1386,5983,55.41,8.62,2783,436,4346
+2021-05-22,/contact,Organic Search,Desktop,USA,3279,7951,46.58,7.93,2598,251,6720
+2019-11-27,/contact,Organic Search,Mobile,UK,3754,5828,16.33,1.48,434,294,5033
+2020-06-11,/about,Organic Search,Tablet,UK,2459,8528,25.62,1.52,109,450,6334
+2020-11-02,/home,Referral,Mobile,USA,544,3560,29.79,1.46,1180,321,2852
+2020-10-06,/login,Organic Search,Mobile,UK,135,3205,83.57,0.61,269,5,2782
+2020-01-23,/blog,Referral,Mobile,USA,1575,3752,24.58,5.71,1514,20,3176
+2022-02-27,/login,Organic Search,Desktop,Australia,4057,218,29.59,9.75,2868,72,176
+2020-08-30,/contact,Social Media,Mobile,USA,1898,2442,36.4,4.67,1956,329,1998
+2021-02-06,/contact,Organic Search,Desktop,USA,1945,6518,61.42,5.64,2661,35,5225
+2021-06-03,/home,Social Media,Mobile,India,1508,5297,15.05,9.7,1645,386,4023
+2022-05-13,/contact,Organic Search,Mobile,UK,1808,8840,86.09,2.92,2643,232,7187
+2019-01-31,/products,Referral,Mobile,Canada,3038,2148,78.57,8.66,145,215,1800
+2020-03-04,/about,Direct,Mobile,Germany,1400,9337,54.06,5.69,1038,469,8167
+2022-07-24,/login,Organic Search,Desktop,India,1343,5818,62.29,5.91,1162,496,4813
+2019-12-13,/contact,Organic Search,Desktop,Australia,4076,4436,6.42,3.76,2925,205,3780
+2021-11-14,/contact,Organic Search,Desktop,UK,3197,7101,33.81,5.84,1995,425,5198
+2020-07-14,/contact,Direct,Mobile,USA,4716,2120,72.63,1.19,2328,428,1680
+2019-08-04,/products,Organic Search,Desktop,India,109,4388,11.59,7.76,1017,43,3080
+2019-12-30,/contact,Organic Search,Mobile,USA,2525,438,29.0,3.2,2372,90,328
+2021-09-08,/blog,Email,Mobile,India,1760,404,54.75,8.93,295,416,341
+2019-10-24,/home,Organic Search,Mobile,USA,2731,5752,26.8,3.99,2208,315,5167
+2021-06-17,/contact,Organic Search,Desktop,Australia,4915,5127,84.39,1.86,283,469,3691
+2021-05-04,/contact,Organic Search,Desktop,India,1172,4590,16.14,7.11,2514,92,3582
+2022-01-24,/home,Direct,Mobile,Canada,3325,2887,72.78,2.06,2775,466,2483
+2019-11-29,/products,Social Media,Mobile,USA,1416,5151,48.18,7.66,1201,338,3816
+2019-05-25,/blog,Email,Mobile,France,4245,6360,68.78,9.7,1310,453,5158
+2022-11-12,/home,Organic Search,Tablet,USA,3783,5588,31.41,7.91,852,492,4731
+2019-11-17,/contact,Social Media,Tablet,France,3373,9740,48.73,0.71,2716,82,8018
+2020-02-11,/home,Organic Search,Tablet,UK,245,5326,77.83,6.2,2804,332,3928
+2020-12-30,/blog,Social Media,Mobile,Germany,3140,1016,44.68,7.11,2948,281,783
+2020-08-05,/contact,Organic Search,Mobile,India,1562,9212,35.58,8.34,1467,469,7892
+2020-10-06,/home,Direct,Desktop,India,4776,392,50.57,1.03,2572,20,318
+2021-01-12,/about,Referral,Mobile,India,1684,1976,65.98,5.06,704,227,1385
+2019-08-26,/home,Direct,Mobile,India,582,3845,42.7,5.59,2492,375,3277
+2020-07-14,/about,Organic Search,Desktop,UK,3279,6514,84.8,2.11,160,129,4606
+2020-05-30,/home,Referral,Tablet,Australia,1349,8642,30.07,3.56,139,174,7338
+2022-11-19,/about,Organic Search,Mobile,USA,4868,1988,45.41,4.68,812,107,1472
+2019-04-12,/products,Referral,Desktop,Australia,730,7574,69.34,8.42,1353,413,6753
+2022-07-06,/login,Organic Search,Mobile,India,761,3900,63.58,9.33,1406,282,3017
+2019-10-30,/about,Organic Search,Desktop,India,3603,9559,78.41,6.47,2229,70,7316
+2020-03-07,/signup,Social Media,Mobile,India,2952,4093,89.73,4.25,1086,403,2987
+2022-04-01,/home,Social Media,Desktop,India,2566,7011,41.28,2.91,2554,49,5336
+2022-11-22,/home,Paid Search,Desktop,USA,1087,9488,14.45,9.83,1514,94,8305
+2020-06-17,/home,Organic Search,Tablet,UK,1646,2879,7.59,9.84,147,278,2589
+2019-01-08,/blog,Social Media,Mobile,France,749,4104,66.78,9.29,1193,396,3175
+2021-09-22,/blog,Direct,Mobile,India,1068,7460,79.29,7.96,342,336,5891
+2021-08-12,/contact,Email,Mobile,USA,2737,704,23.76,3.59,1889,131,594
+2019-08-22,/pricing,Organic Search,Desktop,Germany,1200,9779,18.47,8.26,1784,397,8579
+2021-10-07,/home,Referral,Mobile,Canada,540,6973,10.29,4.38,1074,275,5708
+2019-10-22,/blog,Organic Search,Mobile,USA,869,4016,74.93,3.6,2669,379,3126
+2019-10-29,/home,Organic Search,Mobile,India,1443,917,31.47,7.58,2347,12,718
+2020-11-30,/pricing,Referral,Mobile,USA,4458,4634,39.14,1.26,701,2,3888
+2022-12-28,/home,Organic Search,Desktop,Canada,3829,858,47.73,0.96,2246,473,601
+2020-03-21,/home,Direct,Mobile,Germany,4006,5257,76.35,4.76,2141,473,4331
+2021-08-20,/contact,Organic Search,Desktop,India,1677,4208,60.32,4.73,1956,465,3245
+2021-11-09,/blog,Organic Search,Desktop,Canada,4108,5194,57.28,9.01,1771,223,4461
+2020-03-14,/blog,Organic Search,Mobile,Germany,3451,4434,19.93,1.7,1117,461,3186
+2019-01-28,/about,Social Media,Mobile,UK,4895,3964,48.62,1.67,2259,174,3241
+2022-04-25,/about,Email,Desktop,USA,2449,4837,65.81,1.9,1866,386,3851
+2019-06-17,/about,Organic Search,Tablet,India,3702,2304,87.73,0.78,302,384,1909
+2022-01-05,/home,Social Media,Desktop,India,1341,9647,22.12,1.18,181,89,6878
+2022-08-16,/about,Direct,Mobile,USA,1225,7001,5.81,6.77,1957,407,5713
+2022-02-08,/signup,Social Media,Desktop,Germany,2701,8775,11.4,4.6,1960,240,7128
+2019-05-23,/about,Direct,Mobile,Germany,1290,2807,36.95,7.75,2571,34,2280
+2019-01-31,/home,Organic Search,Tablet,USA,4231,8585,74.75,9.93,1729,13,7046
+2022-04-22,/products,Organic Search,Desktop,USA,4939,3919,5.61,6.76,1182,194,3274
+2020-07-04,/contact,Organic Search,Desktop,UK,4548,2781,43.82,0.98,2803,396,2394
+2022-12-27,/pricing,Social Media,Desktop,USA,172,2765,32.98,1.49,1108,430,2085
+2021-04-20,/contact,Social Media,Desktop,India,2014,2963,9.46,8.87,1975,305,2563
+2019-05-22,/contact,Direct,Mobile,Germany,2572,6528,43.27,5.51,2372,333,5220
+2019-07-14,/contact,Direct,Mobile,India,3146,6191,26.65,8.34,236,212,4429
+2020-04-06,/contact,Direct,Desktop,India,807,3606,34.91,8.64,998,409,2566
+2020-09-24,/home,Social Media,Mobile,India,1904,9123,64.98,9.31,2340,2,6996
+2019-01-05,/blog,Direct,Tablet,India,3813,4980,49.33,9.52,313,178,4268
+2022-03-30,/products,Social Media,Mobile,India,2664,4377,15.6,5.77,2047,39,3683
+2020-08-10,/blog,Social Media,Desktop,USA,2575,6676,86.72,3.74,571,451,5726
+2022-01-11,/contact,Organic Search,Mobile,UK,3710,2804,59.05,9.64,1614,163,2253
+2020-08-22,/home,Social Media,Desktop,India,4355,8381,70.1,5.7,832,306,6605
+2020-12-27,/contact,Direct,Mobile,Canada,2923,2582,11.73,1.11,584,234,1884
+2021-01-22,/products,Organic Search,Mobile,India,1835,731,9.0,6.61,259,256,560
+2022-01-11,/blog,Organic Search,Mobile,India,1685,6279,6.65,6.08,2143,359,4940
+2020-03-24,/home,Social Media,Mobile,India,166,834,21.05,9.01,1613,494,599
+2021-08-26,/home,Social Media,Desktop,India,3161,202,40.22,6.71,75,416,150
+2020-01-13,/blog,Organic Search,Mobile,UK,2528,8597,84.55,3.82,224,390,7046
+2019-10-24,/home,Organic Search,Desktop,Australia,4253,6151,43.85,9.68,1589,372,5211
+2021-07-21,/pricing,Organic Search,Desktop,USA,441,5826,29.67,8.12,1384,115,5241
+2021-03-22,/signup,Direct,Mobile,France,2874,7939,52.76,6.49,371,51,7039
+2022-09-08,/home,Referral,Tablet,Germany,2917,6203,14.51,3.28,1652,375,5139
+2021-01-28,/home,Organic Search,Mobile,France,2761,3090,56.81,4.05,1208,394,2423
+2021-06-09,/contact,Social Media,Mobile,USA,1332,6439,53.32,6.86,104,410,5327
+2019-07-28,/login,Direct,Desktop,India,3974,8226,72.32,1.18,1616,141,7051
+2020-08-23,/login,Direct,Mobile,India,2501,3506,88.87,2.94,1659,85,2537
+2022-08-25,/about,Social Media,Tablet,India,1594,1097,26.32,7.28,1922,463,858
+2022-08-20,/pricing,Organic Search,Desktop,Australia,4311,9477,48.32,5.06,2765,45,8226
+2022-06-02,/about,Organic Search,Mobile,Canada,761,9671,82.25,4.32,2244,331,7512
+2022-07-24,/contact,Social Media,Mobile,Canada,3983,870,71.74,1.94,1558,496,709
+2022-11-19,/contact,Referral,Mobile,India,3719,7491,46.43,4.7,2696,237,6124
+2022-04-04,/signup,Email,Mobile,Australia,1968,1705,85.36,7.82,2117,9,1256
+2020-01-22,/blog,Organic Search,Desktop,Australia,2434,6660,9.87,3.01,382,151,5144
+2021-05-23,/contact,Organic Search,Mobile,Canada,3474,5367,84.13,0.55,1628,60,4116
+2022-08-13,/contact,Social Media,Desktop,Germany,1116,5455,9.29,6.85,956,493,3847
+2022-10-31,/contact,Direct,Mobile,USA,4506,449,51.52,9.74,960,17,316
+2019-03-30,/blog,Direct,Desktop,Germany,307,6657,80.69,6.26,450,85,5767
+2019-06-27,/blog,Organic Search,Mobile,USA,2765,2092,27.33,1.64,999,136,1579
+2019-07-18,/contact,Organic Search,Mobile,UK,2593,3639,45.14,3.55,1379,400,2924
+2022-06-23,/blog,Organic Search,Mobile,USA,732,3054,32.57,8.74,2125,229,2320
+2020-02-27,/login,Direct,Mobile,India,2202,9895,85.93,2.71,2564,127,8788
+2020-05-04,/home,Organic Search,Tablet,Australia,3059,3992,75.01,6.27,1960,103,3001
+2020-01-14,/contact,Social Media,Mobile,India,3183,5530,65.27,4.33,150,185,4346
+2022-08-02,/products,Direct,Desktop,Canada,4852,8071,54.95,2.47,600,396,7058
+2019-02-17,/signup,Organic Search,Mobile,India,2031,8435,74.75,8.23,2899,177,7325
+2019-08-31,/blog,Email,Desktop,UK,3819,3812,38.34,7.56,2450,356,2810
+2022-10-07,/blog,Organic Search,Desktop,UK,2662,2818,43.04,6.79,1755,5,2425
+2019-04-24,/home,Direct,Tablet,USA,1779,4878,67.05,2.75,2393,340,3862
+2019-09-27,/home,Direct,Mobile,India,336,3363,35.41,1.43,402,306,2679
+2021-03-24,/login,Direct,Desktop,Germany,4543,9680,10.43,5.97,1068,35,7034
+2022-06-01,/home,Social Media,Mobile,Germany,4825,3142,11.32,5.76,1229,326,2250
+2021-06-04,/products,Social Media,Mobile,India,1640,8611,14.81,2.29,1147,355,7281
+2019-11-20,/home,Referral,Mobile,UK,4043,2125,78.92,1.03,2552,280,1698
+2020-05-28,/about,Social Media,Mobile,Canada,463,3172,45.14,1.27,2809,394,2498
+2019-10-08,/about,Organic Search,Mobile,India,2468,1190,65.6,9.93,1029,299,1007
+2020-12-30,/products,Paid Search,Mobile,USA,385,2012,38.4,7.94,1405,13,1716
+2022-04-30,/home,Referral,Mobile,UK,248,9195,26.99,9.26,788,236,6729
+2020-11-07,/products,Social Media,Mobile,India,4137,689,34.51,2.35,1026,284,566
+2022-03-03,/blog,Organic Search,Mobile,Canada,4651,6076,72.51,9.63,1421,329,4418
+2019-11-08,/home,Organic Search,Desktop,UK,1866,9885,58.14,1.86,2330,49,8405
+2021-05-01,/signup,Referral,Mobile,India,4995,3845,84.7,5.34,1851,495,3197
+2019-03-20,/login,Organic Search,Mobile,UK,1112,7281,62.77,8.38,2199,260,6490
+2019-06-08,/products,Social Media,Desktop,USA,2931,3091,53.47,3.82,1002,455,2206
+2020-02-12,/contact,Direct,Desktop,UK,2607,3716,56.87,4.54,530,109,2644
+2019-12-09,/contact,Email,Mobile,USA,1623,3540,85.1,1.72,1287,196,2678
